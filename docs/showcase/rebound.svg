@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 669 469" width="669" height="469" role="img" font-family="Trebuchet MS, Arial, sans-serif">
+<title>ReBound · Reasoning with distractors</title>
+<desc>Editable adaptation of Figure 1. Jiahui Long, Lidan Shou, Huan Li, Ke Chen. © 2026 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 https://aclanthology.org/2026.findings-emnlp.2402/ https://creativecommons.org/licenses/by/4.0/</desc>
+<defs>
+<marker id="arrow1" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#bd3633"/></marker>
+<marker id="arrow2" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#198454"/></marker>
+</defs>
+<rect x="0" y="0" width="669" height="469" fill="#ffffff"/>
+<rect x="9" y="7" width="651" height="122" rx="19" fill="#fff" stroke="#828d94" stroke-width="1" stroke-dasharray="7 4 2 4"/>
+<g transform="translate(16 47) scale(1.4)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<rect x="52" y="36" width="25" height="20" rx="7" fill="#fbebb1" stroke="#6b5a2f" stroke-width="1.4"/>
+<text x="64.5" y="51" font-size="15" fill="#624c25" font-weight="700" text-anchor="middle" xml:space="preserve">?</text>
+<rect x="180" y="15" width="271" height="19" rx="3" fill="#e2efdf"/>
+<rect x="85" y="43" width="343" height="19" rx="3" fill="#e2efdf"/>
+<rect x="430" y="43" width="34" height="19" rx="3" fill="#f9eae1"/>
+<rect x="85" y="69" width="338" height="19" rx="3" fill="#f9eae1"/>
+<rect x="85" y="95" width="53" height="19" rx="3" fill="#f9eae1"/>
+<text x="85" y="30" font-size="19" fill="#1d282f" font-weight="700" font-style="italic" xml:space="preserve">Question</text>
+<text x="85" y="30" font-size="15.6" fill="#1d282f" xml:space="preserve"></text>
+<text x="85" y="56" font-size="15.6" fill="#1d282f" xml:space="preserve">garden. Each bag holds 2 cubic feet and costs $12. Each</text>
+<text x="85" y="82" font-size="15.6" fill="#1d282f" xml:space="preserve">bag weighs 40 pounds, and his cart can carry 320</text>
+<text x="85" y="108" font-size="15.6" fill="#1d282f" xml:space="preserve">pounds. How much will the soil cost?</text>
+<text x="186" y="30" font-size="15.6" fill="#1d282f" xml:space="preserve">Bob needs 320 cubic feet of soil for his</text>
+<rect x="500" y="32" width="31" height="31" rx="5" fill="#d7ead6"/>
+<rect x="500" y="78" width="31" height="31" rx="5" fill="#f7e6de"/>
+<text x="548" y="53" font-size="17" fill="#198454" font-weight="700" xml:space="preserve">Signal</text>
+<text x="539" y="100" font-size="17" fill="#bd3633" font-weight="700" xml:space="preserve">Distractor</text>
+<rect x="8" y="145" width="270" height="314" rx="16" fill="#fffdfc" stroke="#e47771" stroke-width="1" stroke-dasharray="7 4 2 4"/>
+<rect x="285" y="145" width="375" height="314" rx="16" fill="#fcfffd" stroke="#6ea995" stroke-width="1" stroke-dasharray="7 4 2 4"/>
+<text x="76" y="168" font-size="23" fill="#1d282f" font-weight="700" font-style="italic" xml:space="preserve">CoT-style</text>
+<text x="392" y="168" font-size="23" fill="#1d282f" font-weight="700" font-style="italic" xml:space="preserve">Boundary-First</text>
+<g transform="translate(8 173) scale(0.72)" aria-label="confused reasoner">
+<path d="M15,21 L15,7" fill="none" stroke="#3c4750" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60,21 L60,7" fill="none" stroke="#3c4750" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38,12 L38,2" fill="none" stroke="#60616d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="38" cy="2" r="4" fill="#f28d5b" stroke="#626263" stroke-width="1"/>
+<rect x="6" y="24" width="13" height="22" rx="5" fill="#6eb1d8" stroke="#324d66" stroke-width="1.6"/>
+<rect x="56" y="24" width="13" height="22" rx="5" fill="#6eb1d8" stroke="#324d66" stroke-width="1.6"/>
+<path d="M13 43V27Q15 11 38 11Q59 11 62 27V43Q61 51 53 53H22Q14 51 13 43Z" fill="#c0c6c3" stroke="#3e4852" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 12H42L41 30H35Z" fill="#f0c25a" stroke="#95752c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="28" width="36" height="15" rx="6" fill="#343e48" stroke="#252e3a" stroke-width="1.4"/>
+<circle cx="30" cy="35" r="4.1" fill="#f8f5e9"/>
+<path d="M28 35q0 -3 3 -1t0 3t-2 -1" fill="none" stroke="#6e627a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="46" cy="35" r="4.1" fill="#f8f5e9"/>
+<path d="M44 35q0 -3 3 -1t0 3t-2 -1" fill="none" stroke="#6e627a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 48q4 -5 6 -1t6 -1" fill="none" stroke="#485561" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2" y="14" font-size="10" fill="#534259" font-weight="700" xml:space="preserve">?</text>
+<text x="15" y="3" font-size="10" fill="#534259" font-weight="700" xml:space="preserve">?</text>
+<text x="53" y="2" font-size="10" fill="#534259" font-weight="700" xml:space="preserve">?</text>
+<text x="66" y="12" font-size="10" fill="#534259" font-weight="700" xml:space="preserve">?</text>
+</g>
+<g transform="translate(295 173) scale(0.73)" aria-label="neutral reasoner">
+<path d="M15,21 L15,7" fill="none" stroke="#3c4750" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60,21 L60,7" fill="none" stroke="#3c4750" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38,12 L38,2" fill="none" stroke="#60616d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="38" cy="2" r="4" fill="#f28d5b" stroke="#626263" stroke-width="1"/>
+<rect x="6" y="24" width="13" height="22" rx="5" fill="#6eb1d8" stroke="#324d66" stroke-width="1.6"/>
+<rect x="56" y="24" width="13" height="22" rx="5" fill="#6eb1d8" stroke="#324d66" stroke-width="1.6"/>
+<path d="M13 43V27Q15 11 38 11Q59 11 62 27V43Q61 51 53 53H22Q14 51 13 43Z" fill="#c0c6c3" stroke="#3e4852" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 12H42L41 30H35Z" fill="#f0c25a" stroke="#95752c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="28" width="36" height="15" rx="6" fill="#343e48" stroke="#252e3a" stroke-width="1.4"/>
+<circle cx="30" cy="35" r="4.1" fill="#f8f5e9"/>
+<circle cx="31" cy="35.7" r="1.7" fill="#2a3442"/>
+<circle cx="46" cy="35" r="4.1" fill="#f8f5e9"/>
+<circle cx="47" cy="35.7" r="1.7" fill="#2a3442"/>
+<path d="M31 48Q35 46 38 47T45 47" fill="none" stroke="#485561" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="76" y="178" width="187" height="36" rx="6" fill="#fff" stroke="#535d61" stroke-width="1.25"/>
+<text x="169.5" y="201.1" font-size="15" fill="#1d282f" font-weight="400" text-anchor="middle" xml:space="preserve">Let&#x27;s think step by step</text>
+<rect x="365" y="178" width="282" height="36" rx="6" fill="#fff" stroke="#535d61" stroke-width="1.25"/>
+<text x="506.0" y="201.1" font-size="15" fill="#1d282f" font-weight="400" text-anchor="middle" xml:space="preserve">Let&#x27;s check signal and distractor first</text>
+<path d="M256 118C276 147 278 187 264 268" fill="none" stroke="#bd3633" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)" stroke-dasharray="6 6"/>
+<path d="M325 307C300 329 305 383 328 413" fill="none" stroke="#198454" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 6"/>
+<text x="24" y="256" font-size="16.2" fill="#1d282f" xml:space="preserve">Bob needs 320 cubic feet.</text>
+<text x="24" y="276" font-size="16.2" fill="#1d282f" xml:space="preserve">Each bag weighs 40 pounds.</text>
+<text x="24" y="296" font-size="16.2" fill="#1d282f" xml:space="preserve"></text>
+<text x="24" y="316" font-size="16.2" fill="#1d282f" xml:space="preserve">The cart can carry 320 pounds.</text>
+<text x="24" y="336" font-size="16.2" fill="#1d282f" xml:space="preserve">So the cart can carry</text>
+<text x="24" y="356" font-size="16.2" fill="#1d282f" xml:space="preserve">320 / 40 = 8 bags.</text>
+<text x="24" y="376" font-size="16.2" fill="#1d282f" xml:space="preserve"></text>
+<text x="24" y="396" font-size="16.2" fill="#1d282f" xml:space="preserve">Each bag costs $12. The total is</text>
+<text x="24" y="416" font-size="16.2" fill="#1d282f" xml:space="preserve">8 × 12 = <tspan fill="#bd3633">$96</tspan></text>
+<text x="44" y="444" font-size="13" fill="#bd3633" font-weight="700" xml:space="preserve">Distractor used in reasoning</text>
+<circle cx="252" cy="438" r="12" fill="#df686b"/>
+<path d="M247.8,433.8 l8.399999999999999,8.399999999999999 M256.2,433.8 l-8.399999999999999,8.399999999999999" fill="none" stroke="#fff" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="334" y="232" font-size="15.5" fill="#1d282f" xml:space="preserve">Target: total cost of soil</text>
+<text x="334" y="253" font-size="15.5" fill="#1d282f" xml:space="preserve"><tspan fill="#198454">Signal</tspan></text>
+<rect x="333" y="271" width="203" height="17" rx="2" fill="#e3f0e0"/>
+<text x="336" y="285" font-size="15.2" fill="#1d282f" xml:space="preserve"><tspan fill="#198454">S1  </tspan>Bob needs 320 cubic feet</text>
+<rect x="333" y="291" width="223" height="17" rx="2" fill="#e3f0e0"/>
+<text x="336" y="305" font-size="15.2" fill="#1d282f" xml:space="preserve"><tspan fill="#198454">S2  </tspan>each bag holds 2 cubic feet</text>
+<rect x="333" y="311" width="164" height="17" rx="2" fill="#e3f0e0"/>
+<text x="336" y="325" font-size="15.2" fill="#1d282f" xml:space="preserve"><tspan fill="#198454">S3  </tspan>each bag costs $12</text>
+<text x="334" y="349" font-size="15.5" fill="#bd3633" font-weight="700" xml:space="preserve">Distractor</text>
+<rect x="333" y="360" width="229" height="17" rx="2" fill="#fae8e2"/>
+<text x="336" y="374" font-size="15.2" fill="#bd3633" xml:space="preserve">D1  each bag weighs 40 pounds</text>
+<rect x="333" y="380" width="253" height="17" rx="2" fill="#fae8e2"/>
+<text x="336" y="394" font-size="15.2" fill="#bd3633" xml:space="preserve">D2  the cart can carry 320 pounds</text>
+<text x="334" y="431" font-size="15.2" fill="#1d282f" xml:space="preserve"><tspan fill="#198454">[S1,S2] </tspan>bags needed = 320 / 2 = 160</text>
+<text x="334" y="451" font-size="15.2" fill="#1d282f" font-weight="700" xml:space="preserve"><tspan fill="#198454">[S3] </tspan>total cost = <tspan fill="#198454">160 × 12 = $1920</tspan></text>
+<circle cx="640" cy="440" r="12" fill="#159665"/>
+<path d="M634.36,440 l3.96,3.84 l7.5600000000000005,-8.28" fill="none" stroke="#fff" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

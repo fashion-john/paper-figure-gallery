@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1221 745" width="1221" height="745" role="img" font-family="Arial, Microsoft YaHei, sans-serif">
+<title>DSR-SQL · A missing table, two query paths</title>
+<desc>Editable adaptation of Figure 7. Hu Lu, Fanghao Li, Dongqi Han, Yao Zhang. © 2026 Association for Computational Linguistics. 图 7，从论文 PDF 裁切并压缩为 WebP。 https://aclanthology.org/2026.emnlp-main.1688/ https://creativecommons.org/licenses/by/4.0/</desc>
+<rect x="0" y="0" width="1221" height="745" fill="#ffffff"/>
+<rect x="10" y="9" width="1200" height="78" rx="7" fill="#eff2f4"/>
+<rect x="10" y="9" width="8" height="78" fill="#8bb6d6"/>
+<text x="43" y="57" font-size="25" fill="#1c4563" font-weight="700" xml:space="preserve">NL Question</text>
+<text x="202" y="57" font-size="24" fill="#1d282f" xml:space="preserve">Please list the countries of the gas stations with transactions taken place in June, 2013.</text>
+<rect x="10" y="128" width="575" height="605" rx="3" fill="#fff" stroke="#d8e0e6" stroke-width="1.8"/>
+<rect x="11" y="130" width="573" height="72" rx="2" fill="#f4f7f8" stroke="#d8e0e6" stroke-width="1.35"/>
+<rect x="10" y="128" width="575" height="7" rx="1" fill="#ca4a44"/>
+<text x="297.5" y="177" font-size="23" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">(a) Traditional Single-Path Pipeline</text>
+<rect x="37" y="239" width="8" height="8" rx="1" fill="#9ab0be"/>
+<text x="57" y="250" font-size="23" fill="#546e82" font-weight="700" xml:space="preserve">Step 1  Pruned Schema Linking</text>
+<rect x="37" y="445" width="8" height="8" rx="1" fill="#9ab0be"/>
+<text x="57" y="456" font-size="23" fill="#546e82" font-weight="700" xml:space="preserve">Step 2  LLM Reasoning</text>
+<rect x="37" y="270" width="521" height="105" rx="3" fill="#fbfcfd" stroke="#dce4eb" stroke-width="1.45"/>
+<text x="56" y="305" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">Tables: transactions_1k, gasstations</text>
+<rect x="52" y="313" width="216" height="21" rx="3" fill="#fae4df"/>
+<text x="56" y="329" font-size="20" fill="#ad3d37" font-weight="700" font-family="Consolas, Courier New, monospace" xml:space="preserve">Missed: yearmonth</text>
+<polygon points="287,391 308,391 297.5,404" fill="#aebdca" stroke-linejoin="round"/>
+<rect x="37" y="476" width="306" height="30" rx="4" fill="#fae4df"/>
+<text x="51" y="497" font-size="19" fill="#943831" font-weight="700" xml:space="preserve">SEMANTIC HALLUCINATION</text>
+<rect x="37" y="520" width="521" height="188" rx="3" fill="#f5f8fa" stroke="#dce4eb" stroke-width="1.45"/>
+<text x="58" y="558" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">SELECT DISTINCT t2.country</text>
+<text x="58" y="586" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">FROM transactions_1k AS t1</text>
+<text x="58" y="614" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">JOIN gasstations AS t2 ON ...</text>
+<text x="58" y="642" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">WHERE <tspan fill="#ad3d37">substr(t1.date, -7, -5) = &#x27;2013-</tspan></text>
+<text x="58" y="670" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve"><tspan fill="#ad3d37">06&#x27;</tspan></text>
+<rect x="635" y="128" width="575" height="605" rx="3" fill="#fff" stroke="#d8e0e6" stroke-width="1.8"/>
+<rect x="636" y="130" width="573" height="72" rx="2" fill="#f4f7f8" stroke="#d8e0e6" stroke-width="1.35"/>
+<rect x="635" y="128" width="575" height="7" rx="1" fill="#2b895e"/>
+<text x="922.5" y="177" font-size="23" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">(b) DSR-SQL Dual-Path (Ours)</text>
+<rect x="662" y="239" width="8" height="8" rx="1" fill="#9ab0be"/>
+<text x="682" y="250" font-size="23" fill="#546e82" font-weight="700" xml:space="preserve">Step 1  Full Schema Preservation</text>
+<rect x="662" y="445" width="8" height="8" rx="1" fill="#9ab0be"/>
+<text x="682" y="456" font-size="23" fill="#546e82" font-weight="700" xml:space="preserve">Step 2  LLM Reasoning</text>
+<rect x="662" y="270" width="521" height="105" rx="3" fill="#fbfcfd" stroke="#dce4eb" stroke-width="1.45"/>
+<text x="681" y="305" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">Tables: ..., transactions_1k,</text>
+<text x="681" y="329" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">gasstations,</text>
+<text x="681" y="353" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve"><tspan fill="#216444">yearmonth</tspan>, ...</text>
+<polygon points="912,391 933,391 922.5,404" fill="#aebdca" stroke-linejoin="round"/>
+<rect x="662" y="476" width="354" height="30" rx="4" fill="#ddf2e2"/>
+<text x="676" y="497" font-size="19" fill="#216444" font-weight="700" xml:space="preserve">CORRECT RELATIONAL LOGIC</text>
+<rect x="662" y="520" width="521" height="188" rx="3" fill="#f5f8fa" stroke="#dce4eb" stroke-width="1.45"/>
+<text x="683" y="558" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">SELECT DISTINCT t2.country</text>
+<text x="683" y="586" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">FROM <tspan fill="#216444">yearmonth</tspan> AS t1</text>
+<text x="683" y="614" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">JOIN gasstations AS t2 ON ...</text>
+<text x="683" y="642" font-size="20" fill="#243949" font-family="Consolas, Courier New, monospace" xml:space="preserve">WHERE <tspan fill="#216444">substr(t1.date, 1, 4) = &#x27;2013&#x27;</tspan></text>
+</svg>

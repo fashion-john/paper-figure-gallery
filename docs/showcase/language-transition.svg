@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 635 488" width="635" height="488" role="img" font-family="Arial, Microsoft YaHei, sans-serif">
+<title>Lost in Multilinguality · Layer-by-layer explanation</title>
+<desc>Editable adaptation of Figure 1. Mingyang Wang, Heike Adel, Lukas Lange, Yihong Liu, Ercong Nie, Jannik Strötgen, Hinrich Schütze. © 2025 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 https://aclanthology.org/2025.acl-long.253/ https://creativecommons.org/licenses/by/4.0/</desc>
+<defs>
+<marker id="arrow1" markerWidth="13" markerHeight="13" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#d7dadb"/></marker>
+<marker id="arrow2" markerWidth="15" markerHeight="15" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#d7dadb"/></marker>
+<marker id="arrow3" markerWidth="15" markerHeight="15" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#75a5c9"/></marker>
+<marker id="arrow4" markerWidth="12" markerHeight="12" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#326d9d"/></marker>
+<marker id="arrow5" markerWidth="12" markerHeight="12" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#674b87"/></marker>
+<marker id="arrow6" markerWidth="12" markerHeight="12" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#99a4a8"/></marker>
+<marker id="arrow7" markerWidth="13" markerHeight="13" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#75a5c9"/></marker>
+<marker id="arrow8" markerWidth="13" markerHeight="13" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#b9a8d0"/></marker>
+</defs>
+<rect x="0" y="0" width="635" height="488" fill="#ffffff"/>
+<polygon points="60,408 88,408 81,428 67,428" fill="#d7dadb" stroke-linejoin="round"/>
+<polygon points="60,26 67,7 81,7 88,26" fill="#d7dadb" stroke-linejoin="round"/>
+<path d="M74,408 L74,380" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M74,356 L74,336" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M74,312 L74,274" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M74,250 L74,229" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M74,206 L74,185" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M74,161 L74,124" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M74,100 L74,79" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M74,56 L74,27" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<polygon points="120,408 148,408 141,428 127,428" fill="#d7dadb" stroke-linejoin="round"/>
+<polygon points="120,26 127,7 141,7 148,26" fill="#d7dadb" stroke-linejoin="round"/>
+<path d="M134,408 L134,380" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M134,356 L134,336" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M134,312 L134,274" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M134,250 L134,229" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M134,206 L134,185" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M134,161 L134,124" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M134,100 L134,79" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M134,56 L134,27" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<polygon points="181,408 209,408 202,428 188,428" fill="#d7dadb" stroke-linejoin="round"/>
+<polygon points="181,26 188,7 202,7 209,26" fill="#d7dadb" stroke-linejoin="round"/>
+<path d="M195,408 L195,380" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M195,356 L195,336" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M195,312 L195,274" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M195,250 L195,229" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M195,206 L195,185" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M195,161 L195,124" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M195,100 L195,79" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M195,56 L195,27" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<polygon points="241,408 269,408 262,428 248,428" fill="#d7dadb" stroke-linejoin="round"/>
+<polygon points="241,26 248,7 262,7 269,26" fill="#d7dadb" stroke-linejoin="round"/>
+<path d="M255,408 L255,380" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M255,356 L255,336" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M255,312 L255,274" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M255,250 L255,229" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M255,206 L255,185" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M255,161 L255,124" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M255,100 L255,79" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M255,56 L255,27" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<polygon points="340,408 368,408 361,428 347,428" fill="#d7dadb" stroke-linejoin="round"/>
+<polygon points="340,26 347,7 361,7 368,26" fill="#326d9d" stroke="#1d282f" stroke-width="1.25" stroke-linejoin="round"/>
+<path d="M354,408 L354,380" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M354,356 L354,336" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M354,312 L354,274" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M354,250 L354,229" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M354,206 L354,185" fill="none" stroke="#d7dadb" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M354,161 L354,124" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5"/>
+<path d="M354,100 L354,79" fill="none" stroke="#75a5c9" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow3)"/>
+<path d="M354,56 L354,27" fill="none" stroke="#75a5c9" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow3)"/>
+<path d="M84,367 L124,367" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M144,367 L185,367" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M205,367 L245,367" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M265,367 L283,367" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="292" cy="367" r="1.3" fill="#d7dadb"/>
+<circle cx="298" cy="367" r="1.3" fill="#d7dadb"/>
+<circle cx="304" cy="367" r="1.3" fill="#d7dadb"/>
+<path d="M310,367 L341,367" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M84,324 L124,324" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M144,324 L185,324" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M205,324 L245,324" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M265,324 L283,324" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="292" cy="324" r="1.3" fill="#d7dadb"/>
+<circle cx="298" cy="324" r="1.3" fill="#d7dadb"/>
+<circle cx="304" cy="324" r="1.3" fill="#d7dadb"/>
+<path d="M310,324 L341,324" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M84,261 L124,261" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M144,261 L185,261" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M205,261 L245,261" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M265,261 L283,261" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="292" cy="261" r="1.3" fill="#d7dadb"/>
+<circle cx="298" cy="261" r="1.3" fill="#d7dadb"/>
+<circle cx="304" cy="261" r="1.3" fill="#d7dadb"/>
+<path d="M310,261 L341,261" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M84,217 L124,217" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M144,217 L185,217" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M205,217 L245,217" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M265,217 L283,217" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="292" cy="217" r="1.3" fill="#d7dadb"/>
+<circle cx="298" cy="217" r="1.3" fill="#d7dadb"/>
+<circle cx="304" cy="217" r="1.3" fill="#d7dadb"/>
+<path d="M310,217 L341,217" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M84,173 L124,173" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M144,173 L185,173" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M205,173 L245,173" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M265,173 L283,173" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="292" cy="173" r="1.3" fill="#d7dadb"/>
+<circle cx="298" cy="173" r="1.3" fill="#d7dadb"/>
+<circle cx="304" cy="173" r="1.3" fill="#d7dadb"/>
+<path d="M310,173 L341,173" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M84,111 L124,111" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M144,111 L185,111" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M205,111 L245,111" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M265,111 L283,111" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="292" cy="111" r="1.3" fill="#d7dadb"/>
+<circle cx="298" cy="111" r="1.3" fill="#d7dadb"/>
+<circle cx="304" cy="111" r="1.3" fill="#d7dadb"/>
+<path d="M310,111 L341,111" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M84,67 L124,67" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M144,67 L185,67" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M205,67 L245,67" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M265,67 L283,67" fill="none" stroke="#d7dadb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="292" cy="67" r="1.3" fill="#d7dadb"/>
+<circle cx="298" cy="67" r="1.3" fill="#d7dadb"/>
+<circle cx="304" cy="67" r="1.3" fill="#d7dadb"/>
+<path d="M310,67 L341,67" fill="none" stroke="#d7dadb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="59" y="372" font-size="16.3" fill="#1d282f" text-anchor="end" xml:space="preserve">0</text>
+<circle cx="74" cy="367" r="10.2" fill="#d7dadb"/>
+<circle cx="134" cy="367" r="10.2" fill="#d7dadb"/>
+<circle cx="195" cy="367" r="10.2" fill="#d7dadb"/>
+<circle cx="255" cy="367" r="10.2" fill="#d7dadb"/>
+<circle cx="354" cy="367" r="10.2" fill="#d7dadb"/>
+<text x="59" y="329" font-size="16.3" fill="#1d282f" text-anchor="end" xml:space="preserve">1</text>
+<circle cx="74" cy="324" r="10.2" fill="#d7dadb"/>
+<circle cx="134" cy="324" r="10.2" fill="#d7dadb"/>
+<circle cx="195" cy="324" r="10.2" fill="#d7dadb"/>
+<circle cx="255" cy="324" r="10.2" fill="#d7dadb"/>
+<circle cx="354" cy="324" r="10.2" fill="#d7dadb"/>
+<text x="59" y="266" font-size="16.3" fill="#1d282f" text-anchor="end" xml:space="preserve">n</text>
+<circle cx="74" cy="261" r="10.2" fill="#d7dadb"/>
+<circle cx="134" cy="261" r="10.2" fill="#d7dadb"/>
+<circle cx="195" cy="261" r="10.2" fill="#d7dadb"/>
+<circle cx="255" cy="261" r="10.2" fill="#d7dadb"/>
+<circle cx="354" cy="261" r="10.2" fill="#d7dadb"/>
+<text x="59" y="222" font-size="16.3" fill="#1d282f" text-anchor="end" xml:space="preserve">n+1</text>
+<circle cx="74" cy="217" r="10.2" fill="#d7dadb"/>
+<circle cx="134" cy="217" r="10.2" fill="#d7dadb"/>
+<circle cx="195" cy="217" r="10.2" fill="#d7dadb"/>
+<circle cx="255" cy="217" r="10.2" fill="#d7dadb"/>
+<circle cx="354" cy="217" r="10.2" fill="#674b87" stroke="#31414f" stroke-width="1.3"/>
+<text x="59" y="178" font-size="16.3" fill="#1d282f" text-anchor="end" xml:space="preserve">n+2</text>
+<circle cx="74" cy="173" r="10.2" fill="#d7dadb"/>
+<circle cx="134" cy="173" r="10.2" fill="#d7dadb"/>
+<circle cx="195" cy="173" r="10.2" fill="#d7dadb"/>
+<circle cx="255" cy="173" r="10.2" fill="#d7dadb"/>
+<circle cx="354" cy="173" r="10.2" fill="#674b87" stroke="#31414f" stroke-width="1.3"/>
+<text x="59" y="116" font-size="16.3" fill="#1d282f" text-anchor="end" xml:space="preserve">30</text>
+<circle cx="74" cy="111" r="10.2" fill="#d7dadb"/>
+<circle cx="134" cy="111" r="10.2" fill="#d7dadb"/>
+<circle cx="195" cy="111" r="10.2" fill="#d7dadb"/>
+<circle cx="255" cy="111" r="10.2" fill="#d7dadb"/>
+<circle cx="354" cy="111" r="10.2" fill="#326d9d" stroke="#31414f" stroke-width="1.3"/>
+<text x="59" y="72" font-size="16.3" fill="#1d282f" text-anchor="end" xml:space="preserve">31</text>
+<circle cx="74" cy="67" r="10.2" fill="#d7dadb"/>
+<circle cx="134" cy="67" r="10.2" fill="#d7dadb"/>
+<circle cx="195" cy="67" r="10.2" fill="#d7dadb"/>
+<circle cx="255" cy="67" r="10.2" fill="#d7dadb"/>
+<circle cx="354" cy="67" r="10.2" fill="#326d9d" stroke="#31414f" stroke-width="1.3"/>
+<text x="10" y="24" font-size="16" fill="#1d282f" xml:space="preserve">Output</text>
+<text x="7" y="424" font-size="16" fill="#1d282f" xml:space="preserve">Embed</text>
+<rect x="73" y="57" width="225" height="35" rx="8" fill="#83accd" opacity="0.62"/>
+<text x="185" y="81.0" font-size="17.7" fill="#1d282f" text-anchor="middle" xml:space="preserve">Language Transition</text>
+<path d="M312,111 L312,33" fill="none" stroke="#326d9d" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="73" y="154" width="225" height="56" rx="8" fill="#c5b9dd" opacity="0.62"/>
+<text x="185" y="177.5" font-size="17.7" fill="#1d282f" text-anchor="middle" xml:space="preserve">Object Extraction</text>
+<text x="185" y="199.5" font-size="17.7" fill="#1d282f" text-anchor="middle" xml:space="preserve">in Latent Language</text>
+<path d="M312,220 L312,137" fill="none" stroke="#674b87" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow5)"/>
+<rect x="73" y="252" width="225" height="62" rx="8" fill="#c7cccd" opacity="0.62"/>
+<text x="185" y="278.5" font-size="17.7" fill="#1d282f" text-anchor="middle" xml:space="preserve">Relation Processing</text>
+<text x="185" y="300.5" font-size="17.7" fill="#1d282f" text-anchor="middle" xml:space="preserve">in Latent Language</text>
+<path d="M312,335 L312,247" fill="none" stroke="#99a4a8" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow6)"/>
+<path d="M365,67 L393,67" fill="none" stroke="#75a5c9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow7)"/>
+<polygon points="396,54 417,60 417,74 396,80" fill="#326d9d" stroke="#1d282f" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M417,67 L461,76" fill="none" stroke="#75a5c9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow7)"/>
+<path d="M365,111 L393,111" fill="none" stroke="#75a5c9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow7)"/>
+<polygon points="396,98 417,104 417,118 396,124" fill="#326d9d" stroke="#1d282f" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M417,111 L461,76" fill="none" stroke="#75a5c9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow7)"/>
+<path d="M388,23 L461,67" fill="none" stroke="#75a5c9" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow7)"/>
+<path d="M365,173 L393,173" fill="none" stroke="#b9a8d0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow8)"/>
+<polygon points="396,160 417,166 417,180 396,186" fill="#674b87" stroke="#1d282f" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M417,173 L461,196" fill="none" stroke="#b9a8d0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow8)"/>
+<path d="M365,217 L393,217" fill="none" stroke="#b9a8d0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow8)"/>
+<polygon points="396,204 417,210 417,224 396,230" fill="#674b87" stroke="#1d282f" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M417,217 L461,196" fill="none" stroke="#b9a8d0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow8)"/>
+<text x="463" y="70" font-size="17.5" fill="#1d282f" xml:space="preserve">“多伦多” (“Toronto”)</text>
+<text x="463" y="90" font-size="17" fill="#1d282f" font-weight="700" font-style="italic" xml:space="preserve"><tspan fill="#326d9d">Chinese</tspan>, wrong</text>
+<circle cx="607" cy="84" r="8.3" fill="#c9554c"/>
+<path d="M604.095,81.095 l5.8100000000000005,5.8100000000000005 M609.905,81.095 l-5.8100000000000005,5.8100000000000005" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="463" y="197" font-size="18" fill="#1d282f" xml:space="preserve">&quot;Ottawa&quot;</text>
+<text x="463" y="219" font-size="17" fill="#1d282f" font-weight="700" font-style="italic" xml:space="preserve"><tspan fill="#674b87">English</tspan>, correct</text>
+<circle cx="607" cy="214" r="8.3" fill="#4c9260"/>
+<path d="M603.099,214 l2.7390000000000003,2.656 l5.229,-5.727" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="405" y="287" width="220" height="104" rx="8" fill="#fff" stroke="#687479" stroke-width="1.6"/>
+<circle cx="435" cy="307" r="10.1" fill="#d7dadb"/>
+<polygon points="421,329 449,329 442,349 428,349" fill="#d7dadb" stroke-linejoin="round"/>
+<polygon points="421,381 428,361 442,361 449,381" fill="#d7dadb" stroke-linejoin="round"/>
+<text x="464" y="312" font-size="16" fill="#1d282f" xml:space="preserve">Layer representation</text>
+<text x="464" y="344" font-size="16" fill="#1d282f" xml:space="preserve">Embedding</text>
+<text x="464" y="376" font-size="16" fill="#1d282f" xml:space="preserve">Unembedding</text>
+<text x="207" y="459" font-size="17" fill="#1d282f" text-anchor="middle" xml:space="preserve">加拿大的首都在哪里? 答案是:</text>
+<text x="207" y="481" font-size="17" fill="#1d282f" text-anchor="middle" xml:space="preserve">(What is the capital of Canada? The answer is:)</text>
+<rect x="430" y="441" width="197" height="39" rx="6" fill="#d4e8cc" stroke="#8aaa79" stroke-width="1.2"/>
+<circle cx="450" cy="460" r="9.1" fill="#4c9260"/>
+<path d="M445.723,460 l3.003,2.912 l5.733,-6.278999999999999" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="466" y="467" font-size="17.4" fill="#1d282f" xml:space="preserve">渥太华 (Ottawa)</text>
+</svg>

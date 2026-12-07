@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 619" width="1220" height="619" role="img" font-family="Arial, Microsoft YaHei, sans-serif">
+<title>TACITREE · Conversations, facts and personas</title>
+<desc>Editable adaptation of Figure 3. Xintong Li, Jalend Bantupalli, Ria Dharmani, Yuwei Zhang, Jingbo Shang. © 2025 Association for Computational Linguistics. 图 3，从论文 PDF 裁切并压缩为 WebP。 https://aclanthology.org/2025.emnlp-main.580/ https://creativecommons.org/licenses/by/4.0/</desc>
+<rect x="0" y="0" width="1220" height="619" fill="#ffffff"/>
+<text x="94" y="129" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">Persona</text>
+<text x="94" y="151" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">Hierarchy</text>
+<text x="77" y="299" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">Fact</text>
+<text x="77" y="321" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">Clustering</text>
+<text x="60" y="535" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">Raw</text>
+<text x="60" y="557" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">Conversation</text>
+<path d="M99,178 L1211,178" fill="none" stroke="#536069" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/>
+<path d="M82,400 L1210,400" fill="none" stroke="#536069" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7"/>
+<path d="M586,47 L339,69" fill="none" stroke="#1d282f" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M619,47 L555,69" fill="none" stroke="#1d282f" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M744,47 L772,69" fill="none" stroke="#1d282f" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M792,47 L980,69" fill="none" stroke="#1d282f" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M339,106 L246,119" fill="none" stroke="#1d282f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M339,106 L451,119" fill="none" stroke="#1d282f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M772,106 L659,119" fill="none" stroke="#1d282f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M772,106 L1084,119" fill="none" stroke="#1d282f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M984,106 L874,119" fill="none" stroke="#1d282f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="562" y="8" width="239" height="41" rx="6" fill="#f3f5f4" stroke="#8c969a" stroke-width="1.25"/>
+<text x="681.5" y="34.62" font-size="18" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Higher-level Persona</text>
+<rect x="255" y="69" width="171" height="38" rx="5" fill="#dae7f8" stroke="#8daacb" stroke-width="1.25"/>
+<text x="340.5" y="94.12" font-size="18" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Music</text>
+<rect x="470" y="69" width="171" height="38" rx="5" fill="#f9c5bf" stroke="#c68983" stroke-width="1.25"/>
+<text x="555.5" y="94.12" font-size="18" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Health</text>
+<rect x="687" y="69" width="171" height="38" rx="5" fill="#fce2ba" stroke="#d4a14f" stroke-width="1.25"/>
+<text x="772.5" y="94.12" font-size="18" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Sport</text>
+<rect x="897" y="69" width="171" height="38" rx="5" fill="#d4edcf" stroke="#8db27c" stroke-width="1.25"/>
+<text x="982.5" y="94.12" font-size="18" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Technology</text>
+<rect x="161" y="119" width="171" height="50" rx="7" fill="#dae7f8" stroke="#8daacb" stroke-width="1.25"/>
+<text x="246.5" y="140.01600000000002" font-size="16.6" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Afrikaans Music</text>
+<text x="246.5" y="159.27200000000002" font-size="16.6" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Lover</text>
+<rect x="366" y="119" width="171" height="50" rx="7" fill="#dae7f8" stroke="#8daacb" stroke-width="1.25"/>
+<text x="451.5" y="140.01600000000002" font-size="16.6" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Learning music</text>
+<text x="451.5" y="159.27200000000002" font-size="16.6" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">cultures</text>
+<rect x="573" y="119" width="171" height="50" rx="7" fill="#fce2ba" stroke="#d4a14f" stroke-width="1.25"/>
+<text x="658.5" y="140.01600000000002" font-size="16.6" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Basketball and</text>
+<text x="658.5" y="159.27200000000002" font-size="16.6" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">swimming</text>
+<rect x="787" y="119" width="171" height="50" rx="7" fill="#d4edcf" stroke="#8db27c" stroke-width="1.25"/>
+<text x="872.5" y="149.644" font-size="16.6" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Robotics and AI</text>
+<rect x="997" y="119" width="171" height="50" rx="7" fill="#fce2ba" stroke="#d4a14f" stroke-width="1.25"/>
+<text x="1082.5" y="149.644" font-size="16.6" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Outdoor Activities</text>
+<path d="M622,214 L754,225" fill="none" stroke="#1d282f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M264 302C303 304 314 335 367 339" fill="none" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M442,281 L508,291" fill="none" stroke="#1d282f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M422,339 L666,313" fill="none" stroke="#1d282f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M827 290Q903 290 900 346" fill="none" stroke="#1d282f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M957 365Q993 365 1017 317" fill="none" stroke="#1d282f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="209" y="189" width="418" height="46" rx="2" fill="#dae7f8" stroke="#8daacb" stroke-width="1.3"/>
+<text x="215" y="207" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Fact: Knew someone who is a passionate fan of Afrikaans music.</text>
+<text x="215" y="222" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Date: 2023/09/25 (Mon)</text>
+<rect x="751" y="201" width="345" height="46" rx="2" fill="#dae7f8" stroke="#8daacb" stroke-width="1.3"/>
+<text x="757" y="219" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Fact: Trying new music and exploring different genres</text>
+<text x="757" y="234" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Date: 2023/07/07 (Tue)</text>
+<rect x="129" y="259" width="313" height="46" rx="2" fill="#fce2ba" stroke="#d4a14f" stroke-width="1.3"/>
+<text x="135" y="277" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Fact: Practicing sports photography with friends</text>
+<text x="135" y="292" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Date: 2023/05/10 (Fri)</text>
+<rect x="507" y="269" width="321" height="46" rx="2" fill="#fce2ba" stroke="#d4a14f" stroke-width="1.3"/>
+<text x="513" y="287" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Fact: Played basketball and soccer in high school.</text>
+<text x="513" y="302" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Date: 2022/09/24 (Sat)</text>
+<rect x="249" y="340" width="348" height="46" rx="2" fill="#fce2ba" stroke="#d4a14f" stroke-width="1.3"/>
+<text x="255" y="358" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Fact: Considering coaching a local youth sports team.</text>
+<text x="255" y="373" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Date: 2022/09/27 (Tue)</text>
+<rect x="921" y="274" width="291" height="46" rx="2" fill="#f9c5bf" stroke="#c68983" stroke-width="1.3"/>
+<text x="927" y="292" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Fact: Had seen a doctor and undergone tests</text>
+<text x="927" y="307" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Date: 2023/02/15 (Wed)</text>
+<rect x="716" y="345" width="246" height="46" rx="2" fill="#f9c5bf" stroke="#c68983" stroke-width="1.3"/>
+<text x="722" y="363" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Fact: Experiencing chronic back pain.</text>
+<text x="722" y="378" font-size="13.25" fill="#1d282f" font-weight="700" xml:space="preserve">Date: 2022/10/24 (Sat)</text>
+<text x="661" y="371" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">LLM</text>
+<text x="661" y="389" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">Retrieval</text>
+<rect x="114" y="410" width="272" height="201" rx="2" fill="#fff" stroke="#4e565a" stroke-width="1.55"/>
+<rect x="115" y="411" width="270" height="22" rx="1" fill="#f6f8f9"/>
+<path d="M114,433 L386,433" fill="none" stroke="#4e565a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="250" y="427" font-size="14.25" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">SESSION 14 (2022/09/24 (Sat) 11:34)</text>
+<g transform="translate(132 446) scale(1.75)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<rect x="194" y="442" width="182" height="60" rx="1.5" fill="#fff" stroke="#646e74" stroke-width="1.3"/>
+<path d="M214 502 l-8 13 l26 -13" fill="#fff" stroke="#646e74" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214.5,502 L231.5,502" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="459" font-size="13.1" fill="#1d282f" xml:space="preserve">I am a huge fan of basketball</text>
+<text x="200" y="474" font-size="13.1" fill="#1d282f" xml:space="preserve">and soccer. I try to get a game</text>
+<text x="200" y="489" font-size="13.1" fill="#1d282f" xml:space="preserve">in whenever I can.</text>
+<rect x="124" y="523" width="182" height="60" rx="1.5" fill="#fff" stroke="#646e74" stroke-width="1.3"/>
+<path d="M264 583 l26 13 l-8 -13" fill="#fff" stroke="#646e74" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M264.5,583 L281.5,583" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="540" font-size="13.1" fill="#1d282f" xml:space="preserve">That sounds like a lot of fun!</text>
+<text x="130" y="555" font-size="13.1" fill="#1d282f" xml:space="preserve">Team sports can be a great</text>
+<text x="130" y="570" font-size="13.1" fill="#1d282f" xml:space="preserve">way to stay active!</text>
+<rect x="329" y="551" width="35" height="25" rx="9" fill="#edf4f7" stroke="#7291a0" stroke-width="1.3"/>
+<path d="M340 575l-3 5 11 -5" fill="#edf4f7" stroke="#7291a0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="338" cy="564" r="2" fill="#587783"/>
+<circle cx="346.5" cy="564" r="2" fill="#587783"/>
+<circle cx="355" cy="564" r="2" fill="#587783"/>
+<text x="250" y="601" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">···</text>
+<rect x="507" y="410" width="272" height="201" rx="2" fill="#fff" stroke="#4e565a" stroke-width="1.55"/>
+<rect x="508" y="411" width="270" height="22" rx="1" fill="#f6f8f9"/>
+<path d="M507,433 L779,433" fill="none" stroke="#4e565a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="643" y="427" font-size="14.25" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">SESSION 59 (2022/10/24 (Sat) 14:10)</text>
+<g transform="translate(525 446) scale(1.75)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<rect x="587" y="442" width="182" height="60" rx="1.5" fill="#fff" stroke="#646e74" stroke-width="1.3"/>
+<path d="M607 502 l-8 13 l26 -13" fill="#fff" stroke="#646e74" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M607.5,502 L624.5,502" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="593" y="459" font-size="13.1" fill="#1d282f" xml:space="preserve">I&#x27;ve been having a lot of pain</text>
+<text x="593" y="474" font-size="13.1" fill="#1d282f" xml:space="preserve">lately, making everyday</text>
+<text x="593" y="489" font-size="13.1" fill="#1d282f" xml:space="preserve">activities really difficult.</text>
+<rect x="517" y="523" width="182" height="60" rx="1.5" fill="#fff" stroke="#646e74" stroke-width="1.3"/>
+<path d="M657 583 l26 13 l-8 -13" fill="#fff" stroke="#646e74" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M657.5,583 L674.5,583" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="523" y="540" font-size="13.1" fill="#1d282f" xml:space="preserve">Can you tell me more about</text>
+<text x="523" y="555" font-size="13.1" fill="#1d282f" xml:space="preserve">the pain you&#x27;re experiencing?</text>
+<text x="523" y="570" font-size="13.1" fill="#1d282f" xml:space="preserve">Where is it located?</text>
+<rect x="722" y="551" width="35" height="25" rx="9" fill="#edf4f7" stroke="#7291a0" stroke-width="1.3"/>
+<path d="M733 575l-3 5 11 -5" fill="#edf4f7" stroke="#7291a0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="731" cy="564" r="2" fill="#587783"/>
+<circle cx="739.5" cy="564" r="2" fill="#587783"/>
+<circle cx="748" cy="564" r="2" fill="#587783"/>
+<text x="643" y="601" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">···</text>
+<rect x="897" y="410" width="272" height="201" rx="2" fill="#fff" stroke="#4e565a" stroke-width="1.55"/>
+<rect x="898" y="411" width="270" height="22" rx="1" fill="#f6f8f9"/>
+<path d="M897,433 L1169,433" fill="none" stroke="#4e565a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1033" y="427" font-size="14.25" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">SESSION 101 (2023/09/25 (Mon) 22:55)</text>
+<g transform="translate(915 446) scale(1.75)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<rect x="977" y="442" width="182" height="60" rx="1.5" fill="#fff" stroke="#646e74" stroke-width="1.3"/>
+<path d="M997 502 l-8 13 l26 -13" fill="#fff" stroke="#646e74" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M997.5,502 L1014.5,502" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="983" y="459" font-size="13.1" fill="#1d282f" xml:space="preserve">I play soft, traditional</text>
+<text x="983" y="474" font-size="13.1" fill="#1d282f" xml:space="preserve">Afrikaans melodies on my</text>
+<text x="983" y="489" font-size="13.1" fill="#1d282f" xml:space="preserve">oud every evening …</text>
+<rect x="907" y="523" width="182" height="60" rx="1.5" fill="#fff" stroke="#646e74" stroke-width="1.3"/>
+<path d="M1047 583 l26 13 l-8 -13" fill="#fff" stroke="#646e74" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1047.5,583 L1064.5,583" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="913" y="540" font-size="13.1" fill="#1d282f" xml:space="preserve">That sounds like a wonderful</text>
+<text x="913" y="555" font-size="13.1" fill="#1d282f" xml:space="preserve">routine! Playing the oud with</text>
+<text x="913" y="570" font-size="13.1" fill="#1d282f" xml:space="preserve">traditional melodies …</text>
+<rect x="1112" y="551" width="35" height="25" rx="9" fill="#edf4f7" stroke="#7291a0" stroke-width="1.3"/>
+<path d="M1123 575l-3 5 11 -5" fill="#edf4f7" stroke="#7291a0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1121" cy="564" r="2" fill="#587783"/>
+<circle cx="1129.5" cy="564" r="2" fill="#587783"/>
+<circle cx="1138" cy="564" r="2" fill="#587783"/>
+<text x="1033" y="601" font-size="18" fill="#1d282f" text-anchor="middle" xml:space="preserve">···</text>
+<text x="444" y="539" font-size="21" fill="#1d282f" text-anchor="middle" xml:space="preserve">···</text>
+<text x="837" y="539" font-size="21" fill="#1d282f" text-anchor="middle" xml:space="preserve">···</text>
+</svg>

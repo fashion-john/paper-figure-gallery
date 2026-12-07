@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>论文原图与 Skill 重绘 · Paper Figure Gallery</title>
+  <meta name="description" content="8 组顶会论文原图与可编辑重绘，附本次提示词和 SVG 源文件。">
+  <meta property="og:title" content="论文原图与 Skill 重绘 · Paper Figure Gallery">
+  <meta property="og:description" content="8 组顶会论文原图与可编辑重绘，附本次提示词和 SVG 源文件。">
+  <meta property="og:image" content="https://fashion-john.github.io/paper-figure-gallery/showcase/social-preview.png">
+  <meta property="og:url" content="https://fashion-john.github.io/paper-figure-gallery/showcase/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./copy-prompt.js" defer></script>
+</head>
+<body class="showcase">
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>论文图集</a>
+      <nav aria-label="主导航">
+        <a class="nav-button" href="../">图集</a>
+        <a class="nav-button current" href="./" aria-current="page">重绘案例</a>
+      </nav>
+      <a class="source-link" href="https://github.com/fashion-john/paper-figure-gallery#安装-skill--install">安装 Skill</a>
+    </div>
+  </header>
+  <main class="shell">
+    <header class="showcase-hero">
+      <h1>论文原图与 Skill 重绘</h1>
+      <p>8 组顶会论文原图与可编辑重绘，附本次提示词和 SVG 源文件。 点击任一图片查看大图。</p>
+    </header>
+    <nav class="showcase-jumps" aria-label="跳到案例">
+      <a href="#rebound">ReBound · 干扰信息对照</a>
+      <a href="#arr-method">ARR · 多轮方法图</a>
+      <a href="#arr-motivation">ARR · 概念图</a>
+      <a href="#tacitree-motivation">IMPLEXCONV · 双列对话</a>
+      <a href="#tacitree-method">TACITREE · 层级框架</a>
+      <a href="#hypercl">HyperCL · 框架与局部机制</a>
+      <a href="#language-transition">多语言事实 · 逐层示意</a>
+      <a href="#dsr-sql">DSR-SQL · 双路径对照</a>
+    </nav>
+    <div id="copy-status" class="showcase-status" role="status"></div>
+    <article class="showcase-case" id="rebound" aria-labelledby="rebound-title">
+      <header class="showcase-case-head">
+        <p class="showcase-context">EMNLP 2026 · 原图 1 · 研究背景</p>
+        <h2 id="rebound-title">把干扰信息带进推理，会算错在哪里？</h2>
+        <p class="showcase-english" lang="en">ReBound · Reasoning with distractors</p>
+      </header>
+      <div class="showcase-comparison">
+        <figure>
+          <figcaption>论文原图 <span lang="en">Original</span></figcaption>
+          <a href="../samples/2026.findings-emnlp.2402-fig-1.webp" aria-label="打开论文原图大图"><img src="../samples/2026.findings-emnlp.2402-fig-1.webp" width="669" height="469" loading="lazy" decoding="async" alt="ReBound · Reasoning with distractors — original"></a>
+        </figure>
+        <figure>
+          <figcaption>Skill 重绘 <span lang="en">Editable redraw</span></figcaption>
+          <a href="./rebound.png" aria-label="打开 Skill 重绘大图"><img src="./rebound.png" width="669" height="469" loading="lazy" decoding="async" alt="ReBound · Reasoning with distractors — redraw"></a>
+        </figure>
+      </div>
+      <p class="showcase-note">重绘保留同一道题、信号与干扰的颜色、两条解题路径和各自的计算结果。人物和机器人用可编辑矢量重画，精简了部分题面文字。</p>
+      <div class="showcase-actions">
+        <button type="button" class="primary-button" data-copy="rebound-prompt" hidden>复制提示词</button>
+        <a href="./rebound.svg" download>下载可编辑 SVG</a>
+        <a href="https://aclanthology.org/2026.findings-emnlp.2402.pdf#page=1">查看原文版面</a>
+        <a href="#rebound" aria-label="链接到这组对照">案例链接</a>
+      </div>
+      <details class="showcase-prompt">
+        <summary>查看本次完整提示词 <span lang="en">Prompt</span></summary>
+        <pre id="rebound-prompt" lang="en">Use $paper-figure-craft to redraw the attached ReBound Figure 1 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2026.findings-emnlp.2402-fig-1.webp.
+
+Match its wide canvas, the single shared question at the top, and the asymmetric side-by-side comparison. Keep green for relevant facts and red for distractors. Preserve the values 320 cubic feet, 2 cubic feet per bag, $12 per bag, 40 pounds, and a 320-pound cart. On the left, show the CoT-style path that uses the cart capacity and arrives at $96. On the right, show the Boundary-First path listing relevant facts separately, calculating 160 bags and $1920. Keep the illustrated person, the two robot roles, and the verdict marks as editable vector shapes. Keep the question, calculations, and highlighting editable. Use the reference aspect ratio and review the SVG at 174 mm wide.</pre>
+        <a href="./rebound-prompt.md">提示词 Markdown</a>
+      </details>
+      <p class="showcase-credit">Jiahui Long, Lidan Shou, Huan Li, Ke Chen. © 2026 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 重绘稿保留源图出处。
+        <a href="https://aclanthology.org/2026.findings-emnlp.2402/">ReBound: Relevance-Boundary Supervision for Distractor-Robust Mathematical Reasoning</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      </p>
+    </article>
+    <article class="showcase-case" id="arr-method" aria-labelledby="arr-method-title">
+      <header class="showcase-case-head">
+        <p class="showcase-context">ACL 2026 · 原图 3 · 方法框架</p>
+        <h2 id="arr-method-title">检索与核验怎样在多轮中配合？</h2>
+        <p class="showcase-english" lang="en">ARR · Multi-perspective reasoning</p>
+      </header>
+      <div class="showcase-comparison">
+        <figure>
+          <figcaption>论文原图 <span lang="en">Original</span></figcaption>
+          <a href="../samples/2026.findings-acl.1868-fig-3.webp" aria-label="打开论文原图大图"><img src="../samples/2026.findings-acl.1868-fig-3.webp" width="672" height="588" loading="lazy" decoding="async" alt="ARR · Multi-perspective reasoning — original"></a>
+        </figure>
+        <figure>
+          <figcaption>Skill 重绘 <span lang="en">Editable redraw</span></figcaption>
+          <a href="./arr-method.png" aria-label="打开 Skill 重绘大图"><img src="./arr-method.png" width="672" height="588" loading="lazy" decoding="async" alt="ARR · Multi-perspective reasoning — redraw"></a>
+        </figure>
+      </div>
+      <p class="showcase-note">重绘保留查询、第一次检索核验、虚线包住的多轮交互和最后作答。角色图标重新绘制，部分对话措辞缩短。</p>
+      <div class="showcase-actions">
+        <button type="button" class="primary-button" data-copy="arr-method-prompt" hidden>复制提示词</button>
+        <a href="./arr-method.svg" download>下载可编辑 SVG</a>
+        <a href="https://aclanthology.org/2026.findings-acl.1868.pdf#page=4">查看原文版面</a>
+        <a href="#arr-method" aria-label="链接到这组对照">案例链接</a>
+      </div>
+      <details class="showcase-prompt">
+        <summary>查看本次完整提示词 <span lang="en">Prompt</span></summary>
+        <pre id="arr-method-prompt" lang="en">Use $paper-figure-craft to redraw the attached ARR Figure 3 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2026.findings-acl.1868-fig-3.webp.
+
+Keep the portrait-leaning panel, pink input query, reasoners in blue blocks, search and document icons on the right, and verifier replies in pale yellow. Frame the middle multi-turn interaction with the same dashed perimeter. Draw the search, verification, retry, and final-answer connectors so the flow can be traced from top to bottom. Preserve the action tags and short illustrative dialogue, including Selected_Doc and Final_Answer. Rebuild the role icons as editable vector shapes and keep the status labels as text. Preserve the original figure&#x27;s role locations and the green final-answer strip. Review at 174 mm wide.</pre>
+        <a href="./arr-method-prompt.md">提示词 Markdown</a>
+      </details>
+      <p class="showcase-credit">Can Xu, Lingyong Yan, Jiayi Wu, Haosen Wang, Shuaiqiang Wang, Yuchen Li, Jizhou Huang, Dawei Yin, Xiang Li. © 2026 Association for Computational Linguistics. 图 3，从论文 PDF 裁切并压缩为 WebP。 重绘稿保留源图出处。
+        <a href="https://aclanthology.org/2026.findings-acl.1868/">Adversarial Yet Cooperative: Multi-Perspective Reasoning in Retrieved-Augmented Language Models</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      </p>
+    </article>
+    <article class="showcase-case" id="arr-motivation" aria-labelledby="arr-motivation-title">
+      <header class="showcase-case-head">
+        <p class="showcase-context">ACL 2026 · 原图 1 · 研究背景</p>
+        <h2 id="arr-motivation-title">多轮检索中，模型如何从困惑走向确定？</h2>
+        <p class="showcase-english" lang="en">ARR · Certainty through search</p>
+      </header>
+      <div class="showcase-comparison">
+        <figure>
+          <figcaption>论文原图 <span lang="en">Original</span></figcaption>
+          <a href="../samples/2026.findings-acl.1868-fig-1.webp" aria-label="打开论文原图大图"><img src="../samples/2026.findings-acl.1868-fig-1.webp" width="650" height="445" loading="lazy" decoding="async" alt="ARR · Certainty through search — original"></a>
+        </figure>
+        <figure>
+          <figcaption>Skill 重绘 <span lang="en">Editable redraw</span></figcaption>
+          <a href="./arr-motivation.png" aria-label="打开 Skill 重绘大图"><img src="./arr-motivation.png" width="650" height="445" loading="lazy" decoding="async" alt="ARR · Certainty through search — redraw"></a>
+        </figure>
+      </div>
+      <p class="showcase-note">重绘保留起伏的概念曲线、三种确定性状态和核验节点。机器人与文档图标重新绘制，曲线依然只表达过程示意。</p>
+      <div class="showcase-actions">
+        <button type="button" class="primary-button" data-copy="arr-motivation-prompt" hidden>复制提示词</button>
+        <a href="./arr-motivation.svg" download>下载可编辑 SVG</a>
+        <a href="https://aclanthology.org/2026.findings-acl.1868.pdf#page=3">查看原文版面</a>
+        <a href="#arr-motivation" aria-label="链接到这组对照">案例链接</a>
+      </div>
+      <details class="showcase-prompt">
+        <summary>查看本次完整提示词 <span lang="en">Prompt</span></summary>
+        <pre id="arr-motivation-prompt" lang="en">Use $paper-figure-craft to redraw the attached ARR Figure 1 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2026.findings-acl.1868-fig-1.webp.
+
+Match the illustrated certainty curve, including the dips between search rounds. Keep the three labeled states Confused (High), Ambiguous (Medium), and Crystallized (Low). Place the reasoner variants above successive parts of the curve and the verification activities below it. Retain the Evidence and Verify &amp; Extract callouts and their arrows. Draw the robots, document, and cloud with individual vector shapes. The curve is a conceptual sketch, so keep the verbal levels and avoid numerical scales or measured points. Keep the same canvas ratio and review at 85 mm wide.</pre>
+        <a href="./arr-motivation-prompt.md">提示词 Markdown</a>
+      </details>
+      <p class="showcase-credit">Can Xu, Lingyong Yan, Jiayi Wu, Haosen Wang, Shuaiqiang Wang, Yuchen Li, Jizhou Huang, Dawei Yin, Xiang Li. © 2026 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 重绘稿保留源图出处。
+        <a href="https://aclanthology.org/2026.findings-acl.1868/">Adversarial Yet Cooperative: Multi-Perspective Reasoning in Retrieved-Augmented Language Models</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      </p>
+    </article>
+    <article class="showcase-case" id="tacitree-motivation" aria-labelledby="tacitree-motivation-title">
+      <header class="showcase-case-head">
+        <p class="showcase-context">EMNLP 2025 · 原图 1 · 研究背景</p>
+        <h2 id="tacitree-motivation-title">旧对话里的哪条线索会改变答案？</h2>
+        <p class="showcase-english" lang="en">IMPLEXCONV · Parallel conversation histories</p>
+      </header>
+      <div class="showcase-comparison">
+        <figure>
+          <figcaption>论文原图 <span lang="en">Original</span></figcaption>
+          <a href="../samples/2025.emnlp-main.580-fig-1.webp" aria-label="打开论文原图大图"><img src="../samples/2025.emnlp-main.580-fig-1.webp" width="603" height="439" loading="lazy" decoding="async" alt="IMPLEXCONV · Parallel conversation histories — original"></a>
+        </figure>
+        <figure>
+          <figcaption>Skill 重绘 <span lang="en">Editable redraw</span></figcaption>
+          <a href="./tacitree-motivation.png" aria-label="打开 Skill 重绘大图"><img src="./tacitree-motivation.png" width="603" height="439" loading="lazy" decoding="async" alt="IMPLEXCONV · Parallel conversation histories — redraw"></a>
+        </figure>
+      </div>
+      <p class="showcase-note">重绘保留两列时间线、红蓝对话、绿色回答和橙色关键词。小头像使用矢量形状重建，部分句子换行重新安排。</p>
+      <div class="showcase-actions">
+        <button type="button" class="primary-button" data-copy="tacitree-motivation-prompt" hidden>复制提示词</button>
+        <a href="./tacitree-motivation.svg" download>下载可编辑 SVG</a>
+        <a href="https://aclanthology.org/2025.emnlp-main.580.pdf#page=1">查看原文版面</a>
+        <a href="#tacitree-motivation" aria-label="链接到这组对照">案例链接</a>
+      </div>
+      <details class="showcase-prompt">
+        <summary>查看本次完整提示词 <span lang="en">Prompt</span></summary>
+        <pre id="tacitree-motivation-prompt" lang="en">Use $paper-figure-craft to redraw the attached IMPLEXCONV Figure 1 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2025.emnlp-main.580-fig-1.webp.
+
+Place the two conversation histories side by side on the original canvas ratio, with a single divider down the center. Keep the dated message order, the red messages containing implicit clues, the blue context messages, and the green assistant reply in each column. Highlight the same words about sports injury and the blog as in the reference. Recreate the person icons with a few editable shapes and use text spans for the word highlights. Keep each date attached to its message and give multi-line replies enough room. Preserve the different reply lengths and review the strings and alignments at 174 mm wide.</pre>
+        <a href="./tacitree-motivation-prompt.md">提示词 Markdown</a>
+      </details>
+      <p class="showcase-credit">Xintong Li, Jalend Bantupalli, Ria Dharmani, Yuwei Zhang, Jingbo Shang. © 2025 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 重绘稿保留源图出处。
+        <a href="https://aclanthology.org/2025.emnlp-main.580/">Toward Multi-Session Personalized Conversation: A Large-Scale Dataset and Hierarchical Tree Framework for Implicit Reasoning</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      </p>
+    </article>
+    <article class="showcase-case" id="tacitree-method" aria-labelledby="tacitree-method-title">
+      <header class="showcase-case-head">
+        <p class="showcase-context">EMNLP 2025 · 原图 3 · 方法框架</p>
+        <h2 id="tacitree-method-title">跨会话的线索怎样组织成树？</h2>
+        <p class="showcase-english" lang="en">TACITREE · Conversations, facts and personas</p>
+      </header>
+      <div class="showcase-comparison">
+        <figure>
+          <figcaption>论文原图 <span lang="en">Original</span></figcaption>
+          <a href="../samples/2025.emnlp-main.580-fig-3.webp" aria-label="打开论文原图大图"><img src="../samples/2025.emnlp-main.580-fig-3.webp" width="1327" height="673" loading="lazy" decoding="async" alt="TACITREE · Conversations, facts and personas — original"></a>
+        </figure>
+        <figure>
+          <figcaption>Skill 重绘 <span lang="en">Editable redraw</span></figcaption>
+          <a href="./tacitree-method.png" aria-label="打开 Skill 重绘大图"><img src="./tacitree-method.png" width="1220" height="619" loading="lazy" decoding="async" alt="TACITREE · Conversations, facts and personas — redraw"></a>
+        </figure>
+      </div>
+      <p class="showcase-note">重绘保留原始对话、事实聚类、人物画像三个层次，以及对应的卡片和连接。会话头像重新绘制，少数长句做了压缩。</p>
+      <div class="showcase-actions">
+        <button type="button" class="primary-button" data-copy="tacitree-method-prompt" hidden>复制提示词</button>
+        <a href="./tacitree-method.svg" download>下载可编辑 SVG</a>
+        <a href="https://aclanthology.org/2025.emnlp-main.580.pdf#page=4">查看原文版面</a>
+        <a href="#tacitree-method" aria-label="链接到这组对照">案例链接</a>
+      </div>
+      <details class="showcase-prompt">
+        <summary>查看本次完整提示词 <span lang="en">Prompt</span></summary>
+        <pre id="tacitree-method-prompt" lang="en">Use $paper-figure-craft to redraw the attached TACITREE Figure 3 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2025.emnlp-main.580-fig-3.webp.
+
+Use the wide figure&#x27;s three horizontal bands in the same order: Persona Hierarchy at the top, Fact Clustering in the middle, and Raw Conversation at the bottom. Keep both dotted dividers, the Music, Health, Sport, and Technology branches, the dated fact cards and the visible links between them. Reconstruct the three conversation snapshots with editable dates, speech balloons, and vector role icons. Preserve the color mapping across facts and the tree. The lower cards and the LLM Retrieval label should remain recognizable at 174 mm wide. Keep text and connectors separately editable.</pre>
+        <a href="./tacitree-method-prompt.md">提示词 Markdown</a>
+      </details>
+      <p class="showcase-credit">Xintong Li, Jalend Bantupalli, Ria Dharmani, Yuwei Zhang, Jingbo Shang. © 2025 Association for Computational Linguistics. 图 3，从论文 PDF 裁切并压缩为 WebP。 重绘稿保留源图出处。
+        <a href="https://aclanthology.org/2025.emnlp-main.580/">Toward Multi-Session Personalized Conversation: A Large-Scale Dataset and Hierarchical Tree Framework for Implicit Reasoning</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      </p>
+    </article>
+    <article class="showcase-case" id="hypercl" aria-labelledby="hypercl-title">
+      <header class="showcase-case-head">
+        <p class="showcase-context">ACL 2024 · 原图 3 · 方法框架</p>
+        <h2 id="hypercl-title">把主路径和局部对比学习放在同一张图</h2>
+        <p class="showcase-english" lang="en">HyperCL · Linked pipelines and graph detail</p>
+      </header>
+      <div class="showcase-comparison">
+        <figure>
+          <figcaption>论文原图 <span lang="en">Original</span></figcaption>
+          <a href="../samples/2024.findings-acl.171-fig-3.webp" aria-label="打开论文原图大图"><img src="../samples/2024.findings-acl.171-fig-3.webp" width="1377" height="646" loading="lazy" decoding="async" alt="HyperCL · Linked pipelines and graph detail — original"></a>
+        </figure>
+        <figure>
+          <figcaption>Skill 重绘 <span lang="en">Editable redraw</span></figcaption>
+          <a href="./hypercl.png" aria-label="打开 Skill 重绘大图"><img src="./hypercl.png" width="1220" height="572" loading="lazy" decoding="async" alt="HyperCL · Linked pipelines and graph detail — redraw"></a>
+        </figure>
+      </div>
+      <p class="showcase-note">重绘保留上下两条路径、虚线反馈、实例视图与本体视图。图节点、拉近与推远的连线和图例都能单独编辑。</p>
+      <div class="showcase-actions">
+        <button type="button" class="primary-button" data-copy="hypercl-prompt" hidden>复制提示词</button>
+        <a href="./hypercl.svg" download>下载可编辑 SVG</a>
+        <a href="https://aclanthology.org/2024.findings-acl.171.pdf#page=5">查看原文版面</a>
+        <a href="#hypercl" aria-label="链接到这组对照">案例链接</a>
+      </div>
+      <details class="showcase-prompt">
+        <summary>查看本次完整提示词 <span lang="en">Prompt</span></summary>
+        <pre id="hypercl-prompt" lang="en">Use $paper-figure-craft to redraw the attached HyperCL Figure 3 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2024.findings-acl.171-fig-3.webp.
+
+Match the two horizontal pipelines. Put the encoder, updated embeddings, node-to-sequence step, decoder, and link prediction in the grey upper band. Keep the relation-aware GATs and concept-aware contrastive loss grouped in the yellow lower band. Preserve the dashed connections from the encoder to the lower entity embeddings and from the contrastive output back to Nodes to Sequences. In the inset, reconstruct both node-link graphs and distinguish the matching and nonmatching pairs with blue and red arrows. Keep the mathematical symbols, arrows, and inset nodes editable, and review the two pipelines at 174 mm wide.</pre>
+        <a href="./hypercl-prompt.md">提示词 Markdown</a>
+      </details>
+      <p class="showcase-credit">Yuhuan Lu, Weijian Yu, Xin Jing, Dingqi Yang. © 2024 Association for Computational Linguistics. 图 3，从论文 PDF 裁切并压缩为 WebP。 重绘稿保留源图出处。
+        <a href="https://aclanthology.org/2024.findings-acl.171/">HyperCL: A Contrastive Learning Framework for Hyper-Relational Knowledge Graph Embedding with Hierarchical Ontology</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      </p>
+    </article>
+    <article class="showcase-case" id="language-transition" aria-labelledby="language-transition-title">
+      <header class="showcase-case-head">
+        <p class="showcase-context">ACL 2025 · 原图 1 · 研究背景</p>
+        <h2 id="language-transition-title">模型在哪一层把 Ottawa 答成了 Toronto？</h2>
+        <p class="showcase-english" lang="en">Lost in Multilinguality · Layer-by-layer explanation</p>
+      </header>
+      <div class="showcase-comparison">
+        <figure>
+          <figcaption>论文原图 <span lang="en">Original</span></figcaption>
+          <a href="../samples/2025.acl-long.253-fig-1.webp" aria-label="打开论文原图大图"><img src="../samples/2025.acl-long.253-fig-1.webp" width="635" height="488" loading="lazy" decoding="async" alt="Lost in Multilinguality · Layer-by-layer explanation — original"></a>
+        </figure>
+        <figure>
+          <figcaption>Skill 重绘 <span lang="en">Editable redraw</span></figcaption>
+          <a href="./language-transition.png" aria-label="打开 Skill 重绘大图"><img src="./language-transition.png" width="635" height="488" loading="lazy" decoding="async" alt="Lost in Multilinguality · Layer-by-layer explanation — redraw"></a>
+        </figure>
+      </div>
+      <p class="showcase-note">重绘保留层号、三段处理区、蓝紫两条输出及中文问题。节点、推断路径和图例使用独立矢量对象。</p>
+      <div class="showcase-actions">
+        <button type="button" class="primary-button" data-copy="language-transition-prompt" hidden>复制提示词</button>
+        <a href="./language-transition.svg" download>下载可编辑 SVG</a>
+        <a href="https://aclanthology.org/2025.acl-long.253.pdf#page=1">查看原文版面</a>
+        <a href="#language-transition" aria-label="链接到这组对照">案例链接</a>
+      </div>
+      <details class="showcase-prompt">
+        <summary>查看本次完整提示词 <span lang="en">Prompt</span></summary>
+        <pre id="language-transition-prompt" lang="en">Use $paper-figure-craft to redraw the attached Lost in Multilinguality Figure 1 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2025.acl-long.253-fig-1.webp.
+
+Keep the vertical stack of layer representations, with the three translucent brackets for relation processing, object extraction, and language transition. Preserve the layer-number anchors and distinguish embeddings, layer representations, and unembeddings with their own shapes. Route the purple intermediate path to Ottawa and the blue final path to Toronto. Keep the Chinese input and the correct/incorrect results in the same positions. Keep the diagram conceptual, all labels and shapes editable, and review the text, arrows and legend at 85 mm wide.</pre>
+        <a href="./language-transition-prompt.md">提示词 Markdown</a>
+      </details>
+      <p class="showcase-credit">Mingyang Wang, Heike Adel, Lukas Lange, Yihong Liu, Ercong Nie, Jannik Strötgen, Hinrich Schütze. © 2025 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 重绘稿保留源图出处。
+        <a href="https://aclanthology.org/2025.acl-long.253/">Lost in Multilinguality: Dissecting Cross-lingual Factual Inconsistency in Transformer Language Models</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      </p>
+    </article>
+    <article class="showcase-case" id="dsr-sql" aria-labelledby="dsr-sql-title">
+      <header class="showcase-case-head">
+        <p class="showcase-context">EMNLP 2026 · 原图 7 · 研究背景</p>
+        <h2 id="dsr-sql-title">少一张表，SQL 为什么会走错？</h2>
+        <p class="showcase-english" lang="en">DSR-SQL · A missing table, two query paths</p>
+      </header>
+      <div class="showcase-comparison">
+        <figure>
+          <figcaption>论文原图 <span lang="en">Original</span></figcaption>
+          <a href="../samples/2026.emnlp-main.1688-fig-7.webp" aria-label="打开论文原图大图"><img src="../samples/2026.emnlp-main.1688-fig-7.webp" width="1221" height="745" loading="lazy" decoding="async" alt="DSR-SQL · A missing table, two query paths — original"></a>
+        </figure>
+        <figure>
+          <figcaption>Skill 重绘 <span lang="en">Editable redraw</span></figcaption>
+          <a href="./dsr-sql.png" aria-label="打开 Skill 重绘大图"><img src="./dsr-sql.png" width="1221" height="745" loading="lazy" decoding="async" alt="DSR-SQL · A missing table, two query paths — redraw"></a>
+        </figure>
+      </div>
+      <p class="showcase-note">重绘保留同一个自然语言问题、两列 Schema 和 SQL 片段。红绿高亮直接落在缺失的表与各自的日期处理上。</p>
+      <div class="showcase-actions">
+        <button type="button" class="primary-button" data-copy="dsr-sql-prompt" hidden>复制提示词</button>
+        <a href="./dsr-sql.svg" download>下载可编辑 SVG</a>
+        <a href="https://aclanthology.org/2026.emnlp-main.1688.pdf#page=12">查看原文版面</a>
+        <a href="#dsr-sql" aria-label="链接到这组对照">案例链接</a>
+      </div>
+      <details class="showcase-prompt">
+        <summary>查看本次完整提示词 <span lang="en">Prompt</span></summary>
+        <pre id="dsr-sql-prompt" lang="en">Use $paper-figure-craft to redraw the attached DSR-SQL Figure 7 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2026.emnlp-main.1688-fig-7.webp.
+
+Keep the shared natural-language question about gas station transactions in June 2013 above two equal-width columns. Match the two vertically aligned steps within each column. In the red column, show that the pruned schema misses yearmonth and that the resulting SQL uses the substring workaround shown in the source. In the green column, keep yearmonth and show the corresponding relational query fragment. Preserve the example&#x27;s ellipses and line breaks where they affect comprehension. Use editable monospaced text for schema and SQL, retain the red/green semantic highlights, and check both columns at 174 mm wide.</pre>
+        <a href="./dsr-sql-prompt.md">提示词 Markdown</a>
+      </details>
+      <p class="showcase-credit">Hu Lu, Fanghao Li, Dongqi Han, Yao Zhang. © 2026 Association for Computational Linguistics. 图 7，从论文 PDF 裁切并压缩为 WebP。 重绘稿保留源图出处。
+        <a href="https://aclanthology.org/2026.emnlp-main.1688/">DSR-SQL: Dual-Schema Reasoning for Text-to-SQL and PI-MCE Optimized Schema Linking</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      </p>
+    </article>
+  </main>
+  <footer class="shell footer">
+    <a href="../">浏览论文图集</a>
+    <a href="https://github.com/fashion-john/paper-figure-gallery">GitHub 源码</a>
+  </footer>
+</body>
+</html>

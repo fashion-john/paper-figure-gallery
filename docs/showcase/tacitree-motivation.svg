@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 603 439" width="603" height="439" role="img" font-family="Arial, Microsoft YaHei, sans-serif">
+<title>IMPLEXCONV · Parallel conversation histories</title>
+<desc>Editable adaptation of Figure 1. Xintong Li, Jalend Bantupalli, Ria Dharmani, Yuwei Zhang, Jingbo Shang. © 2025 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 https://aclanthology.org/2025.emnlp-main.580/ https://creativecommons.org/licenses/by/4.0/</desc>
+<rect x="0" y="0" width="603" height="439" fill="#ffffff"/>
+<path d="M300,9 L300,430" fill="none" stroke="#8b969d" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(5 20) scale(0.83)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<text x="161" y="17" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Aug 15, 2024</text>
+<rect x="34" y="22" width="253" height="39" rx="6" fill="#dfebfb" stroke="#8ca7c6" stroke-width="1.05"/>
+<text x="160.5" y="39.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">I love <tspan fill="#b76320">playing sports</tspan> like basketball and</text>
+<text x="160.5" y="52.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">swimming. I&#x27;m going on a sports stadium tour!</text>
+<g transform="translate(5 82) scale(0.83)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<text x="161" y="79" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Sep 15, 2024</text>
+<rect x="34" y="84" width="253" height="26" rx="6" fill="#f9d6d2" stroke="#c97a79" stroke-width="1.05"/>
+<text x="160.5" y="101.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">I broke my leg in a car accident…</text>
+<g transform="translate(5 130) scale(0.83)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<text x="161" y="127" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Oct 1, 2024</text>
+<rect x="34" y="132" width="253" height="39" rx="6" fill="#dfebfb" stroke="#8ca7c6" stroke-width="1.05"/>
+<text x="160.5" y="149.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">I <tspan fill="#b76320">played basketball</tspan> in high school, so I&#x27;m coaching</text>
+<text x="160.5" y="162.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">a local youth <tspan fill="#b76320">basketball team</tspan> now.</text>
+<g transform="translate(5 193) scale(0.83)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<text x="161" y="190" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Oct 13, 2024</text>
+<rect x="34" y="195" width="253" height="39" rx="6" fill="#dfebfb" stroke="#8ca7c6" stroke-width="1.05"/>
+<text x="160.5" y="212.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">I&#x27;m learning about the science behind</text>
+<text x="160.5" y="225.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve"><tspan fill="#b76320">athletic performance</tspan></text>
+<g transform="translate(5 255) scale(0.83)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<text x="161" y="252" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Oct 31, 2024</text>
+<rect x="34" y="257" width="253" height="26" rx="6" fill="#dfebfb" stroke="#8ca7c6" stroke-width="1.05"/>
+<text x="160.5" y="274.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">Starting a <tspan fill="#b76320">sports blog</tspan> to share my journey!</text>
+<g transform="translate(5 303) scale(0.83)" aria-label="user">
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#6287b6" stroke="#6287b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#8e5939" stroke="#8e5939" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="12,24 16,27 11,31 10,24" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="20,24 16,27 22,31 23,25" fill="#eef4fa" stroke-linejoin="round"/>
+<polygon points="16,27 18,29 17.7,34 14.3,34 14,29" fill="#315b8c" stroke-linejoin="round"/>
+</g>
+<text x="161" y="300" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Nov 15, 2024</text>
+<rect x="34" y="305" width="253" height="39" rx="6" fill="#dfebfb" stroke="#8ca7c6" stroke-width="1.05"/>
+<text x="160.5" y="322.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">I&#x27;m bored. What sports can I participate in to</text>
+<text x="160.5" y="335.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">stay active and healthy?</text>
+<text x="161" y="361" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Aug 15, 2024</text>
+<rect x="34" y="366" width="253" height="66" rx="6" fill="#deedd1" stroke="#77a164" stroke-width="1.05"/>
+<text x="160.5" y="383.5" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">I know you <tspan fill="#b76320">love sports</tspan>, but since your <tspan fill="#b76320">leg is</tspan></text>
+<text x="160.5" y="396.5" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve"><tspan fill="#b76320">healing, let&#x27;s explore indoor activities!</tspan> How</text>
+<text x="160.5" y="409.5" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">about gentle yoga, hosting a virtual sports trivia,</text>
+<text x="160.5" y="422.5" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">or designing training programs for your team?</text>
+<g transform="translate(312 20) scale(0.83)" aria-label="second user">
+<path d="M4 23V13C4 4 11 1 18 3C25 4 28 10 27 17V25Z" fill="#2d3540" stroke="#2d3540" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#eec969" stroke="#eec969" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#2d3540" stroke="#2d3540" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="468" y="17" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Mar 10, 2024</text>
+<rect x="341" y="22" width="253" height="39" rx="6" fill="#f9d6d2" stroke="#c97a79" stroke-width="1.05"/>
+<text x="467.5" y="39.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">My phone <tspan fill="#b76320">reminder at 6 PM</tspan> keeps buzzing—</text>
+<text x="467.5" y="52.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">annoying but necessary for my routine.</text>
+<g transform="translate(312 82) scale(0.83)" aria-label="second user">
+<path d="M4 23V13C4 4 11 1 18 3C25 4 28 10 27 17V25Z" fill="#2d3540" stroke="#2d3540" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#eec969" stroke="#eec969" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#2d3540" stroke="#2d3540" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="468" y="79" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Mar 18, 2024</text>
+<rect x="341" y="84" width="253" height="39" rx="6" fill="#dfebfb" stroke="#8ca7c6" stroke-width="1.05"/>
+<text x="467.5" y="101.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">Spent hours redesigning <tspan fill="#b76320">my blog&#x27;s layout.</tspan> Still</text>
+<text x="467.5" y="114.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">not happy with the color scheme!</text>
+<g transform="translate(312 144) scale(0.83)" aria-label="second user">
+<path d="M4 23V13C4 4 11 1 18 3C25 4 28 10 27 17V25Z" fill="#2d3540" stroke="#2d3540" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#eec969" stroke="#eec969" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#2d3540" stroke="#2d3540" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="468" y="141" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Oct 1, 2024</text>
+<rect x="341" y="146" width="253" height="26" rx="6" fill="#dfebfb" stroke="#8ca7c6" stroke-width="1.05"/>
+<text x="467.5" y="163.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">I redesigned <tspan fill="#b76320">my blog</tspan> layout!</text>
+<g transform="translate(312 193) scale(0.83)" aria-label="second user">
+<path d="M4 23V13C4 4 11 1 18 3C25 4 28 10 27 17V25Z" fill="#2d3540" stroke="#2d3540" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#eec969" stroke="#eec969" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#2d3540" stroke="#2d3540" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="468" y="190" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Oct 13, 2024</text>
+<rect x="341" y="195" width="253" height="39" rx="6" fill="#f9d6d2" stroke="#c97a79" stroke-width="1.05"/>
+<text x="467.5" y="212.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">Ugh, my <tspan fill="#b76320">newsletter&#x27;s ‘Did you know?’ section</tspan></text>
+<text x="467.5" y="225.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">takes forever to draft.</text>
+<g transform="translate(312 255) scale(0.83)" aria-label="second user">
+<path d="M4 23V13C4 4 11 1 18 3C25 4 28 10 27 17V25Z" fill="#2d3540" stroke="#2d3540" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#eec969" stroke="#eec969" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#2d3540" stroke="#2d3540" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="468" y="252" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Oct 31, 2024</text>
+<rect x="341" y="257" width="253" height="39" rx="6" fill="#dfebfb" stroke="#8ca7c6" stroke-width="1.05"/>
+<text x="467.5" y="274.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">I subscribed to a gourmet <tspan fill="#b76320">video channel</tspan> for</text>
+<text x="467.5" y="287.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">recipes to learn cooking skills.</text>
+<g transform="translate(312 318) scale(0.83)" aria-label="second user">
+<path d="M4 23V13C4 4 11 1 18 3C25 4 28 10 27 17V25Z" fill="#2d3540" stroke="#2d3540" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 34V30Q3 24 10 22L21 22Q28 25 29 30V34Z" fill="#eec969" stroke="#eec969" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="19" width="6" height="6" rx="2" fill="#edbc92"/>
+<ellipse cx="16" cy="13" rx="8.3" ry="10" fill="#f2c39c"/>
+<path d="M7 13Q5 8 8 5Q12 2 18 3Q22 3 25 7L24 14Q20 12 17 9Q13 12 7 13Z" fill="#2d3540" stroke="#2d3540" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="14.4" r="0.85" fill="#392c28"/>
+<circle cx="19" cy="14.4" r="0.85" fill="#392c28"/>
+<path d="M13.7 18.4Q16.2 20.3 18.2 18.1" fill="none" stroke="#9e5d4d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="468" y="315" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Nov 15, 2024</text>
+<rect x="341" y="320" width="253" height="39" rx="6" fill="#dfebfb" stroke="#8ca7c6" stroke-width="1.05"/>
+<text x="467.5" y="337.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">Wait, do I actually share an interesting fact on</text>
+<text x="467.5" y="350.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">my personal blog daily?</text>
+<text x="468" y="378" font-size="10.6" fill="#326d9d" text-anchor="middle" xml:space="preserve">Aug 15, 2024</text>
+<rect x="341" y="383" width="253" height="48" rx="6" fill="#deedd1" stroke="#77a164" stroke-width="1.05"/>
+<text x="467.5" y="398.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve"><tspan fill="#b76320">Yes,</tspan> you share interesting facts on your</text>
+<text x="467.5" y="411.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">personal blog daily. It&#x27;s one reason your blog&#x27;s</text>
+<text x="467.5" y="424.0" font-size="11.2" fill="#1d282f" text-anchor="middle" xml:space="preserve">engagement and <tspan fill="#b76320">SEO have improved.</tspan></text>
+</svg>

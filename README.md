@@ -1,12 +1,218 @@
 # Paper Figure Gallery · 顶会论文图集
 
-Find ways to draw a research motivation or explain a method. Browse paired figures from the same paper, inspect the composition, and use the included Codex skill to draw your own editable figure.
+用顶会论文的真实例子，练习画研究动机、方法框架和局部机制。每个重绘案例都附原图、本次用的提示词和可编辑 SVG。
 
-[在线图集](https://fashion-john.github.io/paper-figure-gallery/) · [Codex Skill](skills/paper-figure-craft/SKILL.md)
+Draw editable motivation and method figures with Codex. Compare each redraw with the published figure and reuse the prompt.
 
-| 研究背景 · Motivation | 方法流程 · Method |
+[在线对照 · Before and after](https://fashion-john.github.io/paper-figure-gallery/showcase/) · [论文图集 · Gallery](https://fashion-john.github.io/paper-figure-gallery/) · [安装 Skill · Install](#安装-skill--install)
+
+## 重绘案例 · Worked examples
+
+点图看大图，展开每组下方的提示词即可复现工作流程。文字、箭头、节点和面板在 SVG 里可以单独修改。个别文案和图标的处理见各案例说明。
+
+<!-- showcase:start -->
+
+### ReBound · Reasoning with distractors
+
+**把干扰信息带进推理，会算错在哪里？**　EMNLP 2026 · 图 1 · 研究背景
+
+| 论文原图 · Original | Skill 重绘 · Editable redraw |
 | :---: | :---: |
-| ![遮挡后如何识别原来的推车](skills/paper-figure-craft/assets/object-permanence.svg) | ![文档问答的检索和证据核验流程](skills/paper-figure-craft/assets/document-qa-method.svg) |
+| [![论文原图](docs/samples/2026.findings-emnlp.2402-fig-1.webp)](docs/samples/2026.findings-emnlp.2402-fig-1.webp) | [![Skill 重绘](docs/showcase/rebound.png)](docs/showcase/rebound.png) |
+
+重绘保留同一道题、信号与干扰的颜色、两条解题路径和各自的计算结果。人物和机器人用可编辑矢量重画，精简了部分题面文字。
+
+[原论文 · Paper](https://aclanthology.org/2026.findings-emnlp.2402/) · [可编辑 SVG](docs/showcase/rebound.svg) · [在线对照 · Compare](https://fashion-john.github.io/paper-figure-gallery/showcase/#rebound)
+
+<sub>Jiahui Long, Lidan Shou, Huan Li, Ke Chen. © 2026 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<details>
+<summary>本次重绘提示词 · Prompt used</summary>
+
+```text
+Use $paper-figure-craft to redraw the attached ReBound Figure 1 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2026.findings-emnlp.2402-fig-1.webp.
+
+Match its wide canvas, the single shared question at the top, and the asymmetric side-by-side comparison. Keep green for relevant facts and red for distractors. Preserve the values 320 cubic feet, 2 cubic feet per bag, $12 per bag, 40 pounds, and a 320-pound cart. On the left, show the CoT-style path that uses the cart capacity and arrives at $96. On the right, show the Boundary-First path listing relevant facts separately, calculating 160 bags and $1920. Keep the illustrated person, the two robot roles, and the verdict marks as editable vector shapes. Keep the question, calculations, and highlighting editable. Use the reference aspect ratio and review the SVG at 174 mm wide.
+```
+
+</details>
+
+### ARR · Multi-perspective reasoning
+
+**检索与核验怎样在多轮中配合？**　ACL 2026 · 图 3 · 方法框架
+
+| 论文原图 · Original | Skill 重绘 · Editable redraw |
+| :---: | :---: |
+| [![论文原图](docs/samples/2026.findings-acl.1868-fig-3.webp)](docs/samples/2026.findings-acl.1868-fig-3.webp) | [![Skill 重绘](docs/showcase/arr-method.png)](docs/showcase/arr-method.png) |
+
+重绘保留查询、第一次检索核验、虚线包住的多轮交互和最后作答。角色图标重新绘制，部分对话措辞缩短。
+
+[原论文 · Paper](https://aclanthology.org/2026.findings-acl.1868/) · [可编辑 SVG](docs/showcase/arr-method.svg) · [在线对照 · Compare](https://fashion-john.github.io/paper-figure-gallery/showcase/#arr-method)
+
+<sub>Can Xu, Lingyong Yan, Jiayi Wu, Haosen Wang, Shuaiqiang Wang, Yuchen Li, Jizhou Huang, Dawei Yin, Xiang Li. © 2026 Association for Computational Linguistics. 图 3，从论文 PDF 裁切并压缩为 WebP。 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<details>
+<summary>本次重绘提示词 · Prompt used</summary>
+
+```text
+Use $paper-figure-craft to redraw the attached ARR Figure 3 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2026.findings-acl.1868-fig-3.webp.
+
+Keep the portrait-leaning panel, pink input query, reasoners in blue blocks, search and document icons on the right, and verifier replies in pale yellow. Frame the middle multi-turn interaction with the same dashed perimeter. Draw the search, verification, retry, and final-answer connectors so the flow can be traced from top to bottom. Preserve the action tags and short illustrative dialogue, including Selected_Doc and Final_Answer. Rebuild the role icons as editable vector shapes and keep the status labels as text. Preserve the original figure's role locations and the green final-answer strip. Review at 174 mm wide.
+```
+
+</details>
+
+### ARR · Certainty through search
+
+**多轮检索中，模型如何从困惑走向确定？**　ACL 2026 · 图 1 · 研究背景
+
+| 论文原图 · Original | Skill 重绘 · Editable redraw |
+| :---: | :---: |
+| [![论文原图](docs/samples/2026.findings-acl.1868-fig-1.webp)](docs/samples/2026.findings-acl.1868-fig-1.webp) | [![Skill 重绘](docs/showcase/arr-motivation.png)](docs/showcase/arr-motivation.png) |
+
+重绘保留起伏的概念曲线、三种确定性状态和核验节点。机器人与文档图标重新绘制，曲线依然只表达过程示意。
+
+[原论文 · Paper](https://aclanthology.org/2026.findings-acl.1868/) · [可编辑 SVG](docs/showcase/arr-motivation.svg) · [在线对照 · Compare](https://fashion-john.github.io/paper-figure-gallery/showcase/#arr-motivation)
+
+<sub>Can Xu, Lingyong Yan, Jiayi Wu, Haosen Wang, Shuaiqiang Wang, Yuchen Li, Jizhou Huang, Dawei Yin, Xiang Li. © 2026 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<details>
+<summary>本次重绘提示词 · Prompt used</summary>
+
+```text
+Use $paper-figure-craft to redraw the attached ARR Figure 1 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2026.findings-acl.1868-fig-1.webp.
+
+Match the illustrated certainty curve, including the dips between search rounds. Keep the three labeled states Confused (High), Ambiguous (Medium), and Crystallized (Low). Place the reasoner variants above successive parts of the curve and the verification activities below it. Retain the Evidence and Verify & Extract callouts and their arrows. Draw the robots, document, and cloud with individual vector shapes. The curve is a conceptual sketch, so keep the verbal levels and avoid numerical scales or measured points. Keep the same canvas ratio and review at 85 mm wide.
+```
+
+</details>
+
+### IMPLEXCONV · Parallel conversation histories
+
+**旧对话里的哪条线索会改变答案？**　EMNLP 2025 · 图 1 · 研究背景
+
+| 论文原图 · Original | Skill 重绘 · Editable redraw |
+| :---: | :---: |
+| [![论文原图](docs/samples/2025.emnlp-main.580-fig-1.webp)](docs/samples/2025.emnlp-main.580-fig-1.webp) | [![Skill 重绘](docs/showcase/tacitree-motivation.png)](docs/showcase/tacitree-motivation.png) |
+
+重绘保留两列时间线、红蓝对话、绿色回答和橙色关键词。小头像使用矢量形状重建，部分句子换行重新安排。
+
+[原论文 · Paper](https://aclanthology.org/2025.emnlp-main.580/) · [可编辑 SVG](docs/showcase/tacitree-motivation.svg) · [在线对照 · Compare](https://fashion-john.github.io/paper-figure-gallery/showcase/#tacitree-motivation)
+
+<sub>Xintong Li, Jalend Bantupalli, Ria Dharmani, Yuwei Zhang, Jingbo Shang. © 2025 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<details>
+<summary>本次重绘提示词 · Prompt used</summary>
+
+```text
+Use $paper-figure-craft to redraw the attached IMPLEXCONV Figure 1 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2025.emnlp-main.580-fig-1.webp.
+
+Place the two conversation histories side by side on the original canvas ratio, with a single divider down the center. Keep the dated message order, the red messages containing implicit clues, the blue context messages, and the green assistant reply in each column. Highlight the same words about sports injury and the blog as in the reference. Recreate the person icons with a few editable shapes and use text spans for the word highlights. Keep each date attached to its message and give multi-line replies enough room. Preserve the different reply lengths and review the strings and alignments at 174 mm wide.
+```
+
+</details>
+
+### TACITREE · Conversations, facts and personas
+
+**跨会话的线索怎样组织成树？**　EMNLP 2025 · 图 3 · 方法框架
+
+| 论文原图 · Original | Skill 重绘 · Editable redraw |
+| :---: | :---: |
+| [![论文原图](docs/samples/2025.emnlp-main.580-fig-3.webp)](docs/samples/2025.emnlp-main.580-fig-3.webp) | [![Skill 重绘](docs/showcase/tacitree-method.png)](docs/showcase/tacitree-method.png) |
+
+重绘保留原始对话、事实聚类、人物画像三个层次，以及对应的卡片和连接。会话头像重新绘制，少数长句做了压缩。
+
+[原论文 · Paper](https://aclanthology.org/2025.emnlp-main.580/) · [可编辑 SVG](docs/showcase/tacitree-method.svg) · [在线对照 · Compare](https://fashion-john.github.io/paper-figure-gallery/showcase/#tacitree-method)
+
+<sub>Xintong Li, Jalend Bantupalli, Ria Dharmani, Yuwei Zhang, Jingbo Shang. © 2025 Association for Computational Linguistics. 图 3，从论文 PDF 裁切并压缩为 WebP。 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<details>
+<summary>本次重绘提示词 · Prompt used</summary>
+
+```text
+Use $paper-figure-craft to redraw the attached TACITREE Figure 3 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2025.emnlp-main.580-fig-3.webp.
+
+Use the wide figure's three horizontal bands in the same order: Persona Hierarchy at the top, Fact Clustering in the middle, and Raw Conversation at the bottom. Keep both dotted dividers, the Music, Health, Sport, and Technology branches, the dated fact cards and the visible links between them. Reconstruct the three conversation snapshots with editable dates, speech balloons, and vector role icons. Preserve the color mapping across facts and the tree. The lower cards and the LLM Retrieval label should remain recognizable at 174 mm wide. Keep text and connectors separately editable.
+```
+
+</details>
+
+### HyperCL · Linked pipelines and graph detail
+
+**把主路径和局部对比学习放在同一张图**　ACL 2024 · 图 3 · 方法框架
+
+| 论文原图 · Original | Skill 重绘 · Editable redraw |
+| :---: | :---: |
+| [![论文原图](docs/samples/2024.findings-acl.171-fig-3.webp)](docs/samples/2024.findings-acl.171-fig-3.webp) | [![Skill 重绘](docs/showcase/hypercl.png)](docs/showcase/hypercl.png) |
+
+重绘保留上下两条路径、虚线反馈、实例视图与本体视图。图节点、拉近与推远的连线和图例都能单独编辑。
+
+[原论文 · Paper](https://aclanthology.org/2024.findings-acl.171/) · [可编辑 SVG](docs/showcase/hypercl.svg) · [在线对照 · Compare](https://fashion-john.github.io/paper-figure-gallery/showcase/#hypercl)
+
+<sub>Yuhuan Lu, Weijian Yu, Xin Jing, Dingqi Yang. © 2024 Association for Computational Linguistics. 图 3，从论文 PDF 裁切并压缩为 WebP。 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<details>
+<summary>本次重绘提示词 · Prompt used</summary>
+
+```text
+Use $paper-figure-craft to redraw the attached HyperCL Figure 3 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2024.findings-acl.171-fig-3.webp.
+
+Match the two horizontal pipelines. Put the encoder, updated embeddings, node-to-sequence step, decoder, and link prediction in the grey upper band. Keep the relation-aware GATs and concept-aware contrastive loss grouped in the yellow lower band. Preserve the dashed connections from the encoder to the lower entity embeddings and from the contrastive output back to Nodes to Sequences. In the inset, reconstruct both node-link graphs and distinguish the matching and nonmatching pairs with blue and red arrows. Keep the mathematical symbols, arrows, and inset nodes editable, and review the two pipelines at 174 mm wide.
+```
+
+</details>
+
+### Lost in Multilinguality · Layer-by-layer explanation
+
+**模型在哪一层把 Ottawa 答成了 Toronto？**　ACL 2025 · 图 1 · 研究背景
+
+| 论文原图 · Original | Skill 重绘 · Editable redraw |
+| :---: | :---: |
+| [![论文原图](docs/samples/2025.acl-long.253-fig-1.webp)](docs/samples/2025.acl-long.253-fig-1.webp) | [![Skill 重绘](docs/showcase/language-transition.png)](docs/showcase/language-transition.png) |
+
+重绘保留层号、三段处理区、蓝紫两条输出及中文问题。节点、推断路径和图例使用独立矢量对象。
+
+[原论文 · Paper](https://aclanthology.org/2025.acl-long.253/) · [可编辑 SVG](docs/showcase/language-transition.svg) · [在线对照 · Compare](https://fashion-john.github.io/paper-figure-gallery/showcase/#language-transition)
+
+<sub>Mingyang Wang, Heike Adel, Lukas Lange, Yihong Liu, Ercong Nie, Jannik Strötgen, Hinrich Schütze. © 2025 Association for Computational Linguistics. 图 1，从论文 PDF 裁切并压缩为 WebP。 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<details>
+<summary>本次重绘提示词 · Prompt used</summary>
+
+```text
+Use $paper-figure-craft to redraw the attached Lost in Multilinguality Figure 1 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2025.acl-long.253-fig-1.webp.
+
+Keep the vertical stack of layer representations, with the three translucent brackets for relation processing, object extraction, and language transition. Preserve the layer-number anchors and distinguish embeddings, layer representations, and unembeddings with their own shapes. Route the purple intermediate path to Ottawa and the blue final path to Toronto. Keep the Chinese input and the correct/incorrect results in the same positions. Keep the diagram conceptual, all labels and shapes editable, and review the text, arrows and legend at 85 mm wide.
+```
+
+</details>
+
+### DSR-SQL · A missing table, two query paths
+
+**少一张表，SQL 为什么会走错？**　EMNLP 2026 · 图 7 · 研究背景
+
+| 论文原图 · Original | Skill 重绘 · Editable redraw |
+| :---: | :---: |
+| [![论文原图](docs/samples/2026.emnlp-main.1688-fig-7.webp)](docs/samples/2026.emnlp-main.1688-fig-7.webp) | [![Skill 重绘](docs/showcase/dsr-sql.png)](docs/showcase/dsr-sql.png) |
+
+重绘保留同一个自然语言问题、两列 Schema 和 SQL 片段。红绿高亮直接落在缺失的表与各自的日期处理上。
+
+[原论文 · Paper](https://aclanthology.org/2026.emnlp-main.1688/) · [可编辑 SVG](docs/showcase/dsr-sql.svg) · [在线对照 · Compare](https://fashion-john.github.io/paper-figure-gallery/showcase/#dsr-sql)
+
+<sub>Hu Lu, Fanghao Li, Dongqi Han, Yao Zhang. © 2026 Association for Computational Linguistics. 图 7，从论文 PDF 裁切并压缩为 WebP。 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<details>
+<summary>本次重绘提示词 · Prompt used</summary>
+
+```text
+Use $paper-figure-craft to redraw the attached DSR-SQL Figure 7 as an editable SVG. The reference is also available at https://fashion-john.github.io/paper-figure-gallery/samples/2026.emnlp-main.1688-fig-7.webp.
+
+Keep the shared natural-language question about gas station transactions in June 2013 above two equal-width columns. Match the two vertically aligned steps within each column. In the red column, show that the pruned schema misses yearmonth and that the resulting SQL uses the substring workaround shown in the source. In the green column, keep yearmonth and show the corresponding relational query fragment. Preserve the example's ellipses and line breaks where they affect comprehension. Use editable monospaced text for schema and SQL, retain the red/green semantic highlights, and check both columns at 174 mm wide.
+```
+
+</details>
+
+<!-- showcase:end -->
 
 ## 画廊
 
@@ -14,7 +220,7 @@ Find ways to draw a research motivation or explain a method. Browse paired figur
 
 公开版包含精选论文图和两张原创示例。完整的论文配图、索引和备注保存在项目作者的本地资料库。
 
-## 安装 Skill
+## 安装 Skill · Install
 
 在 Codex 中进入项目，调用 `$skill-installer`，输入仓库中的 Skill 文件夹地址。
 
@@ -22,7 +228,7 @@ Find ways to draw a research motivation or explain a method. Browse paired figur
 $skill-installer https://github.com/fashion-john/paper-figure-gallery/tree/main/skills/paper-figure-craft
 ```
 
-也可以把整个 `skills/paper-figure-craft/` 复制到项目的 `.agents/skills/`。启动或刷新 Codex 后，输入 `$paper-figure-craft`，附上摘要或方法段，并说明图的用途和发表栏宽。
+也可以把整个 `skills/paper-figure-craft/` 复制到项目的 `.agents/skills/`。启动或刷新 Codex 后，附上案例原图并粘贴其提示词即可尝试重绘。画自己的图时，附上摘要或方法段，并说明图的用途和发表栏宽。
 
 > 把这个失败案例画成研究背景图。让两种方法共享同一个输入，并把造成差异的证据标出来。交付可编辑图稿。
 

@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "rebound",
+    "key": "2026.findings-emnlp.2402:1",
+    "title": "把干扰信息带进推理，会算错在哪里？",
+    "english": "ReBound · Reasoning with distractors",
+    "label": "ReBound · 干扰信息对照",
+    "note": "重绘保留同一道题、信号与干扰的颜色、两条解题路径和各自的计算结果。人物和机器人用可编辑矢量重画，精简了部分题面文字。"
+  },
+  {
+    "slug": "arr-method",
+    "key": "2026.findings-acl.1868:3",
+    "title": "检索与核验怎样在多轮中配合？",
+    "english": "ARR · Multi-perspective reasoning",
+    "label": "ARR · 多轮方法图",
+    "note": "重绘保留查询、第一次检索核验、虚线包住的多轮交互和最后作答。角色图标重新绘制，部分对话措辞缩短。"
+  },
+  {
+    "slug": "arr-motivation",
+    "key": "2026.findings-acl.1868:1",
+    "title": "多轮检索中，模型如何从困惑走向确定？",
+    "english": "ARR · Certainty through search",
+    "label": "ARR · 概念图",
+    "note": "重绘保留起伏的概念曲线、三种确定性状态和核验节点。机器人与文档图标重新绘制，曲线依然只表达过程示意。"
+  },
+  {
+    "slug": "tacitree-motivation",
+    "key": "2025.emnlp-main.580:1",
+    "title": "旧对话里的哪条线索会改变答案？",
+    "english": "IMPLEXCONV · Parallel conversation histories",
+    "label": "IMPLEXCONV · 双列对话",
+    "note": "重绘保留两列时间线、红蓝对话、绿色回答和橙色关键词。小头像使用矢量形状重建，部分句子换行重新安排。"
+  },
+  {
+    "slug": "tacitree-method",
+    "key": "2025.emnlp-main.580:3",
+    "title": "跨会话的线索怎样组织成树？",
+    "english": "TACITREE · Conversations, facts and personas",
+    "label": "TACITREE · 层级框架",
+    "note": "重绘保留原始对话、事实聚类、人物画像三个层次，以及对应的卡片和连接。会话头像重新绘制，少数长句做了压缩。"
+  },
+  {
+    "slug": "hypercl",
+    "key": "2024.findings-acl.171:3",
+    "title": "把主路径和局部对比学习放在同一张图",
+    "english": "HyperCL · Linked pipelines and graph detail",
+    "label": "HyperCL · 框架与局部机制",
+    "note": "重绘保留上下两条路径、虚线反馈、实例视图与本体视图。图节点、拉近与推远的连线和图例都能单独编辑。"
+  },
+  {
+    "slug": "language-transition",
+    "key": "2025.acl-long.253:1",
+    "title": "模型在哪一层把 Ottawa 答成了 Toronto？",
+    "english": "Lost in Multilinguality · Layer-by-layer explanation",
+    "label": "多语言事实 · 逐层示意",
+    "note": "重绘保留层号、三段处理区、蓝紫两条输出及中文问题。节点、推断路径和图例使用独立矢量对象。"
+  },
+  {
+    "slug": "dsr-sql",
+    "key": "2026.emnlp-main.1688:7",
+    "title": "少一张表，SQL 为什么会走错？",
+    "english": "DSR-SQL · A missing table, two query paths",
+    "label": "DSR-SQL · 双路径对照",
+    "note": "重绘保留同一个自然语言问题、两列 Schema 和 SQL 片段。红绿高亮直接落在缺失的表与各自的日期处理上。"
+  }
+]

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 572" width="1220" height="572" role="img" font-family="Arial, Microsoft YaHei, sans-serif">
+<title>HyperCL · Linked pipelines and graph detail</title>
+<desc>Editable adaptation of Figure 3. Yuhuan Lu, Weijian Yu, Xin Jing, Dingqi Yang. © 2024 Association for Computational Linguistics. 图 3，从论文 PDF 裁切并压缩为 WebP。 https://aclanthology.org/2024.findings-acl.171/ https://creativecommons.org/licenses/by/4.0/</desc>
+<defs>
+<marker id="arrow1" markerWidth="12" markerHeight="12" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#1d282f"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#1d282f"/></marker>
+<marker id="arrow3" markerWidth="11" markerHeight="11" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#1d282f"/></marker>
+<marker id="arrow4" markerWidth="10" markerHeight="10" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#1d282f"/></marker>
+<marker id="arrow5" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#1d282f"/></marker>
+<marker id="arrow6" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#326d9d"/></marker>
+<marker id="arrow7" markerWidth="7" markerHeight="7" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#bd3633"/></marker>
+</defs>
+<rect x="0" y="0" width="1220" height="572" fill="#ffffff"/>
+<rect x="7" y="8" width="1207" height="221" rx="20" fill="#ebedee"/>
+<rect x="7" y="248" width="1207" height="316" rx="24" fill="#fdf0cd"/>
+<text x="31" y="48" font-size="22" fill="#1d282f" font-weight="700" font-family="Georgia, Cambria, serif" xml:space="preserve">Initial Embeddings</text>
+<text x="344" y="48" font-size="22" fill="#1d282f" font-weight="700" font-family="Georgia, Cambria, serif" xml:space="preserve">Updated Embeddings</text>
+<text x="1189" y="45" font-size="22" fill="#1d282f" font-weight="700" text-anchor="end" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">Link Prediction Pipeline</text>
+<text x="1189" y="548" font-size="22" fill="#1d282f" font-weight="700" text-anchor="end" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">Contrastive Learning Pipeline</text>
+<path d="M207 201V279" fill="none" stroke="#1d282f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M621 390H638V166" fill="none" stroke="#1d282f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)" stroke-dasharray="10 8"/>
+<path d="M159,102 L188,141" fill="none" stroke="#1d282f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M159,186 L188,142" fill="none" stroke="#1d282f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M396,141 L425,103" fill="none" stroke="#1d282f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M396,141 L425,186" fill="none" stroke="#1d282f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M485,103 L513,140" fill="none" stroke="#1d282f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M485,186 L513,140" fill="none" stroke="#1d282f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M762,140 L788,140" fill="none" stroke="#1d282f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M999,140 L1025,140" fill="none" stroke="#1d282f" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="188" y="81" width="209" height="119" rx="20" fill="#f8cdb2" stroke="#1d282f" stroke-width="1.25"/>
+<text x="292.5" y="148.66" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Encoder</text>
+<rect x="513" y="117" width="249" height="47" rx="7" fill="#e0eed8" stroke="#1d282f" stroke-width="1.25"/>
+<text x="637.5" y="147.98" font-size="22" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Nodes to Sequences</text>
+<rect x="789" y="81" width="210" height="119" rx="20" fill="#f8cdb2" stroke="#1d282f" stroke-width="1.25"/>
+<text x="894.0" y="148.66" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Decoder</text>
+<rect x="1026" y="117" width="140" height="47" rx="7" fill="#e0eed8" stroke="#1d282f" stroke-width="1.25"/>
+<text x="1096.0" y="148.32" font-size="23" fill="#1d282f" font-weight="700" text-anchor="middle" xml:space="preserve">Prediction</text>
+<path d="M98 85v38c0 10 61 10 61 0v-38Z" fill="#f5d2d2" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.5" cy="85" rx="30.5" ry="7" fill="#ffe9e6" stroke="#1d282f" stroke-width="1.6"/>
+<text x="128.5" y="113.0" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Cambria Math, Cambria, serif" xml:space="preserve">ℛᵢ</text>
+<path d="M98 169v38c0 10 61 10 61 0v-38Z" fill="#d9e8f4" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="128.5" cy="169" rx="30.5" ry="7" fill="#ebf4fa" stroke="#1d282f" stroke-width="1.6"/>
+<text x="128.5" y="197.0" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Cambria Math, Cambria, serif" xml:space="preserve">ℰ</text>
+<path d="M424 85v38c0 10 61 10 61 0v-38Z" fill="#f5d2d2" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="454.5" cy="85" rx="30.5" ry="7" fill="#ffe9e6" stroke="#1d282f" stroke-width="1.6"/>
+<text x="454.5" y="113.0" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Cambria Math, Cambria, serif" xml:space="preserve">ℛ̂ᵢ</text>
+<path d="M424 169v38c0 10 61 10 61 0v-38Z" fill="#d9e8f4" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="454.5" cy="169" rx="30.5" ry="7" fill="#ebf4fa" stroke="#1d282f" stroke-width="1.6"/>
+<text x="454.5" y="197.0" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Cambria Math, Cambria, serif" xml:space="preserve">ℰ̂</text>
+<rect x="164" y="279" width="358" height="222" rx="36" fill="#ded8ee" stroke="#1d282f" stroke-width="2"/>
+<path d="M207 282V357" fill="none" stroke="#1d282f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)" stroke-dasharray="10 8"/>
+<path d="M125 339L163 385" fill="none" stroke="#1d282f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow3)" stroke-dasharray="10 7"/>
+<path d="M125 436L163 393" fill="none" stroke="#1d282f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow3)" stroke-dasharray="10 7"/>
+<path d="M452 315H477V356" fill="none" stroke="#1d282f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow3)"/>
+<path d="M262,384 L238,384" fill="none" stroke="#1d282f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M425,384 L445,384" fill="none" stroke="#1d282f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M521,390 L543,390" fill="none" stroke="#1d282f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="251" y="292" width="201" height="46" rx="7" fill="#ffcf65" stroke="#1d282f" stroke-width="1.25"/>
+<text x="351.5" y="321.12" font-size="18" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Georgia, Cambria, serif" xml:space="preserve">Relation-Aware GATs</text>
+<rect x="262" y="361" width="164" height="47" rx="6" fill="#f5f0f8" stroke="#1d282f" stroke-width="1.25"/>
+<text x="344.0" y="380.18" font-size="18" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Georgia, Cambria, serif" xml:space="preserve">Concept-Aware</text>
+<text x="344.0" y="401.06" font-size="18" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Georgia, Cambria, serif" xml:space="preserve">Contrastive Loss</text>
+<text x="343" y="452" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Georgia, Cambria, serif" xml:space="preserve">Concept-Aware</text>
+<text x="343" y="482" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Georgia, Cambria, serif" xml:space="preserve">Contrastive Learning</text>
+<path d="M49 315v51c0 10 76 10 76 0v-51Z" fill="#f5af76" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="87.0" cy="315" rx="38.0" ry="7" fill="#ffcfaa" stroke="#1d282f" stroke-width="1.6"/>
+<text x="87.0" y="349.5" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Cambria Math, Cambria, serif" xml:space="preserve">𝒞</text>
+<path d="M49 411v51c0 10 76 10 76 0v-51Z" fill="#f5d2d2" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="87.0" cy="411" rx="38.0" ry="7" fill="#ffe9e6" stroke="#1d282f" stroke-width="1.6"/>
+<text x="87.0" y="445.5" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Cambria Math, Cambria, serif" xml:space="preserve">ℛₒ</text>
+<path d="M176 366v39c0 10 62 10 62 0v-39Z" fill="#d9e8f4" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="207.0" cy="366" rx="31.0" ry="7" fill="#ebf4fa" stroke="#1d282f" stroke-width="1.6"/>
+<text x="207.0" y="394.5" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Cambria Math, Cambria, serif" xml:space="preserve">ℰ̂</text>
+<path d="M445 366v39c0 10 64 10 64 0v-39Z" fill="#d9e8f4" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="477.0" cy="366" rx="32.0" ry="7" fill="#ebf4fa" stroke="#1d282f" stroke-width="1.6"/>
+<text x="477.0" y="394.5" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Cambria Math, Cambria, serif" xml:space="preserve">ℰ̃</text>
+<path d="M544 363v51c0 10 78 10 78 0v-51Z" fill="#d9e8f4" stroke="#1d282f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="583.0" cy="363" rx="39.0" ry="7" fill="#ebf4fa" stroke="#1d282f" stroke-width="1.6"/>
+<text x="583.0" y="397.5" font-size="24" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Cambria Math, Cambria, serif" xml:space="preserve">ℰ̅</text>
+<rect x="657" y="272" width="540" height="238" rx="18" fill="#fff6dc" stroke="#1d282f" stroke-width="2"/>
+<text x="778" y="301" font-size="22" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Georgia, Cambria, serif" xml:space="preserve">Instance View</text>
+<text x="973" y="301" font-size="22" fill="#1d282f" font-weight="700" text-anchor="middle" font-family="Georgia, Cambria, serif" xml:space="preserve">Ontology View</text>
+<rect x="698" y="312" width="174" height="180" rx="26" fill="#e2dcee" stroke="#1d282f" stroke-width="1.9" stroke-dasharray="6 6"/>
+<rect x="886" y="312" width="174" height="180" rx="26" fill="#e2dcee" stroke="#1d282f" stroke-width="1.9" stroke-dasharray="6 6"/>
+<path d="M728,348 L764,395" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M764,395 L735,450" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M735,450 L819,450" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M764,395 L818,351" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M764,395 L825,400" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1018,347 L942.9845652924403,350.29738174538727" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow5)"/>
+<path d="M990,402 L934.9936558284579,400.4505255162946" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow5)"/>
+<path d="M990,402 L944.6152429424932,444.99608563342747" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow5)"/>
+<path d="M1032,454 L1000.053393713402,414.44705888325956" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow5)"/>
+<path d="M1032,454 L1020.0757654156889,362.8647785341942" fill="none" stroke="#1d282f" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow5)"/>
+<path d="M834,351 L911,351" fill="none" stroke="#326d9d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow6)" marker-start="url(#arrow6)"/>
+<path d="M841,400 L903,400" fill="none" stroke="#326d9d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow6)" marker-start="url(#arrow6)"/>
+<path d="M835,450 L917,456" fill="none" stroke="#326d9d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow6)" marker-start="url(#arrow6)"/>
+<path d="M841,400 L911,351" fill="none" stroke="#bd3633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow7)" marker-start="url(#arrow7)"/>
+<path d="M841,400 L917,456" fill="none" stroke="#bd3633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow7)" marker-start="url(#arrow7)"/>
+<circle cx="728" cy="348" r="15.4" fill="#f5d2d2" stroke="#1d282f" stroke-width="1.45"/>
+<text x="728" y="353.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">k₁</text>
+<circle cx="764" cy="395" r="15.4" fill="#f5d2d2" stroke="#1d282f" stroke-width="1.45"/>
+<text x="764" y="400.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">r₁</text>
+<circle cx="735" cy="450" r="15.4" fill="#f5d2d2" stroke="#1d282f" stroke-width="1.45"/>
+<text x="735" y="455.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">k₂</text>
+<circle cx="818" cy="351" r="15.4" fill="#f2f4f5" stroke="#1d282f" stroke-width="1.45"/>
+<text x="818" y="356.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">e₁</text>
+<circle cx="825" cy="400" r="15.4" fill="#f2f4f5" stroke="#1d282f" stroke-width="1.45"/>
+<text x="825" y="405.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">e₂</text>
+<circle cx="819" cy="450" r="15.4" fill="#f2f4f5" stroke="#1d282f" stroke-width="1.45"/>
+<text x="819" y="455.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">e₃</text>
+<circle cx="927" cy="351" r="15.4" fill="#f2f4f5" stroke="#1d282f" stroke-width="1.45"/>
+<text x="927" y="356.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">e₁</text>
+<circle cx="919" cy="400" r="15.4" fill="#f2f4f5" stroke="#1d282f" stroke-width="1.45"/>
+<text x="919" y="405.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">e₂</text>
+<circle cx="933" cy="456" r="15.4" fill="#f2f4f5" stroke="#1d282f" stroke-width="1.45"/>
+<text x="933" y="461.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">e₃</text>
+<circle cx="1018" cy="347" r="15.4" fill="#ffc383" stroke="#1d282f" stroke-width="1.45"/>
+<text x="1018" y="352.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">c₁</text>
+<circle cx="990" cy="402" r="15.4" fill="#ffc383" stroke="#1d282f" stroke-width="1.45"/>
+<text x="990" y="407.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">c₂</text>
+<circle cx="1032" cy="454" r="15.4" fill="#ffc383" stroke="#1d282f" stroke-width="1.45"/>
+<text x="1032" y="459.2" font-size="17" fill="#1d282f" text-anchor="middle" font-family="Georgia, Cambria, serif" font-style="italic" xml:space="preserve">c₃</text>
+<path d="M1075,371 L1100,371" fill="none" stroke="#326d9d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow6)" marker-start="url(#arrow6)"/>
+<text x="1107" y="375" font-size="16" fill="#1d282f" font-weight="700" font-family="Georgia, Cambria, serif" xml:space="preserve">Pull close</text>
+<path d="M1075,417 L1100,417" fill="none" stroke="#bd3633" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow7)" marker-start="url(#arrow7)"/>
+<text x="1107" y="421" font-size="16" fill="#1d282f" font-weight="700" font-family="Georgia, Cambria, serif" xml:space="preserve">Push apart</text>
+</svg>
