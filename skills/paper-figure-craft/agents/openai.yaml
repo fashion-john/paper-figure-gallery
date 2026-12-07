@@ -1,4 +1,4 @@
 interface:
-  display_name: "科研图设计 · 论文画廊"
-  short_description: "从顶会画廊提炼构图方法，绘制可编辑的研究动机图与方法框架图"
-  default_prompt: "用 $paper-figure-craft 把下面的方法画成可编辑的论文框架图，并检查缩到双栏通栏宽度后的可读性。"
+  display_name: "Paper Figure Craft · 科研绘图"
+  short_description: "根据研究说明原创科研图，或从给定附图重绘可编辑源稿"
+  default_prompt: "用 $paper-figure-craft 根据下面的方法资料，原创绘制一张可编辑框架图并检查通栏预览。"

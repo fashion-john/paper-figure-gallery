@@ -1,18 +1,18 @@
 # Paper Figure Craft · 科研绘图 Skill
 
-**用 Codex 从论文稿件、方法描述或参考图绘制可编辑的科研配图。**
+**给出研究提示词或上传方法资料，Codex 就能设计并画出可编辑的科研图。也支持按附图忠实重绘。**
 
 Paper Figure Craft 会读你的研究内容，找到一张图需要解释的科学关系，再把它变成研究动机图、方法框架图、局部机制图或评测流程图。它从顶会论文图中提炼构图方法，交付可编辑源稿和预览，并按投稿栏宽检查标签和连线。
 
-An open-source Codex skill for designing research teasers and method diagrams, or rebuilding reference figures as editable drawings.
+An open-source Codex skill for creating editable research figures from a brief or manuscript and for faithfully redrawing supplied figures.
 
-[安装 Skill · Install](#安装-skill--install) · [8 组原图与重绘 · Examples](#重绘案例--worked-examples) · [6 张外部图复测 · Benchmark](docs/skill-cross-validation.md) · [查看 Skill 源文件](skills/paper-figure-craft/SKILL.md)
+[安装 Skill · Install](#安装-skill--install) · [从文字原创 · Create from text](docs/text-to-figure.md) · [8 组原图与重绘 · Redraws](#重绘案例--worked-examples) · [外部复测 · Benchmark](docs/skill-cross-validation.md) · [Skill 源文件](skills/paper-figure-craft/SKILL.md)
 
-| 论文原图 · ReBound Figure 1 | Paper Figure Craft · 可编辑重绘 |
+| 短提示词 → 研究动机图 | 方法资料 → 方法框架图 |
 | :---: | :---: |
-| [![ReBound 原图，左右对照两种推理路径](docs/samples/2026.findings-emnlp.2402-fig-1.webp)](docs/samples/2026.findings-emnlp.2402-fig-1.webp) | [![Paper Figure Craft 重绘，角色、文字、箭头和路径可编辑](docs/showcase/rebound.png)](docs/showcase/rebound.svg) |
+| [![以港口通道通告为例的原创动机图](docs/originals/temporal-notices.png)](docs/originals/temporal-notices.svg) | [![巡检车双层地图的原创框架图](docs/originals/inspection-map.png)](docs/originals/inspection-map.svg) |
 
-ReBound 图 1，EMNLP 2026。原图由 Jiahui Long、Lidan Shou、Huan Li 和 Ke Chen 创作，从论文 PDF 裁切并压缩为 WebP。[原论文](https://aclanthology.org/2026.findings-emnlp.2402/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [本次重绘提示词](docs/showcase/rebound-prompt.md) · [可编辑 SVG](docs/showcase/rebound.svg)
+这两幅图分别由短提示词和方法稿直接生成。Skill 自主选择版式，并用可编辑的图形和文字呈现证据、状态及回路。[实际提示词、输入资料和通栏预览](docs/text-to-figure.md)
 
 ## 能帮你画什么 · What you can make
 

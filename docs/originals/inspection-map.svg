@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="94.06875mm" viewBox="0 0 1600 865" role="img" aria-labelledby="figure-title figure-description" font-family="Arial, Helvetica, sans-serif" fill="#17293A">
+  <title id="figure-title">Dual-layer mapping for an inspection vehicle</title>
+  <desc id="figure-description">The capture time of an RGB-D frame is matched to a vehicle pose in the timestamped odometry trajectory. An unmatched frame goes to the registration review queue with its frame ID and capture time. Successful registration projects depth to the workshop grid, yielding valid observations tagged with cell ID, frame ID, and capture time. For each cell, three consecutive valid observations that agree produce a confirmed state and evidence in the long-term layer. Otherwise, the cell and evidence are cached in the candidate layer. With the next registered observation for the same cell, the cached observations return to the consistency check. Downstream use reads both layers. The illustrative histories are OCCUPIED, OCCUPIED, OCCUPIED and OCCUPIED, FREE, OCCUPIED.</desc>
+  <defs>
+    <marker id="arrow-neutral" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L11 6 0 12Z" fill="#475E75"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L11 6 0 12Z" fill="#245D8D"/>
+    </marker>
+    <marker id="arrow-confirmed" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L11 6 0 12Z" fill="#11685D"/>
+    </marker>
+    <marker id="arrow-candidate" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L11 6 0 12Z" fill="#854617"/>
+    </marker>
+  </defs>
+  <rect id="white-background" width="1600" height="865" fill="#FFFFFF"/>
+
+  <g id="stage-headings">
+    <text x="38" y="64" font-size="36" font-weight="700">Register the frame</text>
+    <path d="M382 53H825" fill="none" stroke="#CCD8E3" stroke-width="2"/>
+    <text x="879" y="64" font-size="36" font-weight="700">Update the local map</text>
+    <path d="M1260 53H1557" fill="none" stroke="#CCD8E3" stroke-width="2"/>
+  </g>
+
+  <g id="inputs">
+    <g id="rgbd-frame">
+      <rect x="38" y="108" width="210" height="150" rx="14" fill="#F7FAFC" stroke="#C7D7E6" stroke-width="2"/>
+      <g id="rgb-thumbnail">
+        <rect x="55" y="121" width="78" height="58" rx="6" fill="#E3EEF5" stroke="#9CB5C7" stroke-width="2"/>
+        <path d="M57 155H131V173Q131 177 127 177H61Q57 177 57 173Z" fill="#C2D5E1"/>
+        <path d="M57 174L82 154M130 174L109 154M57 164H131" fill="none" stroke="#8EA9BD" stroke-width="1.8"/>
+        <path d="M99 151H121V166H99Z" fill="#D7AB7C" stroke="#886949" stroke-width="1.6"/>
+        <path d="M95 146H117L121 151H99Z" fill="#F1D1AA" stroke="#886949" stroke-width="1.6"/>
+        <path d="M64 148V133H91V148M64 139H91M70 140V148M85 133V139" fill="none" stroke="#52758D" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <g id="depth-thumbnail">
+        <rect x="139" y="121" width="78" height="58" rx="6" fill="#E7F0F7" stroke="#9CB5C7" stroke-width="2"/>
+        <path d="M141 155H215V173Q215 177 211 177H145Q141 177 141 173Z" fill="#719DBF"/>
+        <path d="M147 155H210L214 164H143Z" fill="#A4C1D8"/>
+        <path d="M148 133H175V148H148Z" fill="#BED1E1"/>
+        <path d="M183 150H205V167H183Z" fill="#345F82"/>
+        <path d="M179 145H201L205 150H183Z" fill="#567FA0"/>
+      </g>
+      <text x="55" y="215" font-size="28" font-weight="700">RGB-D frame</text>
+      <text x="55" y="242" font-size="24.5" fill="#41566B">F<tspan baseline-shift="-5px" font-size="18">t</tspan> &#183; capture time</text>
+    </g>
+
+    <g id="odometry-trajectory">
+      <rect x="38" y="276" width="210" height="157" rx="14" fill="#F7FAFC" stroke="#C7D7E6" stroke-width="2"/>
+      <g id="odometry-waypoints" fill="none">
+        <path d="M58 318C82 319 91 302 115 303S145 318 167 313 196 296 221 301" stroke="#7095B4" stroke-width="2.6" stroke-linecap="round"/>
+        <g fill="#FFFFFF" stroke="#245D8D" stroke-width="2.2">
+          <circle cx="58" cy="318" r="4.8"/>
+          <circle cx="114" cy="303" r="4.8"/>
+          <circle cx="167" cy="313" r="4.8"/>
+          <circle cx="221" cy="301" r="4.8"/>
+        </g>
+      </g>
+      <text x="55" y="357" font-size="28" font-weight="700">Odometry</text>
+      <text x="55" y="387" font-size="24.5" fill="#41566B">Timestamped</text>
+      <text x="55" y="416" font-size="24.5" fill="#41566B">trajectory</text>
+    </g>
+  </g>
+
+  <g id="pose-matching">
+    <rect x="292" y="145" width="177" height="221" rx="14" fill="#F6FAFD" stroke="#A9C5DF" stroke-width="2"/>
+    <g id="capture-time-icon" fill="none" stroke="#245D8D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="380.5" cy="195" r="25"/>
+      <path d="M380.5 180V195L392 202"/>
+      <circle cx="380.5" cy="195" r="2.4" fill="#245D8D" stroke="none"/>
+    </g>
+    <text x="380.5" y="263" text-anchor="middle" font-size="28" font-weight="700">Match pose</text>
+    <text x="380.5" y="303" text-anchor="middle" font-size="24.5" fill="#41566B">By frame</text>
+    <text x="380.5" y="334" text-anchor="middle" font-size="24.5" fill="#41566B">capture time</text>
+  </g>
+
+  <g id="depth-projection">
+    <rect x="578" y="108" width="247" height="325" rx="14" fill="#F7FAFC" stroke="#C7D7E6" stroke-width="2"/>
+    <text x="600" y="150" font-size="29" font-weight="700">Project depth</text>
+    <text x="600" y="180" font-size="24.5" fill="#41566B">to workshop grid</text>
+    <g id="workshop-grid" transform="translate(636.5 201)">
+      <rect width="130" height="83" rx="3" fill="#FFFFFF" stroke="#7095B4" stroke-width="2"/>
+      <rect x="65" y="27.7" width="32.5" height="27.6" fill="#CCDFEE"/>
+      <path d="M32.5 0V83M65 0V83M97.5 0V83M0 27.7H130M0 55.3H130" fill="none" stroke="#91AFC8" stroke-width="2"/>
+      <g fill="#245D8D">
+        <circle cx="75" cy="39.5" r="2.8"/>
+        <circle cx="81.5" cy="45.5" r="2.8"/>
+        <circle cx="88" cy="36" r="2.8"/>
+      </g>
+    </g>
+    <path d="M600 304H803" fill="none" stroke="#C7D7E6" stroke-width="2"/>
+    <text x="600" y="340" font-size="25" font-weight="700" fill="#245D8D">Valid observation</text>
+    <text x="600" y="375" font-size="24.5" fill="#41566B">Cell ID &#183; frame ID</text>
+    <text x="600" y="406" font-size="24.5" fill="#41566B">Capture time</text>
+  </g>
+
+  <g id="per-cell-consistency-check">
+    <rect x="879" y="161" width="256" height="206" rx="16" fill="#E9F3FC" stroke="#8FB5D6" stroke-width="2.4"/>
+    <text x="1007" y="207" text-anchor="middle" font-size="31" font-weight="700" fill="#184A74">Per-cell check</text>
+    <path d="M903 226H1111" fill="none" stroke="#BDD3E7" stroke-width="2"/>
+    <text x="1007" y="264" text-anchor="middle" font-size="27">Do 3 consecutive</text>
+    <text x="1007" y="298" text-anchor="middle" font-size="27">valid observations</text>
+    <text x="1007" y="332" text-anchor="middle" font-size="27">agree?</text>
+  </g>
+
+  <g id="local-map-layers">
+    <text x="1248" y="107" font-size="29" font-weight="700">Dual-layer local map</text>
+    <g id="long-term-layer">
+      <rect x="1248" y="128" width="308" height="126" rx="14" fill="#EAF6F1" stroke="#A2CBBE" stroke-width="2"/>
+      <g id="confirmed-map-cell" transform="translate(1265 171)">
+        <rect width="52" height="42" rx="2" fill="#FFFFFF" stroke="#689A8D" stroke-width="2"/>
+        <rect x="26" y="14" width="13" height="14" fill="#11685D"/>
+        <path d="M13 0V42M26 0V42M39 0V42M0 14H52M0 28H52" fill="none" stroke="#81AA9F" stroke-width="1.7"/>
+        <path d="M29 21L32 24 36.5 18.5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="1331" y="169" font-size="27.5" font-weight="700" fill="#125E55">Long-term layer</text>
+      <text x="1331" y="203" font-size="24.5">Confirmed state</text>
+      <text x="1331" y="233" font-size="24.5">and evidence</text>
+    </g>
+
+    <g id="candidate-layer">
+      <rect x="1248" y="266" width="308" height="149" rx="14" fill="#FFF3E6" stroke="#DEC29E" stroke-width="2"/>
+      <g id="candidate-map-cell" transform="translate(1265 309)">
+        <rect width="52" height="42" rx="2" fill="#FFFFFF" stroke="#A9855D" stroke-width="2"/>
+        <rect x="26" y="14" width="13" height="14" fill="#F4D9B8"/>
+        <path d="M13 0V42M26 0V42M39 0V42M0 14H52M0 28H52" fill="none" stroke="#BAA082" stroke-width="1.7"/>
+        <circle cx="32.5" cy="21" r="3" fill="#854617"/>
+      </g>
+      <text x="1331" y="310" font-size="27.5" font-weight="700" fill="#854617">Candidate layer</text>
+      <text x="1331" y="348" font-size="24.5">Cell and cached</text>
+      <text x="1331" y="378" font-size="24.5">evidence</text>
+    </g>
+  </g>
+
+  <g id="review-queue">
+    <rect x="292" y="454" width="378" height="114" rx="14" fill="#F7FAFC" stroke="#C7D7E6" stroke-width="2"/>
+    <g id="queued-frame-records" fill="#F7FAFC" stroke="#61778B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="322" y="482" width="30" height="30" rx="4"/>
+      <rect x="317" y="487" width="30" height="30" rx="4"/>
+      <rect x="312" y="492" width="30" height="30" rx="4"/>
+      <path d="M319 502H335M319 511H332" fill="none"/>
+    </g>
+    <text x="367" y="488" font-size="28" font-weight="700">Review queue</text>
+    <text x="367" y="521" font-size="24.5" fill="#41566B">Frame ID &#183; capture time</text>
+    <text x="367" y="551" font-size="24.5" fill="#41566B">For registration checks</text>
+  </g>
+
+  <g id="downstream-read">
+    <rect x="1349" y="465" width="207" height="91" rx="14" fill="#F7FAFC" stroke="#C7D7E6" stroke-width="2"/>
+    <text x="1452.5" y="501" text-anchor="middle" font-size="27" font-weight="700">Downstream</text>
+    <text x="1452.5" y="534" text-anchor="middle" font-size="24" fill="#41566B">Read both layers</text>
+  </g>
+
+  <g id="framework-connectors" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path id="frame-to-pose-match" d="M248 189H292" stroke="#245D8D" marker-end="url(#arrow-blue)"/>
+    <path id="odometry-to-pose-match" d="M248 341H292" stroke="#245D8D" marker-end="url(#arrow-blue)"/>
+    <path id="pose-match-to-projection" d="M469 252H578" stroke="#245D8D" marker-end="url(#arrow-blue)"/>
+    <path id="unmatched-frame-to-review" d="M380.5 366V454" stroke="#475E75" marker-end="url(#arrow-neutral)"/>
+    <path id="valid-observation-to-check" d="M825 252H879" stroke="#245D8D" marker-end="url(#arrow-blue)"/>
+    <path id="agreement-to-long-term-layer" d="M1135 191H1248" stroke="#11685D" marker-end="url(#arrow-confirmed)"/>
+    <path id="pending-to-candidate-layer" d="M1135 330H1248" stroke="#854617" marker-end="url(#arrow-candidate)"/>
+    <path id="candidate-cache-to-consistency-check" d="M1333 415V524Q1333 536 1321 536H1019Q1007 536 1007 524V367" stroke="#854617" stroke-dasharray="8 6" marker-end="url(#arrow-candidate)"/>
+    <path id="long-term-to-downstream" d="M1556 191H1577V432Q1577 442 1567 442H1462.5Q1452.5 442 1452.5 452V465" stroke="#475E75" marker-end="url(#arrow-neutral)"/>
+    <path id="candidate-to-downstream-junction" d="M1556 330H1577" stroke="#475E75"/>
+    <circle id="downstream-read-junction" cx="1577" cy="330" r="4.2" fill="#475E75" stroke="none"/>
+  </g>
+
+  <g id="framework-conditions" font-size="24.5">
+    <text x="523.5" y="232" text-anchor="middle" fill="#245D8D">Matched</text>
+    <text x="395" y="419" fill="#41566B">No match</text>
+    <text x="1191.5" y="174" text-anchor="middle" font-weight="700" fill="#125E55">Yes</text>
+    <text x="1191.5" y="313" text-anchor="middle" font-weight="700" fill="#854617">Not yet</text>
+    <text x="1170" y="477" text-anchor="middle" font-weight="700" fill="#854617">Same-cell observations</text>
+    <text x="1170" y="509" text-anchor="middle" font-size="24" fill="#854617">on the next registered frame</text>
+  </g>
+
+  <g id="one-cell-example">
+    <rect x="38" y="594" width="1518" height="251" rx="16" fill="#F6F9FC" stroke="#C7D7E6" stroke-width="2"/>
+    <text x="64" y="635" font-size="32" font-weight="700">Illustration for one map cell</text>
+    <text x="64" y="671" font-size="24.5" fill="#41566B">Three consecutive valid observations</text>
+
+    <g id="consistent-observations">
+      <g id="consistent-first">
+        <rect x="63" y="685" width="166" height="52" rx="8" fill="#FFFFFF" stroke="#B4C7D8" stroke-width="2"/>
+        <rect x="73" y="704" width="14" height="14" rx="2" fill="#245D8D"/>
+        <text x="94" y="720" font-size="24" font-weight="700">OCCUPIED</text>
+      </g>
+      <g id="consistent-second">
+        <rect x="243" y="685" width="166" height="52" rx="8" fill="#FFFFFF" stroke="#B4C7D8" stroke-width="2"/>
+        <rect x="253" y="704" width="14" height="14" rx="2" fill="#245D8D"/>
+        <text x="274" y="720" font-size="24" font-weight="700">OCCUPIED</text>
+      </g>
+      <g id="consistent-third">
+        <rect x="423" y="685" width="166" height="52" rx="8" fill="#FFFFFF" stroke="#B4C7D8" stroke-width="2"/>
+        <rect x="433" y="704" width="14" height="14" rx="2" fill="#245D8D"/>
+        <text x="454" y="720" font-size="24" font-weight="700">OCCUPIED</text>
+      </g>
+      <path id="consistent-history-to-confirmed-write" d="M597 711H648" fill="none" stroke="#11685D" stroke-width="2.8" marker-end="url(#arrow-confirmed)"/>
+      <g id="confirmed-write-example">
+        <rect x="648" y="685" width="252" height="52" rx="8" fill="#EAF6F1" stroke="#A2CBBE" stroke-width="2"/>
+        <text x="774" y="720" text-anchor="middle" font-size="27" font-weight="700" fill="#125E55">Long-term layer</text>
+      </g>
+    </g>
+
+    <g id="mixed-observations">
+      <g id="mixed-first">
+        <rect x="63" y="766" width="166" height="52" rx="8" fill="#FFFFFF" stroke="#B4C7D8" stroke-width="2"/>
+        <rect x="73" y="785" width="14" height="14" rx="2" fill="#245D8D"/>
+        <text x="94" y="801" font-size="24" font-weight="700">OCCUPIED</text>
+      </g>
+      <g id="mixed-second">
+        <rect x="243" y="766" width="166" height="52" rx="8" fill="#FFFFFF" stroke="#B4C7D8" stroke-width="2"/>
+        <rect x="253" y="785" width="14" height="14" rx="2" fill="#FFFFFF" stroke="#245D8D" stroke-width="2"/>
+        <text x="274" y="801" font-size="24" font-weight="700">FREE</text>
+      </g>
+      <g id="mixed-third">
+        <rect x="423" y="766" width="166" height="52" rx="8" fill="#FFFFFF" stroke="#B4C7D8" stroke-width="2"/>
+        <rect x="433" y="785" width="14" height="14" rx="2" fill="#245D8D"/>
+        <text x="454" y="801" font-size="24" font-weight="700">OCCUPIED</text>
+      </g>
+      <path id="mixed-history-to-cache" d="M597 792H648" fill="none" stroke="#854617" stroke-width="2.8" marker-end="url(#arrow-candidate)"/>
+      <g id="cached-history-example">
+        <rect x="648" y="757" width="252" height="70" rx="8" fill="#FFF3E6" stroke="#DEC29E" stroke-width="2"/>
+        <text x="774" y="786" text-anchor="middle" font-size="27" font-weight="700" fill="#854617">Candidate layer</text>
+        <text x="774" y="815" text-anchor="middle" font-size="24" fill="#854617">Cached observations</text>
+      </g>
+      <text id="combine-cached-and-fresh-observation" x="924" y="803" text-anchor="middle" font-size="35" font-weight="700" fill="#245D8D">+</text>
+      <g id="next-frame-observation-example">
+        <text x="1117" y="749" text-anchor="middle" font-size="24.5" fill="#41566B">Next registered frame</text>
+        <rect x="948" y="766" width="338" height="52" rx="8" fill="#FFFFFF" stroke="#B4C7D8" stroke-width="2"/>
+        <text x="1117" y="801" text-anchor="middle" font-size="25" font-weight="700" fill="#184A74">Same-cell observation</text>
+      </g>
+      <path id="combined-observations-to-recheck" d="M1294 792H1344" fill="none" stroke="#245D8D" stroke-width="2.8" marker-end="url(#arrow-blue)"/>
+      <g id="consistency-recheck-example">
+        <rect x="1344" y="766" width="188" height="52" rx="8" fill="#E9F3FC" stroke="#8FB5D6" stroke-width="2"/>
+        <text x="1438" y="801" text-anchor="middle" font-size="27" font-weight="700" fill="#184A74">Recheck</text>
+      </g>
+    </g>
+  </g>
+</svg>

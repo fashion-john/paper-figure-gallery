@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="85.84mm" viewBox="0 0 1200 592" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">A superseded port notice changes the answer</title>
+  <desc id="figure-description">In this fictional example, a port duty officer asks at 16:45 whether the North access lane is passable. The 15:10 notice said OPEN. At 16:20, a notice superseded it and marked the lane CLOSED due to standing water. Keyword-only retrieval returns the old notice and answers yes. Time-aware retrieval returns the notice in effect at 16:45 and answers no.</desc>
+  <defs>
+    <marker id="flow-arrow" markerWidth="10" markerHeight="11" refX="6" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L9 5.5 L1 10 Z" fill="#50687A"/>
+    </marker>
+    <marker id="time-arrow" markerWidth="10" markerHeight="11" refX="6" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L9 5.5 L1 10 Z" fill="#61788C"/>
+    </marker>
+  </defs>
+  <rect id="paper" width="1200" height="592" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#162B3B">
+    <g id="shared-case">
+      <rect x="24" y="24" width="1152" height="201" rx="15" fill="#F8FAFC"/>
+      <path d="M39 24 H445 V225 H39 A15 15 0 0 1 24 210 V39 A15 15 0 0 1 39 24 Z" fill="#EAF2F8"/>
+      <path d="M445 25 V224" fill="none" stroke="#BDCADA" stroke-width="1.8"/>
+      <rect x="24" y="24" width="1152" height="201" rx="15" fill="none" stroke="#BDCCD9" stroke-width="1.8"/>
+
+      <g id="question">
+        <text x="51" y="68" font-size="22" font-weight="700" fill="#244F70">Port duty officer</text>
+        <path d="M237 48 V71" fill="none" stroke="#B6C9D9" stroke-width="1.8"/>
+        <g fill="none" stroke="#244F70" stroke-width="2.1" stroke-linecap="round">
+          <circle cx="262" cy="59" r="9.5"/>
+          <path d="M262 53.5 V59 L266 61.5"/>
+        </g>
+        <text x="282" y="68" font-size="23" font-weight="700" fill="#244F70">16:45</text>
+        <text x="51" y="123" font-size="31" font-weight="700">
+          <tspan x="51" y="123">Is the North access lane</tspan>
+          <tspan x="51" y="162">passable?</tspan>
+        </text>
+      </g>
+
+      <g id="notice-timeline">
+        <text x="469" y="59" font-size="22" font-weight="700">Lane notices</text>
+        <text x="1106" y="58" text-anchor="middle" font-size="20" fill="#244F70">Question</text>
+
+        <g id="time-axis" fill="none">
+          <path d="M498 111 H1148" stroke="#61788C" stroke-width="3" marker-end="url(#time-arrow)"/>
+          <path d="M946 111 H1106" stroke="#16675C" stroke-width="3"/>
+          <path d="M498 118 V137 M946 118 V137" stroke="#7A8E9F" stroke-width="1.8"/>
+        </g>
+        <g id="time-marks" font-size="22" font-weight="700" text-anchor="middle">
+          <text x="498" y="92">15:10</text>
+          <circle cx="498" cy="111" r="6.2" fill="#FFFFFF" stroke="#61788C" stroke-width="2.6"/>
+          <text x="946" y="92" fill="#16675C">16:20</text>
+          <circle cx="946" cy="111" r="6.2" fill="#16675C" stroke="#F8FAFC" stroke-width="1.8"/>
+          <text x="1106" y="92" fill="#244F70">16:45</text>
+          <path d="M1106 103 L1114 111 L1106 119 L1098 111 Z" fill="#F8FAFC" stroke="#244F70" stroke-width="2.5"/>
+        </g>
+
+        <g id="source-notice-1510">
+          <rect x="469" y="137" width="329" height="67" rx="8" fill="#FFFFFF" stroke="#CCD8E1" stroke-width="1.6"/>
+          <g fill="none" stroke="#526B7E" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M487 155 H500 L508 163 V186 H487 Z M500 155 V163 H508"/>
+            <path d="M493 170 H502 M493 176 H502"/>
+          </g>
+          <text x="523" y="165" font-size="23" font-weight="700">OPEN</text>
+          <text x="523" y="191" font-size="20" fill="#864917">Superseded at 16:20</text>
+        </g>
+        <g id="source-notice-1620">
+          <rect x="822" y="137" width="329" height="67" rx="8" fill="#FFFFFF" stroke="#A4C8C0" stroke-width="1.6"/>
+          <g fill="none" stroke="#16675C" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M840 155 H853 L861 163 V186 H840 Z M853 155 V163 H861"/>
+            <path d="M846 170 H855 M846 176 H855"/>
+          </g>
+          <text x="876" y="165" font-size="23" font-weight="700" fill="#16675C">CLOSED</text>
+          <text x="876" y="191" font-size="20" fill="#41586B">Due to standing water</text>
+        </g>
+      </g>
+    </g>
+
+    <g id="shared-case-branches" fill="none" stroke="#50687A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M600 225 V248"/>
+      <path id="question-to-keyword" d="M600 248 H305 V272" marker-end="url(#flow-arrow)"/>
+      <path id="question-to-time-aware" d="M600 248 H895 V272" marker-end="url(#flow-arrow)"/>
+    </g>
+
+    <g id="keyword-only-path">
+      <rect x="24" y="276" width="562" height="292" rx="15" fill="#FFFFFF" stroke="#BDCCD9" stroke-width="1.8"/>
+      <text x="49" y="315" font-size="28" font-weight="700">Keyword-only retrieval</text>
+      <text x="49" y="344" font-size="21" fill="#41586B">Matches the lane name</text>
+      <path d="M305 351 V371" fill="none" stroke="#50687A" stroke-width="2.4" marker-end="url(#flow-arrow)"/>
+
+      <g id="keyword-selected-notice">
+        <rect x="49" y="375" width="512" height="79" rx="9" fill="#FBF9F6" stroke="#D8BA9E" stroke-width="1.8"/>
+        <g fill="none" stroke="#864917" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M70 394 H87 L96 403 V434 H70 Z M87 394 V403 H96"/>
+          <path d="M77 412 H89 M77 420 H89"/>
+        </g>
+        <text x="117" y="408" font-size="24" font-weight="700">15:10 notice · OPEN</text>
+        <text x="117" y="435" font-size="21" fill="#864917">Already superseded</text>
+      </g>
+
+      <path d="M305 454 V477" fill="none" stroke="#50687A" stroke-width="2.4" marker-end="url(#flow-arrow)"/>
+      <g id="keyword-answer">
+        <rect x="49" y="480" width="512" height="71" rx="9" fill="#F9EBDD"/>
+        <g fill="none" stroke="#864917" stroke-width="2.3" stroke-linecap="round">
+          <circle cx="83" cy="515.5" r="13"/>
+          <path d="M78.5 511 L87.5 520 M87.5 511 L78.5 520"/>
+        </g>
+        <text x="117" y="506" font-size="20" font-weight="700" fill="#864917">Incorrect answer</text>
+        <text x="117" y="534" font-size="25" font-weight="700">Yes, the lane is open.</text>
+      </g>
+    </g>
+
+    <g id="time-aware-path">
+      <rect x="614" y="276" width="562" height="292" rx="15" fill="#FFFFFF" stroke="#BDCCD9" stroke-width="1.8"/>
+      <text x="639" y="315" font-size="28" font-weight="700">Time-aware retrieval</text>
+      <text x="639" y="344" font-size="21" fill="#41586B">Checks validity at the question time</text>
+      <path d="M895 351 V371" fill="none" stroke="#50687A" stroke-width="2.4" marker-end="url(#flow-arrow)"/>
+
+      <g id="time-aware-selected-notice">
+        <rect x="639" y="375" width="512" height="79" rx="9" fill="#F5FBF9" stroke="#A4C8C0" stroke-width="1.8"/>
+        <g fill="none" stroke="#16675C" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M660 394 H677 L686 403 V434 H660 Z M677 394 V403 H686"/>
+          <path d="M667 412 H679 M667 420 H679"/>
+        </g>
+        <text x="707" y="408" font-size="24" font-weight="700">16:20 notice · CLOSED</text>
+        <text x="707" y="435" font-size="21" fill="#16675C">In effect at 16:45</text>
+      </g>
+
+      <path d="M895 454 V477" fill="none" stroke="#50687A" stroke-width="2.4" marker-end="url(#flow-arrow)"/>
+      <g id="time-aware-answer">
+        <rect x="639" y="480" width="512" height="71" rx="9" fill="#E1F1EC"/>
+        <g fill="none" stroke="#16675C" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="673" cy="515.5" r="13"/>
+          <path d="M667 515.5 L671 519.5 L679 511.5"/>
+        </g>
+        <text x="707" y="506" font-size="20" font-weight="700" fill="#16675C">Correct answer</text>
+        <text x="707" y="534" font-size="25" font-weight="700">No, the lane is closed.</text>
+      </g>
+    </g>
+  </g>
+</svg>
