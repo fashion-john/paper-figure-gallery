@@ -6,7 +6,7 @@ Paper Figure Craft 会读你的研究内容，找到一张图需要解释的科�
 
 An open-source Codex skill for designing research teasers and method diagrams, or rebuilding reference figures as editable drawings.
 
-[安装 Skill · Install](#安装-skill--install) · [8 组原图与重绘 · Examples](#重绘案例--worked-examples) · [查看 Skill 源文件](skills/paper-figure-craft/SKILL.md)
+[安装 Skill · Install](#安装-skill--install) · [8 组原图与重绘 · Examples](#重绘案例--worked-examples) · [6 张外部图复测 · Benchmark](docs/skill-cross-validation.md) · [查看 Skill 源文件](skills/paper-figure-craft/SKILL.md)
 
 | 论文原图 · ReBound Figure 1 | Paper Figure Craft · 可编辑重绘 |
 | :---: | :---: |

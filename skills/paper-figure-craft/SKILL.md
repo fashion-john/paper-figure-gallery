@@ -1,11 +1,15 @@
 ---
 name: paper-figure-craft
-description: 为科研论文实际绘制或改造研究动机图、背景图、概览图、机制图、模型框架图与评测流程图。用论文画廊中的可追溯范例选择构图，交付可编辑图稿并按论文栏宽检查。Use for original paper teasers, motivated examples, method diagrams, and evaluation workflows.
+description: 为科研论文绘制研究动机图、背景图、机制图、模型框架图与评测流程图，或按给定参考图忠实重绘。用可追溯范例选择构图，交付可编辑源稿和栏宽预览。Use for original paper teasers, method diagrams, evaluation workflows, and faithful editable redraws of reference figures.
 ---
 
 # 科研图设计
 
 把论文的一个科学判断变成读者能从图上观察到的关系。用户指定的语言、格式、期刊版式与内容优先。用户只要构图建议时，交付可以直接落图的布局和标签。用户要成图时，生成实际文件并查看渲染。
+
+## 按参考图忠实重绘
+
+用户要求复刻、还原或尽量忠实重画给定图时，直接执行 [可编辑重绘流程](references/redraw.md)。以提供的参考图确定文字、连线、画幅和风格。用户要借鉴构图或用自己的论文内容成图时，从下面的稿件流程开始。
 
 ## 从稿件拿到画图所需的事实
 
@@ -18,7 +22,7 @@ description: 为科研论文实际绘制或改造研究动机图、背景图、�
 1. 读 [构图模式](references/patterns.md) 中与目标关系最接近的一至两节。先选读图路径和证据位置，再定颜色、装饰与输出媒介。
 2. 需要原论文范例时，运行 [范例检索](scripts/find_references.py)。查方法时可用 `python scripts/find_references.py --role method --pattern inset --query "视频 递归 局部机制"`。需要联动背景图和方法图时用 `--pairs`。传 `--gallery /path/to/gallery.sqlite3` 可以检索本地画廊，返回可打开的图片路径和原文位置。查询时同时给出任务域和构图关系，例如“视频 遮挡 时序”，必要时用 `--role` 限定图的职责。如果当前工作区已经有画廊索引，可用它进一步查找主题或成对图。无本地库时使用自带的已核看范例。
 3. 借鉴范例中的可迁移关系，例如“上下复用同一个对象的纵向位置”或“一个失败证据只对应一处修复”。用用户稿件中的对象、文案、几何和配色重新绘制。图号、论文链接、图注与来源统计用于定位证据，见 [范例来源](references/evidence.md)。
-4. 用户给出插画式参考图，或希望用一个带角色、样本和结果的案例来讲清问题时，读 [插画式背景图和框架图](references/illustrated-style.md)。用 `python scripts/find_references.py --illustrated --role background --query "案例 并列对照"` 查已核看过的风格范例。显式要求原图复刻时，按该节制作可编辑的临摹稿，并核查原文图号和页码。
+4. 用户希望借鉴插画式构图，或用一个带角色、样本和结果的案例讲清问题时，读 [插画式背景图和框架图](references/illustrated-style.md)。用 `python scripts/find_references.py --illustrated --role background --query "案例 并列对照"` 查已核看过的风格范例。
 
 ## 画出清楚的主次
 
