@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="85mm" height="74.0916666667mm" viewBox="0 0 600 523" xml:lang="en" role="img" aria-labelledby="figure-title figure-desc">
+  <title id="figure-title">Object permanence under occlusion</title>
+  <desc id="figure-desc">In the shared observations, a blue two-shelf cart is visible in a hallway at t₁ and a movable screen hides it at t₂. After the screen moves aside at t₃, the appearance-only prediction shows an amber bin cart. The identity-preserving prediction shows the original blue cart.</desc>
+  <rect id="paper-background" width="600" height="523" fill="#FFFFFF"/>
+  <g id="observation-labels" inkscape:groupmode="layer" inkscape:label="Observation labels">
+    <text font-family="Arial, Helvetica, sans-serif" id="shared-observations" x="14" y="31" fill="#192D38" font-size="26" font-weight="700">Shared observations</text>
+    <text font-family="Arial, Helvetica, sans-serif" id="toy-example" x="586" y="30" fill="#536974" font-size="19.5" text-anchor="end">Toy example</text>
+    <text font-family="Arial, Helvetica, sans-serif" id="t1" x="14" y="62" fill="#192D38" font-size="23" font-style="italic" font-weight="700">t₁</text>
+    <text font-family="Arial, Helvetica, sans-serif" id="t1-state" x="41" y="62" fill="#3D5562" font-size="22">Cart visible</text>
+    <text font-family="Arial, Helvetica, sans-serif" id="t2" x="325" y="62" fill="#192D38" font-size="23" font-style="italic" font-weight="700">t₂</text>
+    <text font-family="Arial, Helvetica, sans-serif" id="t2-state" x="352" y="62" fill="#3D5562" font-size="22">Screen hides cart</text>
+  </g>
+  <g id="visible" inkscape:groupmode="layer" inkscape:label="t1 · Cart visible">
+    <g transform="translate(14 75)">
+      <g id="visible-hallway" inkscape:label="Hallway">
+        <rect width="261" height="146" fill="#EAF0F2"/>
+        <path d="M0 0H261L199 38H62Z" fill="#F6F8F8"/>
+        <path d="M0 0L62 38V94L0 146Z" fill="#E5ECEF"/>
+        <path d="M261 0L199 38V94L261 146Z" fill="#DFE8EB"/>
+        <path d="M0 146L62 94H199L261 146Z" fill="#D8E2E5"/>
+        <path d="M0 0L62 38H199L261 0M62 38V92M199 38V92" fill="none" stroke="#C8D5D9" stroke-width="1.4"/>
+        <path d="M92 6H169L157 13H104Z" fill="#FFFFFF" stroke="#D8E2E4" stroke-width="1.15"/>
+        <path d="M17 29L43 45V104L17 125Z" fill="#DCE6E9" stroke="#B8C9CF" stroke-width="1.45"/>
+        <path d="M20 61L25 62" fill="none" stroke="#9BAEB6" stroke-width="1.65" stroke-linecap="round"/>
+        <path d="M244 29L218 45V104L244 125Z" fill="#D4E0E4" stroke="#B8C9CF" stroke-width="1.45"/>
+        <path d="M241 66L236 67" fill="none" stroke="#9BAEB6" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M116 93V48H145V93" fill="#DCE6E9" stroke="#B8C9CF" stroke-width="1.45" stroke-linejoin="round"/>
+        <path d="M136 71H141" stroke="#A4B6BE" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M0 143L62 93H199L261 143" fill="none" stroke="#B1C2C9" stroke-width="2"/>
+        <path d="M32 120H229M74 146L112 94M187 146L149 94" fill="none" stroke="#C7D4D8" stroke-width="1.1"/>
+      </g>
+      <g id="visible-cart" inkscape:label="Blue two-shelf cart" transform="translate(98 60)">
+        <ellipse cx="36" cy="64" rx="34" ry="4.2" fill="#BCCDD4"/>
+        <path d="M22 17V49M66 16V52" fill="none" stroke="#326887" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="66" cy="52" r="5" fill="#243A46"/>
+        <path d="M15 25V54M57 24V55" fill="none" stroke="#1E4D6D" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M13 42H57L67 35H23Z" fill="#71ACCF" stroke="#245C82" stroke-width="1.65" stroke-linejoin="round"/>
+        <path d="M13 42H57V49H13Z" fill="#397DAB" stroke="#245C82" stroke-width="1.65" stroke-linejoin="round"/>
+        <path d="M57 42L67 35V42L57 49Z" fill="#2D688E" stroke="#245C82" stroke-width="1.65" stroke-linejoin="round"/>
+        <path d="M14 19H8A4.5 4.5 0 0 1 3.5 14.5V12A4.5 4.5 0 0 1 8 7.5H16" fill="none" stroke="#1D4D6E" stroke-width="4.4" stroke-linecap="round"/>
+        <path d="M13 17H57L69 9H25Z" fill="#74B5D9" stroke="#245C82" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M13 17H57V26H13Z" fill="#3486BB" stroke="#245C82" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M57 17L69 9V18L57 26Z" fill="#266F9E" stroke="#245C82" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M19 21.5H29" stroke="#E3F1F8" stroke-width="2.15" stroke-linecap="round"/>
+        <circle cx="16" cy="58" r="6.4" fill="#263B46"/>
+        <circle cx="56" cy="58" r="6.4" fill="#263B46"/>
+        <circle cx="16" cy="58" r="2.35" fill="#A9BBC5"/>
+        <circle cx="56" cy="58" r="2.35" fill="#A9BBC5"/>
+      </g>
+      <g id="visible-screen" inkscape:label="Movable screen" transform="translate(173 0)">
+        <ellipse cx="40" cy="132" rx="41" ry="4.1" fill="#BDCDD3"/>
+        <path d="M8 113V127M66 113V127M2 127H17M59 127H74" fill="none" stroke="#595763" stroke-width="3.7" stroke-linecap="round"/>
+        <circle cx="5" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="13" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="62" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="71" cy="131" r="3.8" fill="#494957"/>
+        <path d="M74 28L84 22V115L74 122Z" fill="#938E9C" stroke="#6C6774" stroke-width="1.85" stroke-linejoin="round"/>
+        <path d="M1 28H74L84 22H11Z" fill="#D2CDD3" stroke="#6C6774" stroke-width="1.85" stroke-linejoin="round"/>
+        <path d="M1 28H74V122H1Z" fill="#BCB8C1" stroke="#6C6774" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M5 32H70V118H5Z" fill="#C6C3CB" stroke="#A29EAA" stroke-width="1.35"/>
+        <path d="M62 74H68" stroke="#797381" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <rect x="0" y="0" width="261" height="146" fill="none" stroke="#99AFB8" stroke-width="1.7"/>
+    </g>
+  </g>
+  <g id="occluded" inkscape:groupmode="layer" inkscape:label="t2 · Cart occluded">
+    <g transform="translate(325 75)">
+      <g id="occluded-hallway" inkscape:label="Hallway">
+        <rect width="261" height="146" fill="#EAF0F2"/>
+        <path d="M0 0H261L199 38H62Z" fill="#F6F8F8"/>
+        <path d="M0 0L62 38V94L0 146Z" fill="#E5ECEF"/>
+        <path d="M261 0L199 38V94L261 146Z" fill="#DFE8EB"/>
+        <path d="M0 146L62 94H199L261 146Z" fill="#D8E2E5"/>
+        <path d="M0 0L62 38H199L261 0M62 38V92M199 38V92" fill="none" stroke="#C8D5D9" stroke-width="1.4"/>
+        <path d="M92 6H169L157 13H104Z" fill="#FFFFFF" stroke="#D8E2E4" stroke-width="1.15"/>
+        <path d="M17 29L43 45V104L17 125Z" fill="#DCE6E9" stroke="#B8C9CF" stroke-width="1.45"/>
+        <path d="M20 61L25 62M243 56L239 57" fill="none" stroke="#9BAEB6" stroke-width="1.65" stroke-linecap="round"/>
+        <path d="M244 29L218 45V104L244 125Z" fill="#D4E0E4" stroke="#B8C9CF" stroke-width="1.45"/>
+        <path d="M241 66L236 67" fill="none" stroke="#9BAEB6" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M116 93V48H145V93" fill="#DCE6E9" stroke="#B8C9CF" stroke-width="1.45" stroke-linejoin="round"/>
+        <path d="M136 71H141" stroke="#A4B6BE" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M0 143L62 93H199L261 143" fill="none" stroke="#B1C2C9" stroke-width="2"/>
+        <path d="M32 120H229M74 146L112 94M187 146L149 94" fill="none" stroke="#C7D4D8" stroke-width="1.1"/>
+      </g>
+      <g id="occluded-screen" inkscape:label="Movable screen" transform="translate(89 0)">
+        <ellipse cx="40" cy="132" rx="41" ry="4.1" fill="#BDCDD3"/>
+        <path d="M8 113V127M66 113V127M2 127H17M59 127H74" fill="none" stroke="#595763" stroke-width="3.7" stroke-linecap="round"/>
+        <circle cx="5" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="13" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="62" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="71" cy="131" r="3.8" fill="#494957"/>
+        <path d="M74 28L84 22V115L74 122Z" fill="#938E9C" stroke="#6C6774" stroke-width="1.85" stroke-linejoin="round"/>
+        <path d="M1 28H74L84 22H11Z" fill="#D2CDD3" stroke="#6C6774" stroke-width="1.85" stroke-linejoin="round"/>
+        <path d="M1 28H74V122H1Z" fill="#BCB8C1" stroke="#6C6774" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M5 32H70V118H5Z" fill="#C6C3CB" stroke="#A29EAA" stroke-width="1.35"/>
+        <path d="M62 74H68" stroke="#797381" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <rect x="0" y="0" width="261" height="146" fill="none" stroke="#99AFB8" stroke-width="1.7"/>
+    </g>
+  </g>
+  <g id="time-connectors" inkscape:groupmode="layer" inkscape:label="Time and prediction branches" fill="#527080" stroke-linecap="round" stroke-linejoin="round">
+    <path id="visible-to-occluded" d="M284 148H310" fill="none" stroke="#527080" stroke-width="2.35"/>
+    <path d="M309 142L317 148L309 154Z"/>
+    <path id="prediction-right" d="M455.5 226V292" fill="none" stroke="#527080" stroke-width="2.35"/>
+    <path id="prediction-left" d="M455.5 271H144.5V292" fill="none" stroke="#527080" stroke-width="2.35"/>
+    <path d="M138.5 289L144.5 298L150.5 289Z M449.5 289L455.5 298L461.5 289Z"/>
+    <circle cx="455.5" cy="271" r="3.5"/>
+  </g>
+  <g id="prediction-labels" inkscape:groupmode="layer" inkscape:label="Prediction labels">
+    <text font-family="Arial, Helvetica, sans-serif" id="t3" x="147" y="253" fill="#192D38" font-size="23" font-style="italic" font-weight="700">t₃</text>
+    <text font-family="Arial, Helvetica, sans-serif" id="t3-state" x="174" y="253" fill="#3D5562" font-size="22">Predictions after reveal</text>
+    <text font-family="Arial, Helvetica, sans-serif" id="appearance-only-label" x="144.5" y="323" fill="#192D38" font-size="22" font-weight="700" text-anchor="middle">Appearance-only</text>
+    <text font-family="Arial, Helvetica, sans-serif" id="identity-preserving-label" x="455.5" y="323" fill="#192D38" font-size="22" font-weight="700" text-anchor="middle">Identity-preserving</text>
+  </g>
+  <g id="different" inkscape:groupmode="layer" inkscape:label="t3 · Appearance-only">
+    <g transform="translate(14 335)">
+      <g id="different-hallway" inkscape:label="Hallway">
+        <rect width="261" height="146" fill="#EAF0F2"/>
+        <path d="M0 0H261L199 38H62Z" fill="#F6F8F8"/>
+        <path d="M0 0L62 38V94L0 146Z" fill="#E5ECEF"/>
+        <path d="M261 0L199 38V94L261 146Z" fill="#DFE8EB"/>
+        <path d="M0 146L62 94H199L261 146Z" fill="#D8E2E5"/>
+        <path d="M0 0L62 38H199L261 0M62 38V92M199 38V92" fill="none" stroke="#C8D5D9" stroke-width="1.4"/>
+        <path d="M92 6H169L157 13H104Z" fill="#FFFFFF" stroke="#D8E2E4" stroke-width="1.15"/>
+        <path d="M17 29L43 45V104L17 125Z" fill="#DCE6E9" stroke="#B8C9CF" stroke-width="1.45"/>
+        <path d="M20 61L25 62M243 56L239 57" fill="none" stroke="#9BAEB6" stroke-width="1.65" stroke-linecap="round"/>
+        <path d="M244 29L218 45V104L244 125Z" fill="#D4E0E4" stroke="#B8C9CF" stroke-width="1.45"/>
+        <path d="M241 66L236 67" fill="none" stroke="#9BAEB6" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M116 93V48H145V93" fill="#DCE6E9" stroke="#B8C9CF" stroke-width="1.45" stroke-linejoin="round"/>
+        <path d="M136 71H141" stroke="#A4B6BE" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M0 143L62 93H199L261 143" fill="none" stroke="#B1C2C9" stroke-width="2"/>
+        <path d="M32 120H229M74 146L112 94M187 146L149 94" fill="none" stroke="#C7D4D8" stroke-width="1.1"/>
+      </g>
+      <g id="different-cart" inkscape:label="Amber bin cart" transform="translate(98 60)">
+        <ellipse cx="36" cy="64" rx="34" ry="4.2" fill="#BCCDD4"/>
+        <circle cx="65.5" cy="52" r="5.1" fill="#30383D"/>
+        <path d="M14 41L18 53M55 41L56 54" fill="none" stroke="#704322" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M61 16L65 5H71" fill="none" stroke="#754421" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M59 17L68 9L64 38L56 47Z" fill="#A65D29" stroke="#784620" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M8 18H61L56 47H16Z" fill="#D28945" stroke="#784620" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M5 17H60L70 9H17Z" fill="#F2BB7F" stroke="#784620" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M10 17H57L64 11.5H18Z" fill="#9B5930"/>
+        <path d="M6 17H60V22H9Z" fill="#ECA965" stroke="#784620" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M22 31H46" stroke="#F7CEA5" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="18" cy="57" r="7.6" fill="#30383D"/>
+        <circle cx="56" cy="57" r="7.6" fill="#30383D"/>
+        <circle cx="18" cy="57" r="2.6" fill="#ADB7BB"/>
+        <circle cx="56" cy="57" r="2.6" fill="#ADB7BB"/>
+      </g>
+      <g id="different-screen" inkscape:label="Movable screen" transform="translate(8 0)">
+        <ellipse cx="40" cy="132" rx="41" ry="4.1" fill="#BDCDD3"/>
+        <path d="M8 113V127M66 113V127M2 127H17M59 127H74" fill="none" stroke="#595763" stroke-width="3.7" stroke-linecap="round"/>
+        <circle cx="5" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="13" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="62" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="71" cy="131" r="3.8" fill="#494957"/>
+        <path d="M74 28L84 22V115L74 122Z" fill="#938E9C" stroke="#6C6774" stroke-width="1.85" stroke-linejoin="round"/>
+        <path d="M1 28H74L84 22H11Z" fill="#D2CDD3" stroke="#6C6774" stroke-width="1.85" stroke-linejoin="round"/>
+        <path d="M1 28H74V122H1Z" fill="#BCB8C1" stroke="#6C6774" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M5 32H70V118H5Z" fill="#C6C3CB" stroke="#A29EAA" stroke-width="1.35"/>
+        <path d="M62 74H68" stroke="#797381" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <rect x="0" y="0" width="261" height="146" fill="none" stroke="#99AFB8" stroke-width="1.7"/>
+    </g>
+  </g>
+  <g id="same" inkscape:groupmode="layer" inkscape:label="t3 · Identity-preserving">
+    <g transform="translate(325 335)">
+      <g id="same-hallway" inkscape:label="Hallway">
+        <rect width="261" height="146" fill="#EAF0F2"/>
+        <path d="M0 0H261L199 38H62Z" fill="#F6F8F8"/>
+        <path d="M0 0L62 38V94L0 146Z" fill="#E5ECEF"/>
+        <path d="M261 0L199 38V94L261 146Z" fill="#DFE8EB"/>
+        <path d="M0 146L62 94H199L261 146Z" fill="#D8E2E5"/>
+        <path d="M0 0L62 38H199L261 0M62 38V92M199 38V92" fill="none" stroke="#C8D5D9" stroke-width="1.4"/>
+        <path d="M92 6H169L157 13H104Z" fill="#FFFFFF" stroke="#D8E2E4" stroke-width="1.15"/>
+        <path d="M17 29L43 45V104L17 125Z" fill="#DCE6E9" stroke="#B8C9CF" stroke-width="1.45"/>
+        <path d="M20 61L25 62M243 56L239 57" fill="none" stroke="#9BAEB6" stroke-width="1.65" stroke-linecap="round"/>
+        <path d="M244 29L218 45V104L244 125Z" fill="#D4E0E4" stroke="#B8C9CF" stroke-width="1.45"/>
+        <path d="M241 66L236 67" fill="none" stroke="#9BAEB6" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M116 93V48H145V93" fill="#DCE6E9" stroke="#B8C9CF" stroke-width="1.45" stroke-linejoin="round"/>
+        <path d="M136 71H141" stroke="#A4B6BE" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M0 143L62 93H199L261 143" fill="none" stroke="#B1C2C9" stroke-width="2"/>
+        <path d="M32 120H229M74 146L112 94M187 146L149 94" fill="none" stroke="#C7D4D8" stroke-width="1.1"/>
+      </g>
+      <g id="same-cart" inkscape:label="Blue two-shelf cart" transform="translate(98 60)">
+        <ellipse cx="36" cy="64" rx="34" ry="4.2" fill="#BCCDD4"/>
+        <path d="M22 17V49M66 16V52" fill="none" stroke="#326887" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="66" cy="52" r="5" fill="#243A46"/>
+        <path d="M15 25V54M57 24V55" fill="none" stroke="#1E4D6D" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M13 42H57L67 35H23Z" fill="#71ACCF" stroke="#245C82" stroke-width="1.65" stroke-linejoin="round"/>
+        <path d="M13 42H57V49H13Z" fill="#397DAB" stroke="#245C82" stroke-width="1.65" stroke-linejoin="round"/>
+        <path d="M57 42L67 35V42L57 49Z" fill="#2D688E" stroke="#245C82" stroke-width="1.65" stroke-linejoin="round"/>
+        <path d="M14 19H8A4.5 4.5 0 0 1 3.5 14.5V12A4.5 4.5 0 0 1 8 7.5H16" fill="none" stroke="#1D4D6E" stroke-width="4.4" stroke-linecap="round"/>
+        <path d="M13 17H57L69 9H25Z" fill="#74B5D9" stroke="#245C82" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M13 17H57V26H13Z" fill="#3486BB" stroke="#245C82" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M57 17L69 9V18L57 26Z" fill="#266F9E" stroke="#245C82" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M19 21.5H29" stroke="#E3F1F8" stroke-width="2.15" stroke-linecap="round"/>
+        <circle cx="16" cy="58" r="6.4" fill="#263B46"/>
+        <circle cx="56" cy="58" r="6.4" fill="#263B46"/>
+        <circle cx="16" cy="58" r="2.35" fill="#A9BBC5"/>
+        <circle cx="56" cy="58" r="2.35" fill="#A9BBC5"/>
+      </g>
+      <g id="same-screen" inkscape:label="Movable screen" transform="translate(8 0)">
+        <ellipse cx="40" cy="132" rx="41" ry="4.1" fill="#BDCDD3"/>
+        <path d="M8 113V127M66 113V127M2 127H17M59 127H74" fill="none" stroke="#595763" stroke-width="3.7" stroke-linecap="round"/>
+        <circle cx="5" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="13" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="62" cy="131" r="3.8" fill="#494957"/>
+        <circle cx="71" cy="131" r="3.8" fill="#494957"/>
+        <path d="M74 28L84 22V115L74 122Z" fill="#938E9C" stroke="#6C6774" stroke-width="1.85" stroke-linejoin="round"/>
+        <path d="M1 28H74L84 22H11Z" fill="#D2CDD3" stroke="#6C6774" stroke-width="1.85" stroke-linejoin="round"/>
+        <path d="M1 28H74V122H1Z" fill="#BCB8C1" stroke="#6C6774" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M5 32H70V118H5Z" fill="#C6C3CB" stroke="#A29EAA" stroke-width="1.35"/>
+        <path d="M62 74H68" stroke="#797381" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <rect x="0" y="0" width="261" height="146" fill="none" stroke="#99AFB8" stroke-width="1.7"/>
+    </g>
+  </g>
+  <g id="outcomes" inkscape:groupmode="layer" inkscape:label="Identity outcomes">
+    <path d="M68 498L79 509M79 498L68 509" fill="none" stroke="#8B4F22" stroke-width="2.7" stroke-linecap="round"/>
+    <text font-family="Arial, Helvetica, sans-serif" id="outcome-different" font-size="22" font-weight="700" x="154" y="511" fill="#8B4F22" text-anchor="middle">Different cart</text>
+    <path d="M392 503L397 508L406 498" fill="none" stroke="#1D5B7C" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text font-family="Arial, Helvetica, sans-serif" id="outcome-same" font-size="22" font-weight="700" x="467" y="511" fill="#1D5B7C" text-anchor="middle">Same cart</text>
+  </g>
+</svg>

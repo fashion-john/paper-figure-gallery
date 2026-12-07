@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>顶会论文图集</title>
+  <link rel="icon" href="./favicon.ico">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./static-catalog.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./" aria-label="顶会论文图集首页"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>论文图集</a>
+      <nav aria-label="主导航">
+        <button id="browse-tab" class="nav-button current" type="button" aria-current="page">图集</button>
+        <button id="saved-tab" class="nav-button" type="button">收藏 <span id="saved-count" class="count">0</span></button>
+      </nav>
+      <span class="local-label" id="local-label">公开样例</span>
+      <a class="source-link" id="repository-link" hidden>源码与 Skill</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="masthead" aria-labelledby="gallery-title">
+      <div>
+        <p class="venue-line" id="venue-line"></p>
+        <h1 id="gallery-title">顶会论文图集</h1>
+        <p class="gallery-description">浏览有出处的论文背景图和方法流程图。收藏构图案例，导出自己的科研绘图 Skill 草稿。</p>
+      </div>
+      <dl class="stats" aria-label="图集统计">
+        <div><dt>组案例</dt><dd id="stat-papers">—</dd></div>
+        <div><dt>张图片</dt><dd id="stat-figures">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="library" aria-labelledby="library-title" id="library">
+      <div class="collection-head">
+        <h2 id="library-title" class="sr-only">按论文浏览</h2>
+        <button class="primary-button" id="export" type="button" hidden>导出 Skill 草稿</button>
+      </div>
+
+      <div id="filters">
+        <div class="category-list" id="categories" role="group" aria-label="按图的用途筛选"></div>
+        <div class="filter-bar">
+          <form id="search" class="search" role="search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="search-input" type="search" placeholder="搜索论文、图注或中文解读" aria-label="搜索论文、图注或中文解读" maxlength="130">
+            <button type="submit">搜索</button>
+          </form>
+          <div class="select-list">
+            <select id="venue" aria-label="会议"><option value="">全部会议</option></select>
+            <select id="year" aria-label="年份"><option value="">全部年份</option></select>
+            <select id="number" aria-label="论文包含的图号"><option value="">全部图号</option><option value="main">含图 1 或图 2</option><option value="1">含图 1</option><option value="2">含图 2</option><option value="later">含图 3 或后续图</option></select>
+            <select id="layout" aria-label="构图参考"><option value="">全部构图</option><option value="annotated">有构图解读</option></select>
+          </div>
+        </div>
+      </div>
+
+      <div id="result-bar" class="result-bar">
+        <div class="result-info">
+          <p id="results" aria-live="polite">正在读取公开样例…</p>
+          <button class="clear-button" id="clear-filters" type="button" hidden>清除筛选</button>
+        </div>
+        <label class="sort-label" id="sort-label">排序 <select id="sort" aria-label="排序"><option value="featured">推荐浏览</option><option value="new">年份从新到旧</option><option value="old">年份从旧到新</option><option value="paper">论文标题</option></select></label>
+      </div>
+      <p id="proceedings-status" class="proceedings-status" hidden></p>
+      <div class="grid" id="grid"></div>
+      <nav class="pagination" id="pagination" aria-label="结果分页" hidden>
+        <button class="outline-button" id="prev" type="button">上一页</button><span id="page-count"></span><button class="outline-button" id="next" type="button">下一页</button>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="shell footer"><span>顶会论文图集</span><span id="footer-status">公开样例正在加载</span></footer>
+
+  <dialog id="detail" class="detail" aria-labelledby="detail-title">
+    <div class="detail-head">
+      <div><p id="detail-source" class="detail-source"></p><h2 id="detail-title"></h2></div>
+      <button id="close-detail" class="icon-button" type="button" aria-label="关闭详情">×</button>
+    </div>
+    <div id="detail-body" class="detail-body"></div>
+  </dialog>
+
+  <template id="paper-template">
+    <article class="paper-card">
+      <header class="paper-card-head">
+        <span class="paper-source"></span>
+        <h3><button class="paper-title" type="button"></button></h3>
+      </header>
+      <div class="paper-figures"></div>
+      <div class="paper-card-foot">
+        <button class="read-button" type="button">查看论文图</button>
+        <button class="more-button" type="button" hidden></button>
+      </div>
+    </article>
+  </template>
+
+  <template id="figure-template">
+    <section class="figure-preview">
+      <div class="figure-head">
+        <span class="figure-number"></span>
+        <span class="category"></span>
+        <button class="save-button" type="button" aria-pressed="false"><span class="save-symbol" aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+      </div>
+      <button class="card-art" type="button"><img loading="lazy" decoding="async" alt=""></button>
+      <p class="card-summary"></p>
+    </section>
+  </template>
+</body>
+</html>

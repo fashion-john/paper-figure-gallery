@@ -1,0 +1,271 @@
+{
+  "examples": [
+    {
+      "key": "2026.emnlp-main.1688:7",
+      "paper_id": "2026.emnlp-main.1688",
+      "title": "DSR-SQL: Dual-Schema Reasoning for Text-to-SQL and PI-MCE Optimized Schema Linking",
+      "number": 7,
+      "page": 12,
+      "venue": "EMNLP",
+      "year": 2026,
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.1688/",
+      "pdf_url": "https://aclanthology.org/2026.emnlp-main.1688.pdf",
+      "role": "background",
+      "pattern": "comparison",
+      "lesson": "共用一个问题作顶边。两列在相同的纵坐标放模式链接、推理和输出，把缺失的字段和错误的位置对齐。",
+      "tags": [
+        "并列对照",
+        "文本到 SQL",
+        "共享问题",
+        "错因",
+        "paired comparison",
+        "text to sql"
+      ]
+    },
+    {
+      "key": "2026.findings-emnlp.2402:1",
+      "paper_id": "2026.findings-emnlp.2402",
+      "title": "ReBound: Relevance-Boundary Supervision for Distractor-Robust Mathematical Reasoning",
+      "number": 1,
+      "page": 1,
+      "venue": "EMNLP",
+      "year": 2026,
+      "paper_url": "https://aclanthology.org/2026.findings-emnlp.2402/",
+      "pdf_url": "https://aclanthology.org/2026.findings-emnlp.2402.pdf",
+      "role": "background",
+      "pattern": "evidence",
+      "lesson": "先在原问题内用底色标出有效线索和干扰线索。下方两条推理各自沿用标记，错用干扰项的那个步骤可以直接回指到输入。",
+      "tags": [
+        "干扰",
+        "证据",
+        "动机图",
+        "failure",
+        "distractor",
+        "highlight"
+      ]
+    },
+    {
+      "key": "2025.acl-long.253:1",
+      "paper_id": "2025.acl-long.253",
+      "title": "Lost in Multilinguality: Dissecting Cross-lingual Factual Inconsistency in Transformer Language Models",
+      "number": 1,
+      "page": 1,
+      "venue": "ACL",
+      "year": 2025,
+      "paper_url": "https://aclanthology.org/2025.acl-long.253/",
+      "pdf_url": "https://aclanthology.org/2025.acl-long.253.pdf",
+      "role": "background",
+      "pattern": "evidence",
+      "lesson": "把同一问题下的不同语言输出和层内过程放在同一垂直对齐线上。错误标记贴近具体输出，旁边保留中间表征的层号。",
+      "tags": [
+        "反例",
+        "跨语言",
+        "错误定位",
+        "multilingual",
+        "counterexample"
+      ]
+    },
+    {
+      "key": "2024.findings-acl.171:3",
+      "paper_id": "2024.findings-acl.171",
+      "title": "HyperCL: A Contrastive Learning Framework for Hyper-Relational Knowledge Graph Embedding with Hierarchical Ontology",
+      "number": 3,
+      "page": 5,
+      "venue": "ACL",
+      "year": 2024,
+      "paper_url": "https://aclanthology.org/2024.findings-acl.171/",
+      "pdf_url": "https://aclanthology.org/2024.findings-acl.171.pdf",
+      "role": "method",
+      "pattern": "inset",
+      "lesson": "主线单独占一排。下方的对比学习由主线中的两个明确对象引出，附上的小图仅解释如何拉近和推远。",
+      "tags": [
+        "局部机制",
+        "对比学习",
+        "模块拆解",
+        "inset",
+        "module detail"
+      ]
+    },
+    {
+      "key": "2024.emnlp-main.708:1",
+      "paper_id": "2024.emnlp-main.708",
+      "title": "Optimizing Rare Word Accuracy in Direct Speech Translation with a Retrieval-and-Demonstration Approach",
+      "number": 1,
+      "page": 2,
+      "venue": "EMNLP",
+      "year": 2024,
+      "paper_url": "https://aclanthology.org/2024.emnlp-main.708/",
+      "pdf_url": "https://aclanthology.org/2024.emnlp-main.708.pdf",
+      "role": "method",
+      "pattern": "phase",
+      "lesson": "训练与推理分成不同阅读区域。对比时保留同名编码器和相同色块，让读者定位推理中真正运行的组件与交接的产物。",
+      "tags": [
+        "训练与推理",
+        "参数",
+        "检索",
+        "phase",
+        "training inference"
+      ]
+    },
+    {
+      "key": "2026.findings-acl.1868:1",
+      "paper_id": "2026.findings-acl.1868",
+      "title": "Adversarial Yet Cooperative: Multi-Perspective Reasoning in Retrieved-Augmented Language Models",
+      "number": 1,
+      "page": 3,
+      "venue": "ACL",
+      "year": 2026,
+      "paper_url": "https://aclanthology.org/2026.findings-acl.1868/",
+      "pdf_url": "https://aclanthology.org/2026.findings-acl.1868.pdf",
+      "role": "background",
+      "pattern": "sequence",
+      "lesson": "用一条定性轨迹组织多轮检索中的状态变化，把具体核验动作挂在时间位置。作为动机图时标明曲线是示意。",
+      "tags": [
+        "ARR",
+        "背景",
+        "搜索轮次",
+        "qualitative trajectory",
+        "retrieval"
+      ]
+    },
+    {
+      "key": "2026.findings-acl.1868:3",
+      "paper_id": "2026.findings-acl.1868",
+      "title": "Adversarial Yet Cooperative: Multi-Perspective Reasoning in Retrieved-Augmented Language Models",
+      "number": 3,
+      "page": 4,
+      "venue": "ACL",
+      "year": 2026,
+      "paper_url": "https://aclanthology.org/2026.findings-acl.1868/",
+      "pdf_url": "https://aclanthology.org/2026.findings-acl.1868.pdf",
+      "role": "method",
+      "pattern": "loop",
+      "lesson": "角色各自保留固定带色和位置。只用边界框包住循环轮次，答案汇总单独放在循环之外。",
+      "tags": [
+        "ARR",
+        "代理",
+        "循环",
+        "repeated rounds",
+        "roles",
+        "retrieval"
+      ]
+    },
+    {
+      "key": "2026.findings-emnlp.2470:4",
+      "paper_id": "2026.findings-emnlp.2470",
+      "title": "Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation",
+      "number": 4,
+      "page": 5,
+      "venue": "EMNLP",
+      "year": 2026,
+      "paper_url": "https://aclanthology.org/2026.findings-emnlp.2470/",
+      "pdf_url": "https://aclanthology.org/2026.findings-emnlp.2470.pdf",
+      "role": "method",
+      "pattern": "flow",
+      "lesson": "多模态在最左列逐行对齐。编码器之后会改变的数据结构连续占相邻列，训练目标在主线旁单独列出。",
+      "tags": [
+        "多模态",
+        "token",
+        "主干",
+        "multimodal encoder",
+        "pipeline"
+      ]
+    },
+    {
+      "key": "2025.emnlp-main.580:1",
+      "paper_id": "2025.emnlp-main.580",
+      "title": "Toward Multi-Session Personalized Conversation: A Large-Scale Dataset and Hierarchical Tree Framework for Implicit Reasoning",
+      "number": 1,
+      "page": 1,
+      "venue": "EMNLP",
+      "year": 2025,
+      "paper_url": "https://aclanthology.org/2025.emnlp-main.580/",
+      "pdf_url": "https://aclanthology.org/2025.emnlp-main.580.pdf",
+      "role": "background",
+      "pattern": "sequence",
+      "lesson": "日期和角色在各段对话中占固定位置，高亮同一兴趣或约束的再次出现，让跨会话的个性化需求可见。",
+      "tags": [
+        "背景",
+        "对话",
+        "日期",
+        "chat",
+        "personalization"
+      ]
+    },
+    {
+      "key": "2025.emnlp-main.580:3",
+      "paper_id": "2025.emnlp-main.580",
+      "title": "Toward Multi-Session Personalized Conversation: A Large-Scale Dataset and Hierarchical Tree Framework for Implicit Reasoning",
+      "number": 3,
+      "page": 4,
+      "venue": "EMNLP",
+      "year": 2025,
+      "paper_url": "https://aclanthology.org/2025.emnlp-main.580/",
+      "pdf_url": "https://aclanthology.org/2025.emnlp-main.580.pdf",
+      "role": "method",
+      "pattern": "hierarchy",
+      "lesson": "从底部真实会话示例出发，向上只放可追溯的事实簇和更高层偏好。连线只在该事实为哪一条偏好提供依据时出现。",
+      "tags": [
+        "对话",
+        "层次映射",
+        "偏好",
+        "personalization",
+        "hierarchy"
+      ]
+    },
+    {
+      "key": "2026.acl-long.2018:3",
+      "paper_id": "2026.acl-long.2018",
+      "title": "Explainable Disentangled Representation Learning for Generalizable Authorship Attribution in the Era of Generative AI",
+      "number": 3,
+      "page": 4,
+      "venue": "ACL",
+      "year": 2026,
+      "paper_url": "https://aclanthology.org/2026.acl-long.2018/",
+      "pdf_url": "https://aclanthology.org/2026.acl-long.2018.pdf",
+      "role": "method",
+      "pattern": "flow",
+      "lesson": "从底到顶排出占位符、替换后的嵌入和生成结果。图形槽位保持对齐，只用颜色标出真正被替换的两类向量。",
+      "tags": [
+        "文体内容",
+        "替换",
+        "主链",
+        "disentanglement",
+        "embeddings"
+      ]
+    },
+    {
+      "key": "2025.findings-acl.900:1",
+      "paper_id": "2025.findings-acl.900",
+      "title": "ExPerT: Effective and Explainable Evaluation of Personalized Long-Form Text Generation",
+      "venue": "ACL",
+      "year": 2025,
+      "number": 1,
+      "page": 2,
+      "paper_url": "https://aclanthology.org/2025.findings-acl.900/",
+      "pdf_url": "https://aclanthology.org/2025.findings-acl.900.pdf",
+      "role": "method",
+      "pattern": "data-eval",
+      "lesson": "画评测流程时让参考和候选共用对齐轴，保留指标汇总的位置，同时保留从评分回到证据的路径。",
+      "tags": [
+        "评测流程",
+        "方面匹配",
+        "证据",
+        "annotation",
+        "evaluation"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "background": "2026.findings-acl.1868:1",
+      "method": "2026.findings-acl.1868:3",
+      "lesson": "背景先给出定性的置信状态变化，框架再把其中的检索与核验展开成角色轮次。可以复用角色位置和核验线索。"
+    },
+    {
+      "background": "2025.emnlp-main.580:1",
+      "method": "2025.emnlp-main.580:3",
+      "lesson": "相同对话对象贯穿背景和构建方法。先展示多轮会话为何需要累积偏好，再用事实簇和偏好树说明这些信息如何被整理。"
+    }
+  ]
+}

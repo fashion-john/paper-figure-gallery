@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="92.51mm" viewBox="0 0 1200 638" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Document question answering with an evidence check</title>
+  <desc id="figure-description">Offline, manuals are split into regions with page IDs and bounding boxes, encoded, and stored in a region index. Online, the question retrieves regions. A reader provides a candidate answer and citation. An evidence checker tests support in the cited regions. A passing check returns the answer and citation. A first failure sends a missing-evidence hint back to retrieval for one retry. A second failure displays Insufficient evidence. The amber-light manual content is illustrative.</desc>
+
+  <rect width="1200" height="638" fill="#ffffff"/>
+
+  <g id="phase-backgrounds">
+    <rect x="20" y="16" width="1160" height="205" rx="16" fill="#f1f6f9" stroke="#dce6ed" stroke-width="1.6"/>
+    <rect x="20" y="273" width="1160" height="349" rx="16" fill="#f8fafb" stroke="#dce6ed" stroke-width="1.6"/>
+  </g>
+
+  <g id="data-and-control-edges" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g id="manuals-to-segmentation" stroke="#536a7b" stroke-width="2.8">
+      <path d="M 234,141 H 255"/>
+      <path d="M 253,135 L 264,141 L 253,147 Z" fill="#536a7b" stroke="none"/>
+    </g>
+    <g id="segmentation-to-encoding" stroke="#536a7b" stroke-width="2.8">
+      <path d="M 565,141 H 597"/>
+      <path d="M 595,135 L 606,141 L 595,147 Z" fill="#536a7b" stroke="none"/>
+    </g>
+    <g id="encoding-to-index" stroke="#536a7b" stroke-width="2.8">
+      <path d="M 819,141 H 850"/>
+      <path d="M 848,135 L 859,141 L 848,147 Z" fill="#536a7b" stroke="none"/>
+    </g>
+    <g id="saved-index-handoff" stroke="#31647e" stroke-width="3.1">
+      <path d="M 1008,201 V 234 Q 1008,246 996,246 H 374 Q 362,246 362,258 V 343"/>
+      <path d="M 356,341 L 362,352 L 368,341 Z" fill="#31647e" stroke="none"/>
+    </g>
+    <g id="question-to-retrieval" stroke="#536a7b" stroke-width="2.8">
+      <path d="M 232,424 H 257"/>
+      <path d="M 255,418 L 266,424 L 255,430 Z" fill="#536a7b" stroke="none"/>
+    </g>
+    <g id="retrieval-to-reader" stroke="#536a7b" stroke-width="2.8">
+      <path d="M 458,424 H 484"/>
+      <path d="M 482,418 L 493,424 L 482,430 Z" fill="#536a7b" stroke="none"/>
+    </g>
+    <g id="candidate-to-checker" stroke="#536a7b" stroke-width="2.8">
+      <path d="M 674,424 H 697"/>
+      <path d="M 695,418 L 706,424 L 695,430 Z" fill="#536a7b" stroke="none"/>
+    </g>
+    <g id="region-context-to-checker" stroke="#31647e" stroke-width="2.6">
+      <path d="M 425,352 V 333 Q 425,324 434,324 H 802 Q 811,324 811,333 V 335"/>
+      <path d="M 805,332 L 811,343 L 817,332 Z" fill="#31647e" stroke="none"/>
+    </g>
+    <g id="passing-check" stroke="#36664f" stroke-width="3.1">
+      <path d="M 916,400 H 965"/>
+      <path d="M 963,394 L 974,400 L 963,406 Z" fill="#36664f" stroke="none"/>
+    </g>
+    <g id="failed-second-check" stroke="#8c453d" stroke-width="3.1">
+      <path d="M 815,499 V 524 Q 815,536 827,536 H 965"/>
+      <path d="M 963,530 L 974,536 L 963,542 Z" fill="#8c453d" stroke="none"/>
+    </g>
+    <g id="failed-first-check-retry" stroke="#9b5619" stroke-width="3.1">
+      <path d="M 753,499 V 588 Q 753,600 741,600 H 374 Q 362,600 362,588 V 508"/>
+      <path d="M 356,510 L 362,499 L 368,510 Z" fill="#9b5619" stroke="none"/>
+    </g>
+  </g>
+
+  <g id="offline-indexing" fill="#172e40">
+    <text font-family="Arial" x="44" y="51" font-size="27" font-weight="bold">Offline indexing</text>
+
+    <g id="manuals">
+      <rect x="44" y="81" width="190" height="120" rx="11" fill="#ffffff" stroke="#ccdbe4" stroke-width="2"/>
+      <path d="M 63,110 H 94 L 106,122 V 178 H 63 Z" fill="#e4edf3" stroke="#6e8697" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 72,101 H 103 L 115,113 V 169 H 72 Z" fill="#ffffff" stroke="#577487" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 103,101 V 113 H 115 M 81,124 H 106 M 81,133 H 101 M 81,142 H 106 M 81,151 H 97" fill="none" stroke="#577487" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text font-family="Arial" x="127" y="149" font-size="23" font-weight="bold">Manuals</text>
+    </g>
+
+    <g id="split-regions">
+      <rect x="264" y="81" width="301" height="120" rx="11" fill="#ffffff" stroke="#ccdbe4" stroke-width="2"/>
+      <rect x="283" y="94" width="70" height="94" rx="5" fill="#ffffff" stroke="#7390a2" stroke-width="2"/>
+      <text font-family="Arial" x="318" y="116" font-size="19" fill="#365467" text-anchor="middle">p. 12</text>
+      <rect x="292" y="123" width="52" height="23" rx="3" fill="#f0f4f7" stroke="#a3b4c1" stroke-width="1.6"/>
+      <text font-family="Arial" x="318" y="141" font-size="18.5" fill="#465d6d" text-anchor="middle">R1</text>
+      <rect x="292" y="153" width="52" height="23" rx="3" fill="#e3f0f6" stroke="#467690" stroke-width="2"/>
+      <text font-family="Arial" x="318" y="171" font-size="18.5" font-weight="bold" fill="#255575" text-anchor="middle">R2</text>
+      <text font-family="Arial" x="368" y="126" font-size="22" font-weight="bold">Split into regions</text>
+      <text font-family="Arial" x="368" y="153" font-size="20" fill="#3d5669">Page IDs and</text>
+      <text font-family="Arial" x="368" y="177" font-size="20" fill="#3d5669">bounding boxes</text>
+    </g>
+
+    <g id="encode-regions">
+      <rect x="606" y="81" width="213" height="120" rx="11" fill="#ffffff" stroke="#ccdbe4" stroke-width="2"/>
+      <text font-family="Arial" x="712.5" y="127" font-size="23" font-weight="bold" text-anchor="middle">Encode regions</text>
+      <g id="embedding-motif" stroke="#66889e" stroke-width="1.7">
+        <rect x="647" y="149" width="18" height="19" rx="2" fill="#dcebf3"/>
+        <rect x="670" y="149" width="18" height="19" rx="2" fill="#b8d4e3"/>
+        <rect x="693" y="149" width="18" height="19" rx="2" fill="#f3f8fa"/>
+        <rect x="716" y="149" width="18" height="19" rx="2" fill="#dcebf3"/>
+        <rect x="739" y="149" width="18" height="19" rx="2" fill="#b8d4e3"/>
+        <rect x="762" y="149" width="18" height="19" rx="2" fill="#f3f8fa"/>
+      </g>
+    </g>
+
+    <g id="save-region-index">
+      <rect x="859" y="81" width="297" height="120" rx="11" fill="#e4eff5" stroke="#7397ad" stroke-width="2.2"/>
+      <g id="index-storage-symbol" fill="#f6fafc" stroke="#376682" stroke-width="2.2" stroke-linecap="round">
+        <path d="M 881,123 H 929 V 158 C 929,163 918,167 905,167 C 892,167 881,163 881,158 Z"/>
+        <ellipse cx="905" cy="123" rx="24" ry="8" fill="#c5ddea"/>
+        <path d="M 881,141 C 881,146 892,150 905,150 C 918,150 929,146 929,141" fill="none"/>
+      </g>
+      <text font-family="Arial" x="945" y="126" font-size="23" font-weight="bold">Save region index</text>
+      <text font-family="Arial" x="945" y="153" font-size="20" fill="#3d5669">Embeddings and</text>
+      <text font-family="Arial" x="945" y="177" font-size="20" fill="#3d5669">region metadata</text>
+    </g>
+  </g>
+
+  <g id="online-question-answering" fill="#172e40">
+    <text font-family="Arial" x="44" y="309" font-size="27" font-weight="bold">Online QA</text>
+    <text font-family="Arial" x="1156" y="308" font-size="19" text-anchor="end" fill="#496171">Illustrative example</text>
+    <text font-family="Arial" x="615" y="314" font-size="19.5" text-anchor="middle" fill="#315b75">Retrieved regions</text>
+
+    <g id="question">
+      <rect x="44" y="352" width="188" height="147" rx="11" fill="#ffffff" stroke="#ccdbe4" stroke-width="2"/>
+      <text font-family="Arial" x="59" y="387" font-size="23" font-weight="bold">Question</text>
+      <text font-family="Arial" x="59" y="418" font-size="21" fill="#354f63">What does a</text>
+      <text font-family="Arial" x="59" y="444" font-size="21" fill="#354f63">flashing amber</text>
+      <text font-family="Arial" x="59" y="470" font-size="21" fill="#354f63">light mean?</text>
+    </g>
+
+    <g id="retrieve-regions">
+      <rect x="266" y="352" width="192" height="147" rx="11" fill="#ffffff" stroke="#8eabbc" stroke-width="2.2"/>
+      <text font-family="Arial" x="362" y="387" font-size="22" font-weight="bold" text-anchor="middle">Retrieve regions</text>
+      <rect x="281" y="400" width="162" height="83" rx="6" fill="#f1f7fa" stroke="#a9c2d1" stroke-width="1.7"/>
+      <path d="M 282,406 Q 282,401 287,401 H 437 Q 442,401 442,406 V 429 H 282 Z" fill="#e0eef5"/>
+      <path d="M 282,429 H 442" fill="none" stroke="#a9c2d1" stroke-width="1.5"/>
+      <text font-family="Arial" x="291" y="422" font-size="19" font-weight="bold" fill="#255575">p. 12 / R2</text>
+      <text font-family="Arial" x="291" y="451" font-size="19" fill="#304b60">Flashing amber</text>
+      <text font-family="Arial" x="291" y="473" font-size="19" fill="#304b60">means charging.</text>
+    </g>
+
+    <g id="reader">
+      <rect x="493" y="352" width="181" height="147" rx="11" fill="#ffffff" stroke="#ccdbe4" stroke-width="2"/>
+      <text font-family="Arial" x="509" y="387" font-size="23" font-weight="bold">Reader</text>
+      <text font-family="Arial" x="509" y="416" font-size="19" fill="#405a6c">Candidate answer</text>
+      <text font-family="Arial" x="509" y="444" font-size="23" font-weight="bold">Charging</text>
+      <rect x="509" y="457" width="149" height="26" rx="5" fill="#e3f0f6"/>
+      <text font-family="Arial" x="518" y="477" font-size="19" fill="#255575">Cites p. 12 / R2</text>
+    </g>
+
+    <g id="evidence-checker">
+      <rect x="706" y="343" width="210" height="156" rx="12" fill="#eaf5f3" stroke="#3e7773" stroke-width="2.8"/>
+      <text font-family="Arial" x="811" y="382" font-size="22" font-weight="bold" text-anchor="middle" fill="#1b4c4a">Evidence checker</text>
+      <path d="M 732,398 H 890" fill="none" stroke="#b0ceca" stroke-width="1.6"/>
+      <text font-family="Arial" x="811" y="429" font-size="20" text-anchor="middle" fill="#254a51">Do the cited regions</text>
+      <text font-family="Arial" x="811" y="456" font-size="20" text-anchor="middle" fill="#254a51">support the answer?</text>
+    </g>
+
+    <g id="answer-and-citation">
+      <text font-family="Arial" x="945" y="387" font-size="19.5" font-weight="bold" text-anchor="middle" fill="#36664f">Pass</text>
+      <rect x="974" y="356" width="182" height="88" rx="11" fill="#eaf4ed" stroke="#87aa93" stroke-width="2.2"/>
+      <text font-family="Arial" x="991" y="395" font-size="23" font-weight="bold" fill="#29523e">Answer and</text>
+      <text font-family="Arial" x="991" y="422" font-size="23" font-weight="bold" fill="#29523e">citation</text>
+    </g>
+
+    <g id="insufficient-evidence">
+      <text font-family="Arial" x="831" y="522" font-size="19" font-weight="bold" fill="#8c453d">Second failure</text>
+      <rect x="974" y="492" width="182" height="88" rx="11" fill="#f9efed" stroke="#bf8e85" stroke-width="2.2"/>
+      <text font-family="Arial" x="991" y="531" font-size="23" font-weight="bold" fill="#713b34">Insufficient</text>
+      <text font-family="Arial" x="991" y="558" font-size="23" font-weight="bold" fill="#713b34">evidence</text>
+    </g>
+
+    <g id="retry-condition-and-payload">
+      <text font-family="Arial" text-anchor="middle" x="558" y="556" font-size="21" font-weight="bold" fill="#8b4b14">First failure · retry once</text>
+      <text font-family="Arial" text-anchor="middle" x="558" y="582" font-size="20" fill="#794316">with the missing-evidence hint</text>
+    </g>
+  </g>
+</svg>
