@@ -1,14 +1,57 @@
-# Paper Figure Gallery · 顶会论文图集
+# Paper Figure Craft · 科研绘图 Skill
 
-用顶会论文的真实例子，练习画研究动机、方法框架和局部机制。每个重绘案例都附原图、本次用的提示词和可编辑 SVG。
+**用 Codex 从论文稿件、方法描述或参考图绘制可编辑的科研配图。**
 
-Draw editable motivation and method figures with Codex. Compare each redraw with the published figure and reuse the prompt.
+Paper Figure Craft 会读你的研究内容，找到一张图需要解释的科学关系，再把它变成研究动机图、方法框架图、局部机制图或评测流程图。它从顶会论文图中提炼构图方法，交付可编辑源稿和预览，并按投稿栏宽检查标签和连线。
 
-[在线对照 · Before and after](https://fashion-john.github.io/paper-figure-gallery/showcase/) · [论文图集 · Gallery](https://fashion-john.github.io/paper-figure-gallery/) · [安装 Skill · Install](#安装-skill--install)
+An open-source Codex skill for designing research teasers and method diagrams, or rebuilding reference figures as editable drawings.
+
+[安装 Skill · Install](#安装-skill--install) · [8 组原图与重绘 · Examples](#重绘案例--worked-examples) · [查看 Skill 源文件](skills/paper-figure-craft/SKILL.md)
+
+| 论文原图 · ReBound Figure 1 | Paper Figure Craft · 可编辑重绘 |
+| :---: | :---: |
+| [![ReBound 原图，左右对照两种推理路径](docs/samples/2026.findings-emnlp.2402-fig-1.webp)](docs/samples/2026.findings-emnlp.2402-fig-1.webp) | [![Paper Figure Craft 重绘，角色、文字、箭头和路径可编辑](docs/showcase/rebound.png)](docs/showcase/rebound.svg) |
+
+ReBound 图 1，EMNLP 2026。原图由 Jiahui Long、Lidan Shou、Huan Li 和 Ke Chen 创作，从论文 PDF 裁切并压缩为 WebP。[原论文](https://aclanthology.org/2026.findings-emnlp.2402/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [本次重绘提示词](docs/showcase/rebound-prompt.md) · [可编辑 SVG](docs/showcase/rebound.svg)
+
+## 能帮你画什么 · What you can make
+
+| 你提供的材料 | Skill 如何组织图面 |
+| --- | --- |
+| 摘要、失败例子或研究场景 | **研究动机图与 Teaser**。让读者看到输入、现有方法在哪里失效，以及差异由什么造成。 |
+| 方法段、公式或模块草图 | **方法框架图与机制图**。画清输入到输出的路径，把论文贡献放在真正发生变化的步骤，并展开关键模块或反馈回路。 |
+| 数据构造、实验流程或评价规则 | **评测流程图**。把样本构造、判断依据和可核验结果串起来。 |
+| 论文原图、截屏或旧图稿 | **可编辑重绘**。重建面板、文字、节点和箭头，保留读图顺序和图中表达的关系。 |
+
+- **背景图与框架图可以成对设计。** 两张图沿用同一个例子。读者看完失败在哪里，接着就能在方法图里找到对应的解决步骤。
+- **源稿能接着改。** 可交付 SVG 或 Draw.io 文件以及 PNG 或 PDF 预览。标签、节点、箭头和面板可以单独调整。
+- **缩到投稿栏宽再检查。** 在实际单栏或通栏尺寸查看文字、连线和留白。Draw.io 标签检查脚本可定位多行文字和边界裁切的风险。[绘图与验收说明](skills/paper-figure-craft/references/layout-pass.md)
+
+## 安装 Skill · Install
+
+在 Codex 中用 `$skill-installer` 安装仓库里的 Skill。
+
+```text
+$skill-installer https://github.com/fashion-john/paper-figure-gallery/tree/main/skills/paper-figure-craft
+```
+
+也可以把 `skills/paper-figure-craft/` 复制到项目的 `.agents/skills/`。重新启动 Codex 后，附上摘要、方法段或参考图，再调用 `$paper-figure-craft`。
+
+```text
+用 $paper-figure-craft 基于下面的稿件，画一张研究动机图和一张方法框架图。
+两张图沿用同一个样例。背景图标出失败发生在哪里，框架图标出我们的具体改进。
+交付可编辑 SVG 或 Draw.io 源稿和 PNG 预览，并按 174 mm 通栏宽度检查。
+```
+
+Skill 可以独立使用，自带可检索的构图范例、同篇论文图对和两张原创可编辑例图。可在仓库根目录试一次成对范例检索。[范例来源与使用方法](skills/paper-figure-craft/references/evidence.md)
+
+```sh
+python skills/paper-figure-craft/scripts/find_references.py --query "会话 树 检索" --pairs
+```
 
 ## 重绘案例 · Worked examples
 
-点图看大图，展开每组下方的提示词即可复现工作流程。文字、箭头、节点和面板在 SVG 里可以单独修改。个别文案和图标的处理见各案例说明。
+这 8 组案例覆盖同输入对照、对话时间线、多轮检索、局部机制和双路径框架。每组给出论文原图、重绘预览、可编辑 SVG、实际使用的提示词，以及重绘时处理的细节。[在线并排查看 · Before and after](https://fashion-john.github.io/paper-figure-gallery/showcase/)
 
 <!-- showcase:start -->
 
@@ -214,31 +257,12 @@ Keep the shared natural-language question about gas station transactions in June
 
 <!-- showcase:end -->
 
-## 画廊
+## 配套构图素材库 · Reference gallery
 
-按论文浏览背景图和框架图。样例保留原文图号，同篇论文的图 1 和图 3 可以并排看。每张图有中文解读、构图笔记、来源和许可。通过收藏和个人笔记可以导出一份 `SKILL.md` 草稿。
+画图前可以到论文图集找构图参考。公开图集包含 AAAI、ACL、EMNLP、ICLR、ICML 和 NeurIPS 的 **32,107 张**研究背景图与方法框架图。可以按图号或用途筛选、并排看同一篇论文的图，并查看中文解读和原文出处。[打开在线论文图集](https://paper-figure-gallery.fashion-john.workers.dev/)
 
-公开版包含精选论文图和两张原创示例。完整的论文配图、索引和备注保存在项目作者的本地资料库。
-
-## 安装 Skill · Install
-
-在 Codex 中进入项目，调用 `$skill-installer`，输入仓库中的 Skill 文件夹地址。
-
-```text
-$skill-installer https://github.com/fashion-john/paper-figure-gallery/tree/main/skills/paper-figure-craft
-```
-
-也可以把整个 `skills/paper-figure-craft/` 复制到项目的 `.agents/skills/`。启动或刷新 Codex 后，附上案例原图并粘贴其提示词即可尝试重绘。画自己的图时，附上摘要或方法段，并说明图的用途和发表栏宽。
-
-> 把这个失败案例画成研究背景图。让两种方法共享同一个输入，并把造成差异的证据标出来。交付可编辑图稿。
-
-Skill 自带可检索的参考卡和原创例图，可独立使用。可以在仓库根目录试跑一次检索。
-
-```sh
-python skills/paper-figure-craft/scripts/find_references.py --query "会话 树 检索" --pairs
-```
-
-## 本地预览与部署
+<details>
+<summary>图集的本地预览与部署</summary>
 
 GitHub Pages 从 `main` 的 `/docs` 发布静态站。可用 Python 3.11 或更新版本预览。
 
@@ -250,6 +274,8 @@ python -m http.server --bind 127.0.0.1 --directory docs 8000
 浏览 [本地静态预览](http://127.0.0.1:8000/)。`web/` 是共享页面和脚本。`docs/catalog.json` 和 `docs/samples/` 提供公开案例，构建脚本校对其来源字段和文件清单。
 
 `gallery.py` 与 `build_index.py` 为本地 Python/SQLite 画廊源码。已有兼容的本地图集时，把数据放在 `data/`，安装 `requirements.txt` 后运行 `python gallery.py`。本地 API 和静态版共用画廊的浏览、并排阅读、收藏和 Skill 导出界面。
+
+</details>
 
 ## 许可与署名
 
