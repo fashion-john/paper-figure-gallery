@@ -1,10 +1,10 @@
 # 从文字资料原创科研图
 
-这两项测试只提供文字输入。每项由 Paper Figure Craft 根据冻结的 Skill 自主选择构图并完成绘制。两项均为虚构研究情境，用于展示动机图和方法图的生成过程。
+两项案例都从文字开始，分别使用一段提示词和一份方法资料。下面是用同一组输入重做的版本，两项均为虚构研究情境。[上一版的同题案例](https://github.com/fashion-john/paper-figure-gallery/blob/61c85ca72351b00b31cfd15a0cf593f891f3295f/docs/text-to-figure.md)
 
 ## 短提示词到研究动机图
 
-一个港口通道的状态在两份通告之间发生变化。Skill 选择了共享问题和按时刻排列的通告时间线，并列画出各自被检索的通告与答案。
+积水插图交代关闭原因，两份通告和查询时刻放在同一条生效时间轴。下方用共同列比较两种检索各自选中的证据、它在 16:45 的效力，以及得出的答案。
 
 [![时间约束与关键词检索的原创研究动机图](originals/temporal-notices.png)](originals/temporal-notices.png)
 
@@ -21,7 +21,7 @@
 
 ## 方法资料到框架图
 
-Skill 把方法稿画成双路输入、地图更新分支和一条候选回边，并在底部用“连续一致”和“状态交替”两组单元观察解释三帧判定规则。配准失败沿独立箭头进入复核队列。
+从 RGB 场景和深度示意开始，用同一个高亮网格位置串起投影后的观测、三次状态比较，以及长期层和候选层。把配准失败的出口放在步骤旁边，把候选证据复用的回边放在图下方。
 
 [![巡检车双层地图的原创框架图](originals/inspection-map.png)](originals/inspection-map.png)
 
@@ -38,4 +38,23 @@ Skill 把方法稿画成双路输入、地图更新分支和一条候选回边�
 
 ## 结果核对
 
-两幅图各独立画成一次，按 174 mm 通栏查看实际渲染。动机图的共同问题、三个时刻、证据选择和答案均可追踪。框架图的两路输入、复核出口、长期与候选写入条件和下一帧回路均可追踪。图中文字、节点、流程箭头和局部示意都使用原生 SVG 对象。[原创绘图流程](../skills/paper-figure-craft/references/original.md)
+两幅图都核对了 174 mm 通栏的彩色和灰度渲染。文字、时间轴、深度示意、网格和连线均为原生 SVG 对象。每幅 SVG 嵌入一张可独立替换的合成场景，用于表现虚构的观测环境。[原创绘图流程](../skills/paper-figure-craft/references/original.md)
+
+<details>
+<summary>合成场景使用的 ImageGen 提示词</summary>
+
+场景使用 Codex 内置 ImageGen 从文字生成。图中的框选、文字、时间轴和方法连线在 SVG 中绘制。
+
+**港口通道**
+
+```text
+Use case: scientific-educational. Generate a single, horizontal, realistic documentary photograph to be used as a small evidence inset in a high-end scientific paper figure about a fictional marine terminal access lane closed due to standing water. A sharply framed elevated three-quarter eye-level view, looking along a single wet asphalt access lane beside a working harbor after a rainstorm. In the lower middle-right of the frame, make standing water unmistakable: wide shallow pools sit across the lane markings and reflect an overcast sky. On the left beyond a concrete quay are cool slate water and simple moored port infrastructure; on the far right is a modest fence and distant blue-gray warehouses. Leave a clean line of sight into the site. Restrained steel blue and natural asphalt gray, with subtle ochre road markings, editorial photograph color grading and real physical textures. Simple visual hierarchy that reads in a 3 cm thumbnail; horizon at upper quarter. No people, no readable signs, no letters, no diagrams, no graphical overlays, no border, no logos, no time/date or watermark. The main pool of water and lane markings must be clear at small size. Landscape approximately 3:2.
+```
+
+**巡检车间**
+
+```text
+Use case: scientific-educational. Produce one realistic, landscape RGB camera frame for a robotics paper figure about a fictional indoor inspection robot. Camera is about 0.65 meters above the floor in a tidy industrial workshop aisle. The main object is a single low, burnt-orange rigid toolbox/case, set on the concrete floor about two meters ahead, just right of the centerline. A sober gray metal shelving bank on the left, a plain muted cyan-blue cabinet on the right and a neutral back wall establish spatial depth. Straight forward camera perspective, floor and orange case distinct even as a small image. The case should occupy around 20 percent of the width and be entirely visible in the lower central third, with its contact with the floor obvious. Diffuse overhead light, clean editorial scientific example capture, restrained slate-blue, gray and amber. No robot in the foreground, no people, no extra cases on the floor, no graphic overlay, no text, no logo, no border, no watermark. Landscape approximately 3:2.
+```
+
+</details>

@@ -10,9 +10,9 @@ An open-source Codex skill for creating editable research figures from a brief o
 
 | 短提示词 → 研究动机图 | 方法资料 → 方法框架图 |
 | :---: | :---: |
-| [![以港口通道通告为例的原创动机图](docs/originals/temporal-notices.png)](docs/originals/temporal-notices.svg) | [![巡检车双层地图的原创框架图](docs/originals/inspection-map.png)](docs/originals/inspection-map.svg) |
+| [![港口实景示意、通告时间线与双路证据对照](docs/originals/temporal-notices.png)](docs/originals/temporal-notices.png) | [![RGB-D 样本、投影网格与巡检车双层地图](docs/originals/inspection-map.png)](docs/originals/inspection-map.png) |
 
-这两幅图分别由短提示词和方法稿直接生成。Skill 自主选择版式，并用可编辑的图形和文字呈现证据、状态及回路。[实际提示词、输入资料和通栏预览](docs/text-to-figure.md)
+这两幅图从短提示词和方法稿起步。动机图用积水场景、通告生效时间和双路答案解释错误由来。框架图用 RGB-D 输入、深度投影与同一地图格的三次观测解释写入规则。[实际提示词、方法资料、可编辑 SVG 与通栏预览](docs/text-to-figure.md)
 
 ## 能帮你画什么 · What you can make
 
